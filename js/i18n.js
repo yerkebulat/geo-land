@@ -13,7 +13,7 @@ const I18N = {
     nav_enter_short: "Кіру",
     nav_dashboard: "Басты бет",
     nav_logout: "Шығу",
-    hero_eyebrow: "География олимпиадасына дайындық",
+    hero_eyebrow: "География пәнінен олимпиада дайындығына арналған авторлық платформа",
     hero_title: "Географияны біл.",
     hero_title_em: "Әлемді таны.",
     hero_sub:
@@ -319,7 +319,7 @@ const I18N = {
     nav_enter_short: "Enter",
     nav_dashboard: "Dashboard",
     nav_logout: "Log out",
-    hero_eyebrow: "Geography olympiad prep",
+    hero_eyebrow: "An author’s platform for geography olympiad preparation",
     hero_title: "Know geography.",
     hero_title_em: "Understand the world.",
     hero_sub:
@@ -625,7 +625,7 @@ const I18N = {
     nav_enter_short: "Войти",
     nav_dashboard: "Главная",
     nav_logout: "Выйти",
-    hero_eyebrow: "Подготовка к олимпиаде по географии",
+    hero_eyebrow: "Авторская платформа для подготовки к олимпиаде по географии",
     hero_title: "Знай географию.",
     hero_title_em: "Познавай мир.",
     hero_sub:
