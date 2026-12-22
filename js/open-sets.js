@@ -152,14 +152,12 @@ const OpenSets = {
       title: set.title,
       description: set.description || "",
       category: set.category || "",
-      intro:
-        window.Lang && Lang.pick
-          ? Lang.pick({
-              kk: "Жауаптарыңызды толық жазыңыз. ЖИ алдын ала бағалайды; мұғалім түзете алады.",
-              en: "Write full answers. AI will draft a score; your teacher can adjust it.",
-              ru: "Пишите развёрнутые ответы. ИИ поставит предварительный балл; учитель может его изменить.",
-            })
-          : "Жауаптарыңызды толық жазыңыз. ЖИ алдын ала бағалайды; мұғалім түзете алады.",
+      // Per-language map (not resolved here) so the intro follows the language switcher on re-render
+      intro: {
+        kk: "Жауаптарыңызды толық жазыңыз. ЖИ алдын ала бағалайды; мұғалім түзете алады.",
+        en: "Write full answers. AI will draft a score; your teacher can adjust it.",
+        ru: "Пишите развёрнутые ответы. ИИ поставит предварительный балл; учитель может его изменить.",
+      },
       totalPoints: set.totalPoints || this._totalPoints(questions),
       questions,
       source: "dynamic",
