@@ -219,6 +219,14 @@ async function submitOpen(task, state) {
     type: "open",
     taskId: task.id,
     taskTitle: task.title,
+    // Snapshot of the questions so results stay readable if the set is edited or deleted
+    taskQuestions: (task.questions || []).map((q) => ({
+      id: q.id,
+      points: q.points || 1,
+      text: q.text || "",
+      imageUrl: q.imageUrl || "",
+      modelAnswer: q.modelAnswer || "",
+    })),
     answers: state.answers,
     score,
     maxScore: task.totalPoints,

@@ -44,7 +44,14 @@ async function bootSubmission() {
 async function renderSubmission(sub, user) {
   const root = document.getElementById("sub-root");
   const backHref = user.role === "teacher" ? "teacher.html" : "history.html";
-  const title = Lang.practiceTestTitle(sub) || tField(sub.taskTitle) || sub.taskId;
+  let title = Lang.practiceTestTitle(sub) || tField(sub.taskTitle);
+  if (!title && sub.type === "open" && window.OpenSets && /^os_/.test(sub.taskId || "")) {
+    try {
+      const set = await OpenSets.get(sub.taskId);
+      if (set && set.title) title = set.title;
+    } catch {}
+  }
+  title = title || sub.taskId;
 
   let body = "";
   if (sub.type === "test") {
@@ -194,20 +201,49 @@ async function renderTestSubmission(sub) {
     .join("");
 }
 
+/* Questions for an open submission:
+   1. snapshot saved with the submission (new submissions),
+   2. built-in task file data/<taskId>.json,
+   3. teacher-made set in open_sets (ids like os_...). */
+async function loadOpenTaskForSubmission(sub) {
+  if (Array.isArray(sub.taskQuestions) && sub.taskQuestions.length) {
+    return { questions: sub.taskQuestions, source: "snapshot" };
+  }
+  const id = sub.taskId || "";
+  if (id && !/^os_/.test(id)) {
+    try {
+      const res = await fetch(`data/${encodeURIComponent(id)}.json`);
+      if (res.ok) return await res.json();
+    } catch {}
+  }
+  if (window.OpenSets && id) {
+    try {
+      const set = await OpenSets.get(id);
+      if (set) return OpenSets.toTask(set);
+    } catch (e) {
+      console.warn("open set lookup failed", id, e);
+    }
+  }
+  return null;
+}
+
 async function renderOpenSubmission(sub, user) {
-  let task = null;
-  try {
-    const res = await fetch(`data/${sub.taskId}.json`);
-    if (res.ok) task = await res.json();
-  } catch {}
+  const task = await loadOpenTaskForSubmission(sub);
 
   const per =
     (sub.details && sub.details.perQuestion) ||
     (sub.details && sub.details.ai && sub.details.perQuestion) ||
     {};
-  const questions = task
-    ? task.questions
+  let questions = task
+    ? task.questions.slice()
     : Object.keys(sub.answers || {}).map((id) => ({ id, text: id, points: 1 }));
+  if (task) {
+    // Answers to questions that were later removed from the set: keep them visible
+    const known = new Set(questions.map((q) => q.id));
+    Object.keys(sub.answers || {}).forEach((id) => {
+      if (!known.has(id)) questions.push({ id, text: id, points: 1 });
+    });
+  }
 
   let html = questions
     .map((q, i) => {
