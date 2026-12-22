@@ -2,8 +2,40 @@ function taskLabel(sub) {
   const pt = Lang.practiceTestTitle(sub);
   if (pt) return pt;
   const t = sub.taskTitle;
-  if (t && typeof t === "object") return t[Lang.current] || t.kk || t.en || sub.taskId;
+  // Teacher-made open sets store the title as a plain string
+  if (typeof t === "string" && t.trim()) return t.trim();
+  if (t && typeof t === "object") {
+    const v = t[Lang.current] || t.kk || t.en || t.ru;
+    if (v) return v;
+  }
+  // Title missing: use the set title looked up from open_sets, if any
+  if (sub._setTitle) return sub._setTitle;
   return sub.taskId || "—";
+}
+
+/* Fill in titles for teacher-made open sets whose submission has no usable title */
+async function resolveSetTitles(list) {
+  if (!window.OpenSets) return;
+  const needs = list.filter((s) => {
+    const t = s.taskTitle;
+    const has = typeof t === "string" ? t.trim() : t && typeof t === "object" && (t.kk || t.en || t.ru);
+    return !has && /^os_/.test(s.taskId || "");
+  });
+  const ids = [...new Set(needs.map((s) => s.taskId))];
+  const titles = {};
+  await Promise.all(
+    ids.map(async (id) => {
+      try {
+        const set = await OpenSets.get(id);
+        if (set && set.title) titles[id] = set.title;
+      } catch (e) {
+        console.warn("open set lookup failed", id, e);
+      }
+    })
+  );
+  needs.forEach((s) => {
+    if (titles[s.taskId]) s._setTitle = titles[s.taskId];
+  });
 }
 
 function statusPill(sub) {
@@ -41,6 +73,7 @@ async function bootHistory() {
   ensureStorageBanner(document.getElementById("storage-banner-host"));
 
   const list = await Storage.listSubmissions({ username: user.username });
+  await resolveSetTitles(list);
   renderHistory(list);
 
   window.addEventListener("langchange", () => renderHistory(list));

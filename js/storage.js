@@ -81,6 +81,7 @@ const Storage = {
       type: sub.type,
       taskId: sub.taskId,
       taskTitle: sub.taskTitle || {},
+      ...(Array.isArray(sub.taskQuestions) ? { taskQuestions: sub.taskQuestions } : {}),
       answers: sub.answers || {},
       score: sub.score ?? null,
       maxScore: sub.maxScore ?? 0,
