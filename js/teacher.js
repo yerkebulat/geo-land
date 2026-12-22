@@ -1,41 +1,24 @@
 function taskLabel(sub) {
   const pt = Lang.practiceTestTitle(sub);
   if (pt) return pt;
-  const t = sub.taskTitle;
-  // Teacher-made open sets store the title as a plain string
-  if (typeof t === "string" && t.trim()) return t.trim();
-  if (t && typeof t === "object") {
-    const v = t[Lang.current] || t.kk || t.en || t.ru;
+  // Teacher-made set: prefer its current title (may be translated), else the stored title
+  if (window.OpenSets && OpenSets.submissionTitle) {
+    const v = OpenSets.submissionTitle(sub);
     if (v) return v;
   }
-  // Title missing: use the set title looked up from open_sets, if any
-  if (sub._setTitle) return sub._setTitle;
+  const t = sub.taskTitle;
+  if (typeof t === "string" && t.trim()) return t.trim();
+  if (t && typeof t === "object") {
+    const v = t[Lang.current] || t.kk || t.ru || t.en;
+    if (v) return v;
+  }
   return sub.taskId || "—";
 }
 
-/* Fill in titles for teacher-made open sets whose submission has no usable title */
+/* Look up current titles of teacher-made open sets (for translated titles) */
 async function resolveSetTitles(list) {
-  if (!window.OpenSets) return;
-  const needs = list.filter((s) => {
-    const t = s.taskTitle;
-    const has = typeof t === "string" ? t.trim() : t && typeof t === "object" && (t.kk || t.en || t.ru);
-    return !has && /^os_/.test(s.taskId || "");
-  });
-  const ids = [...new Set(needs.map((s) => s.taskId))];
-  const titles = {};
-  await Promise.all(
-    ids.map(async (id) => {
-      try {
-        const set = await OpenSets.get(id);
-        if (set && set.title) titles[id] = set.title;
-      } catch (e) {
-        console.warn("open set lookup failed", id, e);
-      }
-    })
-  );
-  needs.forEach((s) => {
-    if (titles[s.taskId]) s._setTitle = titles[s.taskId];
-  });
+  if (!window.OpenSets || !OpenSets.resolveSubmissionTitles) return;
+  await OpenSets.resolveSubmissionTitles(list);
 }
 
 function studentName(username) {

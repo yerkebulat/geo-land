@@ -4,7 +4,9 @@ const LETTERS = ["A", "B", "C", "D", "E", "F"];
 function tField(obj) {
   if (!obj) return "";
   if (typeof obj === "string") return obj;
-  return obj[Lang.current] || obj.kk || obj.en || "";
+  // { kk, ru, en } map: current language, falling back to Kazakh, then any filled language
+  if (window.OpenSets && OpenSets.text) return OpenSets.text(obj);
+  return obj[Lang.current] || obj.kk || obj.ru || obj.en || "";
 }
 
 async function bootSubmission() {
@@ -44,14 +46,19 @@ async function bootSubmission() {
 async function renderSubmission(sub, user) {
   const root = document.getElementById("sub-root");
   const backHref = user.role === "teacher" ? "teacher.html" : "history.html";
-  let title = Lang.practiceTestTitle(sub) || tField(sub.taskTitle);
+  let title = Lang.practiceTestTitle(sub);
   if (!title && sub.type === "open" && window.OpenSets && /^os_/.test(sub.taskId || "")) {
-    try {
-      const set = await OpenSets.get(sub.taskId);
-      if (set && set.title) title = set.title;
-    } catch {}
+    // Teacher-made set: use its current title (may be translated), looked up once
+    if (sub._setTitle === undefined) {
+      sub._setTitle = null;
+      try {
+        const set = await OpenSets.get(sub.taskId);
+        if (set && set.title) sub._setTitle = set.title;
+      } catch {}
+    }
+    title = OpenSets.submissionTitle ? OpenSets.submissionTitle(sub) : tField(sub._setTitle);
   }
-  title = title || sub.taskId;
+  title = title || tField(sub.taskTitle) || sub.taskId;
 
   let body = "";
   if (sub.type === "test") {

@@ -20,13 +20,13 @@ const GeminiGrader = {
     const L = lang || (window.Lang && Lang.current) || "kk";
     return openTask.questions.map((q, i) => {
       let text = q.text;
-      if (text && typeof text === "object") text = text[L] || text.kk || text.en || "";
+      if (text && typeof text === "object") text = text[L] || text.kk || text.ru || text.en || "";
       text = text || q.id;
       let model = q.modelAnswer;
-      if (model && typeof model === "object") model = model[L] || model.kk || model.en || "";
+      if (model && typeof model === "object") model = model[L] || model.kk || model.ru || model.en || "";
       model = model || "";
       let rubric = q.rubric;
-      if (rubric && typeof rubric === "object") rubric = rubric[L] || rubric.kk || rubric.en || "";
+      if (rubric && typeof rubric === "object") rubric = rubric[L] || rubric.kk || rubric.ru || rubric.en || "";
       rubric =
         rubric ||
         (model

@@ -36,6 +36,12 @@ function openSetStoreValue(v) {
   return out;
 }
 
+/** True if any language of the value has text */
+function openSetHasText(v) {
+  const m = openSetLangMap(v);
+  return !!(m.kk || m.ru || m.en);
+}
+
 /** Display text for the current (or given) language, falling back to Kazakh, then any filled language */
 function openSetText(v, lang) {
   if (v == null) return "";
@@ -133,7 +139,7 @@ const OpenSets = {
     const category = String(set.category || "").trim();
     const doc = {
       id: set.id || this._uid("os"),
-      title: openSetText(set.title, "kk") ? openSetStoreValue(set.title) : "Open set",
+      title: openSetHasText(set.title) ? openSetStoreValue(set.title) : "Open set",
       description: openSetStoreValue(set.description),
       category: category || "mixed",
       published: !!set.published,
@@ -205,9 +211,47 @@ const OpenSets = {
   },
 };
 
+/**
+ * Title to show for a submission in the current language.
+ * Teacher-made sets (os_...) store a Kazakh-only title snapshot, so prefer the set's
+ * current (possibly translated) title when it was looked up; otherwise the snapshot.
+ */
+function openSetSubmissionTitle(sub) {
+  if (sub && sub._setTitle) {
+    const v = openSetText(sub._setTitle);
+    if (v) return v;
+  }
+  return sub && sub.taskTitle ? openSetText(sub.taskTitle) : "";
+}
+
+/**
+ * Look up current titles of teacher-made sets referenced by submissions (os_... ids)
+ * and store them on sub._setTitle (string or { kk, ru, en } map).
+ */
+async function openSetResolveSubmissionTitles(list) {
+  const needs = (list || []).filter((s) => s && /^os_/.test(s.taskId || ""));
+  const ids = [...new Set(needs.map((s) => s.taskId))];
+  const titles = {};
+  await Promise.all(
+    ids.map(async (id) => {
+      try {
+        const set = await OpenSets.get(id);
+        if (set && set.title) titles[id] = set.title;
+      } catch (e) {
+        console.warn("open set lookup failed", id, e);
+      }
+    })
+  );
+  needs.forEach((s) => {
+    if (titles[s.taskId]) s._setTitle = titles[s.taskId];
+  });
+}
+
 OpenSets.langs = OPEN_SET_LANGS;
 OpenSets.langMap = openSetLangMap;
 OpenSets.storeValue = openSetStoreValue;
 OpenSets.text = openSetText;
+OpenSets.submissionTitle = openSetSubmissionTitle;
+OpenSets.resolveSubmissionTitles = openSetResolveSubmissionTitles;
 
 window.OpenSets = OpenSets;

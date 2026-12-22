@@ -1,5 +1,10 @@
 /* Teacher: create / edit / publish open question sets (teacher only) */
 
+function hasAnyText(v) {
+  const m = OpenSets.langMap(v);
+  return !!(m.kk || m.ru || m.en);
+}
+
 function t(key) {
   return Lang.t(key);
 }
@@ -7,6 +12,7 @@ function t(key) {
 /* Content language tabs in the editor (ҚАЗ / РУС / EN), kept across re-renders */
 const EDIT_LANG_LABELS = { kk: "ҚАЗ", ru: "РУС", en: "EN" };
 let editorLang = "kk";
+let editorRepaint = null;
 
 function editLangTabsHtml(state) {
   const filled = (l) => {
@@ -63,7 +69,9 @@ async function bootTeacherOpen() {
   window.addEventListener("langchange", async () => {
     const p = new URLSearchParams(location.search);
     if (p.get("id") || p.get("new") === "1") {
-      await renderEditor(user, p.get("new") === "1" || p.get("id") === "new" ? null : p.get("id"));
+      // Re-label the open editor without reloading it, so unsaved edits are kept
+      if (editorRepaint) editorRepaint();
+      else await renderEditor(user, p.get("new") === "1" || p.get("id") === "new" ? null : p.get("id"));
     } else {
       await renderList(user);
     }
@@ -219,12 +227,15 @@ async function renderEditor(user, setId) {
       : [emptyQuestion()],
   };
 
+  editorRepaint = null;
   let editorPainted = false;
   let syncEditorFields = null;
   let shownLang = editorLang;
   function paint() {
     // keep unsaved edits when the form re-renders (category, mode, image url, language tab)
     if (editorPainted && syncEditorFields) syncEditorFields();
+    const pubEl = editorPainted ? document.getElementById("set-published") : null;
+    if (pubEl) state.published = pubEl.checked;
     editorPainted = true;
     // single mode keeps only first question visible for editing simplicity
     if (state.mode === "single" && state.questions.length > 1) {
@@ -358,6 +369,7 @@ async function renderEditor(user, setId) {
     Lang.apply();
 
     shownLang = editorLang;
+    editorRepaint = paint;
 
     syncEditorFields = () => {
       const L = shownLang;
@@ -459,7 +471,7 @@ async function renderEditor(user, setId) {
         // Auto-save if editing an existing set so deletion sticks immediately
         if (set) {
           try {
-            const title = OpenSets.text(state.title, "kk") ? state.title : "Open set";
+            const title = hasAnyText(state.title) ? state.title : "Open set";
             await OpenSets.save(
               {
                 id: state.id,
@@ -530,16 +542,16 @@ async function renderEditor(user, setId) {
       let qs = state.questions;
       if (state.mode === "single") qs = state.questions.slice(0, 1);
 
-      const emptyQ = qs.some((q) => !OpenSets.text(q.text, "kk"));
+      const emptyQ = qs.some((q) => !hasAnyText(q.text));
       if (emptyQ) {
         alert(t("open_q_required"));
         return;
       }
 
       let title = state.title;
-      if (!OpenSets.text(title, "kk")) {
+      if (!hasAnyText(title)) {
         if (state.mode === "single") {
-          const first = OpenSets.text(qs[0].text, "kk");
+          const first = OpenSets.text(qs[0].text);
           title = first.length > 60 ? first.slice(0, 57) + "…" : first;
         } else {
           alert(t("open_title_required"));
