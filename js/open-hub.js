@@ -137,8 +137,8 @@ async function renderCategorySets(user, catId) {
                 (s) => `
               <div class="dash-card">
                 <span class="icon">${s.builtIn ? "📦" : icon}</span>
-                <h3>${escapeHtml(s.title)}</h3>
-                <p>${escapeHtml(s.description || "")}</p>
+                <h3>${escapeHtml(OpenSets.text(s.title))}</h3>
+                <p>${escapeHtml(OpenSets.text(s.description || ""))}</p>
                 <p class="meta">${s.questionCount || 0} ${Lang.t("q_of")} · ${
                   s.totalPoints || 0
                 } ${Lang.t("points_short")}${

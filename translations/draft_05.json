@@ -1,0 +1,46 @@
+{
+ "os_mwlvpoa0_lmbsqz": {
+  "title": {
+   "ru": "Картография",
+   "en": "Cartography"
+  },
+  "description": {
+   "ru": "",
+   "en": ""
+  },
+  "q": {
+   "oq_mwlvpoa0_ynyfdn": {
+    "ru": "Масштаб топографической карты 1:25 000. Расстояние между двумя сёлами на карте 6,4 см.\nа) Запишите масштаб в именованном виде и вычислите реальное расстояние на местности в метрах.\nә) Сколько сантиметров составит это расстояние на карте масштаба 1:100 000?",
+    "en": "The scale of a topographic map is 1:25 000. The distance between two villages on the map is 6.4 cm.\nа) Write the scale in words (verbal scale) and calculate the actual distance on the ground in metres.\nә) How many centimetres will this distance be on a map with a scale of 1:100 000?"
+   },
+   "oq_mwlvqyxy_8hzdxi": {
+    "ru": "На карте масштаба 1:50 000 стороны прямоугольного поля равны 4,0 см и 2,5 см. Определите реальную площадь поля в гектарах. Покажите ход вычислений.",
+    "en": "On a map with a scale of 1:50 000, the sides of a rectangular field are 4.0 cm and 2.5 cm. Determine the actual area of the field in hectares. Show your calculations."
+   },
+   "oq_mwlvrr0u_2uobvl": {
+    "ru": "По карте атласа: Астана - 51°10′ с. ш., 71°26′ в. д.; Алматы - 43°15′ с. ш., 76°55′ в. д.\nа) Найдите разность широт между городами в градусах и минутах и переведите её в километры вдоль меридиана.\nә) По разности долгот найдите разницу местного (солнечного) времени городов. В каком городе солнце восходит раньше?",
+    "en": "From an atlas map: Astana - 51°10′ N, 71°26′ E; Almaty - 43°15′ N, 76°55′ E.\nа) Find the difference in latitude between the cities in degrees and minutes and convert it into kilometres along the meridian.\nә) Using the difference in longitude, find the difference in local (solar) time between the cities. In which city does the sun rise earlier?"
+   },
+   "oq_mwlvs3nu_okh8yy": {
+    "ru": "По карте истинный азимут от точки наблюдения на башню равен 75°. По данным на краю карты магнитное склонение восточное, 8°.\nа) Определите магнитный азимут направления на башню.\nә) Найдите обратный истинный азимут от башни к точке наблюдения.\nб) Запишите румб прямого направления.",
+    "en": "On a map, the true azimuth from an observation point to a tower is 75°. According to the information at the edge of the map, the magnetic declination is 8° to the east.\nа) Determine the magnetic azimuth of the direction to the tower.\nә) Find the reverse true azimuth from the tower back to the observation point.\nб) Write the bearing (rhumb) of the forward direction."
+   },
+   "oq_mwlvsoyi_joilxo": {
+    "ru": "На карте между двумя утолщёнными горизонталями, подписанными 200 м и 300 м, находятся 3 тонкие горизонтали. Точка C расположена точно посередине между 2-й и 3-й тонкими горизонталями, считая от 200 м.\nа) Определите высоту сечения горизонталей.\nә) Вычислите абсолютную высоту точки C.",
+    "en": "On a map, there are 3 thin contour lines between two index contour lines labelled 200 m and 300 m. Point C lies exactly halfway between the 2nd and 3rd thin contour lines, counting from 200 m.\nа) Determine the contour interval.\nә) Calculate the absolute height of point C."
+   },
+   "oq_mwlvt2of_dqr8q9": {
+    "ru": "На карте меридианы изображены прямыми линиями, сходящимися в одной точке, а параллели - дугами окружностей с общим центром.\nа) Что это за проекция? Проецированием на какую геометрическую фигуру она получена?\nә) Почему эта проекция часто используется для карты Казахстана? Где проходит линия без искажений?",
+    "en": "On a map, the meridians are shown as straight lines meeting at one point, and the parallels as arcs of circles with a common centre.\nа) What projection is this? By projecting onto which geometric figure is it obtained?\nә) Why is this projection often used for a map of Kazakhstan? Where does the line with no distortion run?"
+   },
+   "oq_mwlvtph9_qhgqfg": {
+    "ru": "Листы международной карты масштаба 1:1 000 000 делятся по широте через 4°, по долготе через 6°. Ряды обозначаются латинскими буквами (A, B, C…) начиная от экватора, колонны нумеруются от 1 до 60 на восток от меридиана 180°.\nа) Определите границы листа M-43 по широте и долготе.\nә) Запишите номенклатуру листа, на котором находится Алматы (43°15′ с. ш., 76°55′ в. д.).\nб) Находится ли Астана (51°10′ с. ш., 71°26′ в. д.) на одном листе с Алматы? Обоснуйте ответ.",
+    "en": "Sheets of the international map at a scale of 1:1 000 000 are divided every 4° of latitude and every 6° of longitude. Rows are labelled with Latin letters (A, B, C…) starting from the equator, and columns are numbered from 1 to 60 eastward from the 180° meridian.\nа) Determine the latitude and longitude boundaries of sheet M-43.\nә) Write the nomenclature of the sheet on which Almaty (43°15′ N, 76°55′ E) is located.\nб) Is Astana (51°10′ N, 71°26′ E) on the same sheet as Almaty? Justify your answer."
+   },
+   "oq_mwlvucwu_rd2gir": {
+    "ru": "На карте масштаба 1:200 000 площадь озера составляет 3 см². Озеро перенесли на карту масштаба 1:50 000.\nа) Во сколько раз увеличатся линейные размеры озера и его площадь на карте? Сколько см² составит его площадь на новой карте?\nә) Вычислите реальную площадь озера в км².",
+    "en": "On a map with a scale of 1:200 000, the area of a lake is 3 cm². The lake was transferred to a map with a scale of 1:50 000.\nа) By how many times will the linear dimensions of the lake and its area on the map increase? What will its area be on the new map, in cm²?\nә) Calculate the actual area of the lake in km²."
+   }
+  }
+ }
+}

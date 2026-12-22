@@ -3,7 +3,47 @@
  * Firestore: open_sets/{id}
  * Images: HTTPS URLs only (no Firebase Storage upload)
  * Local fallback: localStorage geoland_open_sets
+ *
+ * Localised fields: title, description, question text and modelAnswer may be a plain
+ * string (legacy, treated as Kazakh) or a { kk, en, ru } map. Use OpenSets.text(v) to display.
  */
+const OPEN_SET_LANGS = ["kk", "ru", "en"];
+
+/** Plain string -> { kk: string, ru: "", en: "" }; map -> trimmed copy of its kk/ru/en */
+function openSetLangMap(v) {
+  const out = { kk: "", ru: "", en: "" };
+  if (v && typeof v === "object") {
+    OPEN_SET_LANGS.forEach((l) => {
+      out[l] = v[l] == null ? "" : String(v[l]).trim();
+    });
+  } else if (v != null) {
+    out.kk = String(v).trim();
+  }
+  return out;
+}
+
+/**
+ * Value to store: a plain string when only Kazakh is filled (legacy shape),
+ * otherwise a { kk, ru, en } map holding the non-empty languages.
+ */
+function openSetStoreValue(v) {
+  const m = openSetLangMap(v);
+  if (!m.ru && !m.en) return m.kk;
+  const out = {};
+  OPEN_SET_LANGS.forEach((l) => {
+    if (m[l]) out[l] = m[l];
+  });
+  return out;
+}
+
+/** Display text for the current (or given) language, falling back to Kazakh, then any filled language */
+function openSetText(v, lang) {
+  if (v == null) return "";
+  if (typeof v !== "object") return String(v);
+  const L = lang || (window.Lang && Lang.current) || "kk";
+  return v[L] || v.kk || v.ru || v.en || "";
+}
+
 const OpenSets = {
   LS_KEY: "geoland_open_sets",
 
@@ -85,16 +125,16 @@ const OpenSets = {
     const questions = (set.questions || []).map((q, i) => ({
       id: q.id || this._uid("oq"),
       order: i,
-      text: String(q.text || "").trim(),
+      text: openSetStoreValue(q.text),
       points: Math.max(0.5, Number(q.points) || 1),
       imageUrl: q.imageUrl || "",
-      modelAnswer: q.modelAnswer ? String(q.modelAnswer).trim() : "",
+      modelAnswer: openSetStoreValue(q.modelAnswer),
     }));
     const category = String(set.category || "").trim();
     const doc = {
       id: set.id || this._uid("os"),
-      title: String(set.title || "").trim() || "Open set",
-      description: String(set.description || "").trim(),
+      title: openSetText(set.title, "kk") ? openSetStoreValue(set.title) : "Open set",
+      description: openSetStoreValue(set.description),
       category: category || "mixed",
       published: !!set.published,
       createdBy: set.createdBy || username || "nursultan.utebayev",
@@ -164,5 +204,10 @@ const OpenSets = {
     };
   },
 };
+
+OpenSets.langs = OPEN_SET_LANGS;
+OpenSets.langMap = openSetLangMap;
+OpenSets.storeValue = openSetStoreValue;
+OpenSets.text = openSetText;
 
 window.OpenSets = OpenSets;

@@ -1,0 +1,164 @@
+{
+ "os_mwktznwm_snacxp": {
+  "title": {
+   "ru": "Пробный 1",
+   "en": "Trial 1"
+  },
+  "description": {
+   "ru": "Определение уровня учащегося",
+   "en": "Assessing the student's level"
+  },
+  "q": {
+   "oq_mwktznwm_49iqvq": {
+    "ru": "Как называется вертикальная проекция очага землетрясения (гипоцентра) на земную поверхность?\nA)\tСейсмограф\nB)\tМагнитуда\nC)\tЭпицентр\nD)\tИзосейста\nE)\tСейсмограмма",
+    "en": "What is the name of the vertical projection of the focus of an earthquake (hypocentre) onto the Earth's surface?\nA)\tSeismograph\nB)\tMagnitude\nC)\tEpicentre\nD)\tIsoseismal line\nE)\tSeismogram",
+    "mru": "Эпицентр",
+    "men": "Epicentre"
+   },
+   "oq_mwku0ciu_pamevu": {
+    "ru": "Какая из перечисленных горных пород является метаморфической?\nA)\tМрамор\nB)\tИзвестняк\nC)\tГранит\nD)\tПесчаник\nE)\tБазальт",
+    "en": "Which of the following rocks is a metamorphic rock?\nA)\tMarble\nB)\tLimestone\nC)\tGranite\nD)\tSandstone\nE)\tBasalt",
+    "mru": "Мрамор",
+    "men": "Marble"
+   },
+   "oq_mwku5fsp_eurr2q": {
+    "ru": "Какой минерал имеет твёрдость 7 по шкале Мооса?\nA)\tАпатит\nB)\tОртоклаз\nC)\tТопаз\nD)\tКорунд\nE)\tКварц",
+    "en": "Which mineral has a hardness of 7 on the Mohs scale?\nA)\tApatite\nB)\tOrthoclase\nC)\tTopaz\nD)\tCorundum\nE)\tQuartz",
+    "mru": "Кварц",
+    "men": "Quartz"
+   },
+   "oq_mwku6iov_ynqba2": {
+    "ru": "Как называется горная долина с U-образным поперечным профилем, образованная в результате эрозионной деятельности ледника?\nA)\tКаньон\nB)\tТрог\nC)\tОвраг\nD)\tКарстовая воронка\nE)\tЯрданг",
+    "en": "What is the name of a mountain valley with a U-shaped cross-section formed by the erosional action of a glacier?\nA)\tCanyon\nB)\tTrough (U-shaped valley)\nC)\tGully\nD)\tKarst sinkhole\nE)\tYardang",
+    "mru": "Трог",
+    "men": "Trough (U-shaped valley)"
+   },
+   "oq_mwku6xmx_g5t73k": {
+    "ru": "Как называется подвижный песчаный холм серповидной (в форме полумесяца) формы, образующийся в пустыне в результате аккумулятивной деятельности ветра?\nA)\tЯрданг\nB)\tТрог\nC)\tКар\nD)\tБалка\nE)\tБархан",
+    "en": "What is the name of the moving, crescent-shaped (half-moon) sand hill formed in a desert by the accumulative action of wind?\nA)\tYardang\nB)\tTrough\nC)\tCirque\nD)\tGully\nE)\tBarchan",
+    "mru": "Бархан",
+    "men": "Barchan"
+   },
+   "oq_mwku8eoa_vhdmvw": {
+    "ru": "Какой процесс является основной причиной формирования отвесного обрыва на морском берегу - клифа?\nA)\tАбразия\nB)\tАккумуляция\nC)\tДефляция\nD)\tСуффозия\nE)\tСолифлюкция",
+    "en": "Which process is the main cause of the formation of a steep sea cliff?\nA)\tAbrasion\nB)\tAccumulation\nC)\tDeflation\nD)\tSuffosion\nE)\tSolifluction",
+    "mru": "Абразия",
+    "men": "Abrasion"
+   },
+   "oq_mwku8rwm_kq1v59": {
+    "ru": "На плане масштаба 1:50 000 расстояние между двумя пунктами составляет 4 см. Каково это расстояние на местности?\nA)\t2 км\nB)\t200 м\nC)\t20 км\nD)\t4 км\nE)\t500 м",
+    "en": "On a plan with a scale of 1:50 000, the distance between two points is 4 cm. What is this distance on the ground?\nA)\t2 km\nB)\t200 m\nC)\t20 km\nD)\t4 km\nE)\t500 m",
+    "mru": "2 км",
+    "men": "2 km"
+   },
+   "oq_mwku978s_axq373": {
+    "ru": "Как называется метод получения информации об объектах на земной поверхности без непосредственного контакта с ними, с помощью самолёта, дрона или спутника?\nA)\tГлазомерная съёмка\nB)\tКартометрия\nC)\tМаршрутная съёмка\nD)\tСтационарное наблюдение\nE)\tДистанционное зондирование",
+    "en": "What is the name of the method of obtaining information about objects on the Earth's surface without direct contact with them, using an aircraft, a drone or a satellite?\nA)\tSketch (eye) survey\nB)\tCartometry\nC)\tRoute survey\nD)\tStationary observation\nE)\tRemote sensing",
+    "mru": "Дистанционное зондирование",
+    "men": "Remote sensing"
+   },
+   "oq_mwku9lvi_swfv13": {
+    "ru": "На топографической карте абсолютные высоты двух точек равны 150 м и 110 м, а расстояние между ними на местности составляет 2 км. Каков средний уклон склона (м/км)?\nA)\t10\nB)\t40\nC)\t20\nD)\t80\nE)\t2",
+    "en": "On a topographic map, the absolute heights of two points are 150 m and 110 m, and the distance between them on the ground is 2 km. What is the average slope of the hillside (m/km)?\nA)\t10\nB)\t40\nC)\t20\nD)\t80\nE)\t2",
+    "mru": "20",
+    "men": "20"
+   },
+   "oq_mwku9rz3_t4xl02": {
+    "ru": "Когда местное солнечное время в Гринвиче 12:00, сколько будет местное солнечное время в точке, расположенной на 60° восточной долготы?\nA)\t08:00\nB)\t10:00\nC)\t14:00\nD)\t18:00\nE)\t16:00",
+    "en": "When the local solar time at Greenwich is 12:00, what is the local solar time at a point located at 60° east longitude?\nA)\t08:00\nB)\t10:00\nC)\t14:00\nD)\t18:00\nE)\t16:00",
+    "mru": "08:00",
+    "men": "08:00"
+   },
+   "oq_mwkua6h7_xzw7zb": {
+    "ru": "С какого направления дуют постоянно дующие пассаты в тропических широтах Северного полушария?\nA)\tС юго-запада\nB)\tС северо-запада\nC)\tС северо-востока\nD)\tС юго-востока\nE)\tС запада",
+    "en": "From which direction do the steady trade winds blow in the tropical latitudes of the Northern Hemisphere?\nA)\tFrom the south-west\nB)\tFrom the north-west\nC)\tFrom the north-east\nD)\tFrom the south-east\nE)\tFrom the west",
+    "mru": "С северо-востока",
+    "men": "From the north-east"
+   },
+   "oq_mwkualoj_cupbvo": {
+    "ru": "Какое из перечисленных океанических течений является холодным?\nA)\tГольфстрим\nB)\tПеруанское (Гумбольдта) течение\nC)\tКуросио\nD)\tБразильское течение\nE)\tСеверо-Атлантическое течение",
+    "en": "Which of the following ocean currents is a cold current?\nA)\tGulf Stream\nB)\tPeru (Humboldt) Current\nC)\tKuroshio\nD)\tBrazil Current\nE)\tNorth Atlantic Current",
+    "mru": "Перуанское (Гумбольдта) течение",
+    "men": "Peru (Humboldt) Current"
+   },
+   "oq_mwkub650_u0kjrh": {
+    "ru": "В стране коэффициент рождаемости 22‰, коэффициент смертности 8‰. Каков естественный прирост населения?\nA)\t0,14 %\nB)\t2,2 %\nC)\t3,0 %\nD)\t1,4 %\nE)\t14 %",
+    "en": "In a country, the birth rate is 22‰ and the death rate is 8‰. What is the natural increase of the population?\nA)\t0.14 %\nB)\t2.2 %\nC)\t3.0 %\nD)\t1.4 %\nE)\t14 %",
+    "mru": "1,4 %",
+    "men": "1.4 %"
+   },
+   "oq_mwkubge1_h2osgz": {
+    "ru": "В какой из перечисленных стран процесс старения населения выражен наиболее ярко (очень высока доля людей старше 65 лет)?\nA)\tЯпония\nB)\tНигерия\nC)\tАфганистан\nD)\tНигер\nE)\tИндия",
+    "en": "In which of the following countries is the ageing of the population most pronounced (the share of people over 65 is very high)?\nA)\tJapan\nB)\tNigeria\nC)\tAfghanistan\nD)\tNiger\nE)\tIndia",
+    "mru": "Япония",
+    "men": "Japan"
+   },
+   "oq_mwkubu4q_iaifea": {
+    "ru": "Какой из перечисленных языков не относится к кыпчакской ветви тюркских языков?\nA)\tТатарский язык\nB)\tТурецкий язык\nC)\tКаракалпакский язык\nD)\tКыргызский язык\nE)\tБашкирский язык",
+    "en": "Which of the following languages does not belong to the Kipchak branch of the Turkic languages?\nA)\tTatar\nB)\tTurkish\nC)\tKarakalpak\nD)\tKyrgyz\nE)\tBashkir",
+    "mru": "Турецкий язык",
+    "men": "Turkish"
+   },
+   "oq_mwkuc352_s414bx": {
+    "ru": "Какая из перечисленных нефтедобывающих стран не является членом ОПЕК?\nA)\tСаудовская Аравия\nB)\tНорвегия\nC)\tИрак\nD)\tВенесуэла\nE)\tНигерия",
+    "en": "Which of the following oil-producing countries is not a member of OPEC?\nA)\tSaudi Arabia\nB)\tNorway\nC)\tIraq\nD)\tVenezuela\nE)\tNigeria",
+    "mru": "Норвегия",
+    "men": "Norway"
+   },
+   "oq_mwkuchba_duxqbt": {
+    "ru": "Какой вид транспорта преобладает в международных грузоперевозках по грузообороту?\nA)\tЖелезнодорожный транспорт\nB)\tАвтомобильный транспорт\nC)\tМорской транспорт\nD)\tВоздушный транспорт\nE)\tТрубопроводный транспорт",
+    "en": "Which mode of transport dominates international freight transport in terms of freight turnover?\nA)\tRail transport\nB)\tRoad transport\nC)\tSea transport\nD)\tAir transport\nE)\tPipeline transport",
+    "mru": "Морской транспорт",
+    "men": "Sea transport"
+   },
+   "oq_mwkucub3_k7yvew": {
+    "ru": "По добыче какого вида сырья Казахстан занимает первое место в мире?\nA)\tУран\nB)\tНефть\nC)\tУголь\nD)\tЗолото\nE)\tМедь",
+    "en": "For which raw material does Kazakhstan rank first in the world by production volume?\nA)\tUranium\nB)\tOil\nC)\tCoal\nD)\tGold\nE)\tCopper",
+    "mru": "Уран",
+    "men": "Uranium"
+   },
+   "oq_mwkud2ho_koeuum": {
+    "ru": "Какое из перечисленных государств является федеративным?\nA)\tФранция\nB)\tИталия\nC)\tПольша\nD)\tЯпония\nE)\tГермания",
+    "en": "Which of the following states is a federation?\nA)\tFrance\nB)\tItaly\nC)\tPoland\nD)\tJapan\nE)\tGermany",
+    "mru": "Германия",
+    "men": "Germany"
+   },
+   "oq_mwkudknk_xg4fq1": {
+    "ru": "Укажите государство, столица которого не является его крупнейшим городом.\nA)\tФранция\nB)\tТурция\nC)\tЯпония\nD)\tАргентина\nE)\tМексика",
+    "en": "Indicate the state whose capital is not its largest city.\nA)\tFrance\nB)\tTürkiye\nC)\tJapan\nD)\tArgentina\nE)\tMexico",
+    "mru": "Турция",
+    "men": "Türkiye"
+   },
+   "oq_mwkuduh8_ewgg30": {
+    "ru": "Какое из перечисленных государств имеет выход к морю?\nA)\tЭритрея\nB)\tЭфиопия\nC)\tЧад\nD)\tЛаос\nE)\tБутан",
+    "en": "Which of the following states has access to the sea?\nA)\tEritrea\nB)\tEthiopia\nC)\tChad\nD)\tLaos\nE)\tBhutan",
+    "mru": "Эритрея",
+    "men": "Eritrea"
+   },
+   "oq_mwkued1r_0fbomt": {
+    "ru": "С каким из перечисленных государств Казахстан не имеет общей сухопутной границы?\nA)\tКитай\nB)\tУзбекистан\nC)\tТаджикистан\nD)\tТуркменистан\nE)\tКыргызстан",
+    "en": "With which of the following states does Kazakhstan have no common land border?\nA)\tChina\nB)\tUzbekistan\nC)\tTajikistan\nD)\tTurkmenistan\nE)\tKyrgyzstan",
+    "mru": "Таджикистан",
+    "men": "Tajikistan"
+   },
+   "oq_mwkuexmn_uzkxvg": {
+    "ru": "Какое место занимает Казахстан среди стран мира по площади?\nA)\t5-е место\nB)\t7-е место\nC)\t11-е место\nD)\t13-е место\nE)\t9-е место",
+    "en": "What place does Kazakhstan hold among the countries of the world by area?\nA)\t5th place\nB)\t7th place\nC)\t11th place\nD)\t13th place\nE)\t9th place",
+    "mru": "9-е место",
+    "men": "9th place"
+   },
+   "oq_mwkufjal_kbn5js": {
+    "ru": "В какую из перечисленных международных организаций Казахстан не входит?\nA)\tСНГ\nB)\tНАТО\nC)\tОДКБ\nD)\tЕАЭС\nE)\tОрганизация тюркских государств",
+    "en": "Which of the following international organisations is Kazakhstan not a member of?\nA)\tCIS\nB)\tNATO\nC)\tCSTO\nD)\tEAEU\nE)\tOrganization of Turkic States",
+    "mru": "НАТО",
+    "men": "NATO"
+   },
+   "oq_mwkuftkb_grm46e": {
+    "ru": "Какая из перечисленных рек впадает в Каспийское море?\nA)\tЖайык (Урал)\nB)\tСырдарья\nC)\tИли\nD)\tИртыш\nE)\tЕсиль (Ишим)",
+    "en": "Which of the following rivers flows into the Caspian Sea?\nA)\tZhaiyk (Ural)\nB)\tSyr Darya\nC)\tIli\nD)\tIrtysh\nE)\tEsil (Ishim)",
+    "mru": "Жайык (Урал)",
+    "men": "Zhaiyk (Ural)"
+   }
+  }
+ }
+}

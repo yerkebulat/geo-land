@@ -1,0 +1,54 @@
+{
+ "os_mwktmtiw_26pjft": {
+  "title": {
+   "ru": "Геология",
+   "en": "Geology"
+  },
+  "description": {
+   "ru": "Задания для закрепления урока по разделу «Геология».",
+   "en": "Tasks to consolidate the lesson on the Geology section."
+  },
+  "q": {
+   "oq_mwktmtiw_zrvl2b": {
+    "ru": "Задание 1. (1 балл)\nИз какого слова какого языка происходит термин «минерал» и как он переводится на казахский язык?",
+    "en": "Task 1. (1 point)\nFrom which word, and from which language, does the term \"mineral\" come, and how is it translated into Kazakh?"
+   },
+   "oq_mwktp5md_2pnpft": {
+    "ru": "Задание 2. (3 балла)\nПо причине возникновения окраска минералов делится на три типа: собственная (идиохроматическая), связанная с механическими примесями (аллохроматическая) и ложная (псевдохроматическая). Кратко объясните причину каждого типа и приведите по одному примеру минерала для каждого.",
+    "en": "Task 2. (3 points)\nAccording to its cause, the colour of minerals is divided into three types: inherent (idiochromatic), caused by mechanical impurities (allochromatic) and false (pseudochromatic). Briefly explain the cause of each type and give one mineral example for each."
+   },
+   "oq_mwktpbkh_hyj7lo": {
+    "ru": "Задание 3. (3 балла)\n(а) Что такое блеск минерала?  [1]\n(ә) Разделите следующие минералы на три группы по типу блеска: металлический, полуметаллический, неметаллический. Минералы: пирит, гематит, галит, золото, хромит, кварц, галенит, магнетит.  [2]",
+    "en": "Task 3. (3 points)\n(а) What is the lustre of a mineral?  [1]\n(ә) Divide the following minerals into three groups by type of lustre: metallic, submetallic, non-metallic. Minerals: pyrite, hematite, halite, gold, chromite, quartz, galena, magnetite.  [2]"
+   },
+   "oq_mwktpk1w_z6kr0i": {
+    "ru": "Задание 4. (2 балла)\n(а) В каком году и кем была предложена шкала относительной твёрдости минералов?  [1]\n(ә) Запишите эталонные минералы, соответствующие 1, 3, 7 и 10 степеням твёрдости шкалы.  [1]",
+    "en": "Task 4. (2 points)\n(а) In what year and by whom was the scale of relative hardness of minerals proposed?  [1]\n(ә) Write the reference minerals corresponding to hardness grades 1, 3, 7 and 10 of the scale.  [1]"
+   },
+   "oq_mwktpp88_tudbni": {
+    "ru": "Задание 5. (3 балла)\n(а) В чём разница между спайностью и изломом минерала?  [2]\n(ә) Как характеризуется кварц по этим двум свойствам?  [1]",
+    "en": "Task 5. (3 points)\n(а) What is the difference between the cleavage and the fracture of a mineral?  [2]\n(ә) How is quartz characterised by these two properties?  [1]"
+   },
+   "oq_mwktps5d_n472xz": {
+    "ru": "Задание 6. (3 балла)\nКальцит, доломит и магнезит - карбонатные минералы, похожие по внешнему виду. Как их можно различить с помощью реакции с 5–10 % соляной кислотой? Опишите реакцию каждого минерала.",
+    "en": "Task 6. (3 points)\nCalcite, dolomite and magnesite are carbonate minerals that look similar. How can they be distinguished by reacting them with 5–10 % hydrochloric acid? Describe the reaction of each mineral."
+   },
+   "oq_mwktpx5t_0od837": {
+    "ru": "Задание 7. (3 балла)\n(а) Названия фанерозойских складчатостей даны вперемешку: альпийская, каледонская, киммерийская, салаирская, герцинская. Запишите их по порядку от древней к молодой.  [2]\n(ә) Какая из этих складчатостей самая молодая? Назовите две области или горные системы в её зоне, где часто происходят землетрясения.  [1]",
+    "en": "Task 7. (3 points)\n(а) The names of the Phanerozoic orogenies are given in mixed order: Alpine, Caledonian, Cimmerian, Salair, Hercynian. Write them in order from oldest to youngest.  [2]\n(ә) Which of these orogenies is the youngest? Name two regions or mountain systems in its area where earthquakes occur frequently.  [1]"
+   },
+   "oq_mwktq5dk_vw55re": {
+    "ru": "Задание 8. (3 балла)\n(а) Когда проходила каледонская складчатость и в честь какого места она названа?  [1]\n(ә) Назовите две области на территории Казахстана и в прилегающих к ней районах, где развита каледонская складчатость.  [1]\n(б) Назовите один из геологических признаков, характерных для каледонид.  [1]",
+    "en": "Task 8. (3 points)\n(а) When did the Caledonian orogeny take place, and after which place is it named?  [1]\n(ә) Name two areas in Kazakhstan and adjacent to it where the Caledonian orogeny developed.  [1]\n(б) Name one geological feature characteristic of the Caledonides.  [1]"
+   },
+   "oq_mwktq7sb_93x337": {
+    "ru": "Задание 9. (3 балла)\n(а) Запишите шесть периодов палеозойской эры по порядку от древнего к молодому.  [1]\n(ә) Названия каких периодов происходят от названий древних племён?  [1]\n(б) Укажите любые два периода, названия которых происходят от географических названий, и напишите, откуда произошли эти названия.  [1]",
+    "en": "Task 9. (3 points)\n(а) Write the six periods of the Paleozoic era in order from oldest to youngest.  [1]\n(ә) The names of which periods come from the names of ancient tribes?  [1]\n(б) Name any two periods whose names come from geographical names, and write where those names come from.  [1]"
+   },
+   "oq_mwktqd6y_xhc807": {
+    "ru": "Задание 10. (4 балла)\n(а) Назовите по порядку три периода мезозойской эры.  [1]\n(ә) Назовите два массовых вымирания в истории Земли, которые ограничивают начало и конец мезозойской эры.  [1]\n(б) Откуда произошли названия юрского и мелового периодов?  [1]\n(в) Мезозой начался 251,9 млн лет назад и закончился 66,0 млн лет назад. Вычислите его приблизительную продолжительность.  [1]",
+    "en": "Task 10. (4 points)\n(а) Name the three periods of the Mesozoic era in order.  [1]\n(ә) Name the two mass extinction events in Earth's history that mark the beginning and the end of the Mesozoic era.  [1]\n(б) Where do the names of the Jurassic and Cretaceous periods come from?  [1]\n(в) The Mesozoic began 251.9 million years ago and ended 66.0 million years ago. Calculate its approximate duration.  [1]"
+   }
+  }
+ }
+}

@@ -1,0 +1,2210 @@
+[
+ {
+  "id": "os_mwktmtiw_26pjft",
+  "updatedAt": "2026-11-18T09:02:06.990Z",
+  "createdBy": "nursultan.utebayev",
+  "createdAt": "2026-11-17T15:05:56.761Z",
+  "title": {
+   "kk": "Геология",
+   "ru": "Геология",
+   "en": "Geology"
+  },
+  "description": {
+   "kk": "Геология бөлімі бойынша сабақты бекіту тапсырмалары.",
+   "ru": "Задания для закрепления урока по разделу «Геология».",
+   "en": "Tasks to consolidate the lesson on the Geology section."
+  },
+  "totalPoints": 28,
+  "questionCount": 10,
+  "published": true,
+  "questions": [
+   {
+    "text": {
+     "kk": "1-тапсырма. (1 балл)\n«Минерал» термині қай тілдегі қандай сөзден шыққан және ол қазақ тіліне қалай аударылады?",
+     "ru": "Задание 1. (1 балл)\nИз какого слова какого языка происходит термин «минерал» и как он переводится на казахский язык?",
+     "en": "Task 1. (1 point)\nFrom which word, and from which language, does the term \"mineral\" come, and how is it translated into Kazakh?"
+    },
+    "imageUrl": "",
+    "modelAnswer": "",
+    "points": 1,
+    "id": "oq_mwktmtiw_zrvl2b",
+    "order": 0
+   },
+   {
+    "points": 3,
+    "text": {
+     "kk": "2-тапсырма. (3 балл)\nМинерал түсі пайда болу себебіне қарай үш түрге бөлінеді: өзіндік (идиохроматикалық), механикалық қосындыларға байланысты (аллохроматикалық) және жалған (псевдохроматикалық). Әр түрдің себебін қысқаша түсіндіріп, әрқайсысына бір минерал мысалын келтіріңіз.",
+     "ru": "Задание 2. (3 балла)\nПо причине возникновения окраска минералов делится на три типа: собственная (идиохроматическая), связанная с механическими примесями (аллохроматическая) и ложная (псевдохроматическая). Кратко объясните причину каждого типа и приведите по одному примеру минерала для каждого.",
+     "en": "Task 2. (3 points)\nAccording to its cause, the colour of minerals is divided into three types: inherent (idiochromatic), caused by mechanical impurities (allochromatic) and false (pseudochromatic). Briefly explain the cause of each type and give one mineral example for each."
+    },
+    "imageUrl": "",
+    "modelAnswer": "",
+    "id": "oq_mwktp5md_2pnpft",
+    "order": 1
+   },
+   {
+    "modelAnswer": "",
+    "imageUrl": "",
+    "points": 3,
+    "order": 2,
+    "text": {
+     "kk": "3-тапсырма. (3 балл)\n(а) Минералдың жылтырлығы деген не?  [1]\n(ә) Мына минералдарды жылтырлық түрі бойынша үш топқа бөліңіз: металдық, жартылай металдық, металдық емес. Минералдар: пирит, гематит, галит, алтын, хромит, кварц, галенит, магнетит.  [2]",
+     "ru": "Задание 3. (3 балла)\n(а) Что такое блеск минерала?  [1]\n(ә) Разделите следующие минералы на три группы по типу блеска: металлический, полуметаллический, неметаллический. Минералы: пирит, гематит, галит, золото, хромит, кварц, галенит, магнетит.  [2]",
+     "en": "Task 3. (3 points)\n(а) What is the lustre of a mineral?  [1]\n(ә) Divide the following minerals into three groups by type of lustre: metallic, submetallic, non-metallic. Minerals: pyrite, hematite, halite, gold, chromite, quartz, galena, magnetite.  [2]"
+    },
+    "id": "oq_mwktpbkh_hyj7lo"
+   },
+   {
+    "order": 3,
+    "imageUrl": "",
+    "id": "oq_mwktpk1w_z6kr0i",
+    "modelAnswer": "",
+    "text": {
+     "kk": "4-тапсырма. (2 балл)\n(а) Минералдардың салыстырмалы қаттылық шкаласын қай жылы және кім ұсынды?  [1]\n(ә) Шкаланың 1, 3, 7 және 10 қаттылық дәрежелеріне сәйкес келетін эталон минералдарды жазыңыз.  [1]",
+     "ru": "Задание 4. (2 балла)\n(а) В каком году и кем была предложена шкала относительной твёрдости минералов?  [1]\n(ә) Запишите эталонные минералы, соответствующие 1, 3, 7 и 10 степеням твёрдости шкалы.  [1]",
+     "en": "Task 4. (2 points)\n(а) In what year and by whom was the scale of relative hardness of minerals proposed?  [1]\n(ә) Write the reference minerals corresponding to hardness grades 1, 3, 7 and 10 of the scale.  [1]"
+    },
+    "points": 2
+   },
+   {
+    "modelAnswer": "",
+    "order": 4,
+    "points": 3,
+    "id": "oq_mwktpp88_tudbni",
+    "imageUrl": "",
+    "text": {
+     "kk": "5-тапсырма. (3 балл)\n(а) Минералдың бөлінуі мен сынығының айырмашылығы неде?  [2]\n(ә) Кварц осы екі қасиет бойынша қалай сипатталады?  [1]",
+     "ru": "Задание 5. (3 балла)\n(а) В чём разница между спайностью и изломом минерала?  [2]\n(ә) Как характеризуется кварц по этим двум свойствам?  [1]",
+     "en": "Task 5. (3 points)\n(а) What is the difference between the cleavage and the fracture of a mineral?  [2]\n(ә) How is quartz characterised by these two properties?  [1]"
+    }
+   },
+   {
+    "imageUrl": "",
+    "id": "oq_mwktps5d_n472xz",
+    "text": {
+     "kk": "6-тапсырма. (3 балл)\nКальцит, доломит және магнезит - сыртқы түрі ұқсас карбонат минералдары. Оларды 5–10 % тұз қышқылымен әрекеттестіру арқылы қалай ажыратуға болады? Әр минералдың реакциясын сипаттаңыз.",
+     "ru": "Задание 6. (3 балла)\nКальцит, доломит и магнезит - карбонатные минералы, похожие по внешнему виду. Как их можно различить с помощью реакции с 5–10 % соляной кислотой? Опишите реакцию каждого минерала.",
+     "en": "Task 6. (3 points)\nCalcite, dolomite and magnesite are carbonate minerals that look similar. How can they be distinguished by reacting them with 5–10 % hydrochloric acid? Describe the reaction of each mineral."
+    },
+    "points": 3,
+    "modelAnswer": "",
+    "order": 5
+   },
+   {
+    "id": "oq_mwktpx5t_0od837",
+    "imageUrl": "",
+    "order": 6,
+    "points": 3,
+    "text": {
+     "kk": "7-тапсырма. (3 балл)\n(а) Фанерозой қатпарлықтарының аттары араласып берілген: Альпі, Каледон, Киммерий, Салаир, Герцин. Оларды көнеден жасқа қарай ретімен жазыңыз.  [2]\n(ә) Осы қатпарлықтардың ішінде ең жасы қайсысы? Оның аймағында жер сілкінісі жиі болатын екі аймақты немесе таулы жүйені атаңыз.  [1]",
+     "ru": "Задание 7. (3 балла)\n(а) Названия фанерозойских складчатостей даны вперемешку: альпийская, каледонская, киммерийская, салаирская, герцинская. Запишите их по порядку от древней к молодой.  [2]\n(ә) Какая из этих складчатостей самая молодая? Назовите две области или горные системы в её зоне, где часто происходят землетрясения.  [1]",
+     "en": "Task 7. (3 points)\n(а) The names of the Phanerozoic orogenies are given in mixed order: Alpine, Caledonian, Cimmerian, Salair, Hercynian. Write them in order from oldest to youngest.  [2]\n(ә) Which of these orogenies is the youngest? Name two regions or mountain systems in its area where earthquakes occur frequently.  [1]"
+    },
+    "modelAnswer": ""
+   },
+   {
+    "imageUrl": "",
+    "id": "oq_mwktq5dk_vw55re",
+    "text": {
+     "kk": "8-тапсырма. (3 балл)\n(а) Каледон қатпарлығы қай уақытта өтті және ол қай жердің атымен аталған?  [1]\n(ә) Каледон қатпарлығы дамыған Қазақстан аумағындағы және оған іргелес екі аймақты атаңыз.  [1]\n(б) Каледонидтерге тән геологиялық белгілердің бірін атаңыз.  [1]",
+     "ru": "Задание 8. (3 балла)\n(а) Когда проходила каледонская складчатость и в честь какого места она названа?  [1]\n(ә) Назовите две области на территории Казахстана и в прилегающих к ней районах, где развита каледонская складчатость.  [1]\n(б) Назовите один из геологических признаков, характерных для каледонид.  [1]",
+     "en": "Task 8. (3 points)\n(а) When did the Caledonian orogeny take place, and after which place is it named?  [1]\n(ә) Name two areas in Kazakhstan and adjacent to it where the Caledonian orogeny developed.  [1]\n(б) Name one geological feature characteristic of the Caledonides.  [1]"
+    },
+    "points": 3,
+    "order": 7,
+    "modelAnswer": ""
+   },
+   {
+    "order": 8,
+    "imageUrl": "",
+    "id": "oq_mwktq7sb_93x337",
+    "text": {
+     "kk": "9-тапсырма. (3 балл)\n(а) Палеозой дәуірінің алты кезеңін көнеден жасқа қарай ретімен жазыңыз.  [1]\n(ә) Қай кезеңдердің атауы ежелгі тайпалардың атынан шыққан?  [1]\n(б) Атауы географиялық атаудан шыққан кезеңдердің кез келген екеуін көрсетіп, ол атаулардың қайдан шыққанын жазыңыз.  [1]",
+     "ru": "Задание 9. (3 балла)\n(а) Запишите шесть периодов палеозойской эры по порядку от древнего к молодому.  [1]\n(ә) Названия каких периодов происходят от названий древних племён?  [1]\n(б) Укажите любые два периода, названия которых происходят от географических названий, и напишите, откуда произошли эти названия.  [1]",
+     "en": "Task 9. (3 points)\n(а) Write the six periods of the Paleozoic era in order from oldest to youngest.  [1]\n(ә) The names of which periods come from the names of ancient tribes?  [1]\n(б) Name any two periods whose names come from geographical names, and write where those names come from.  [1]"
+    },
+    "points": 3,
+    "modelAnswer": ""
+   },
+   {
+    "modelAnswer": "",
+    "order": 9,
+    "imageUrl": "",
+    "id": "oq_mwktqd6y_xhc807",
+    "points": 4,
+    "text": {
+     "kk": "10-тапсырма. (4 балл)\n(а) Мезозой дәуірінің үш кезеңін ретімен атаңыз.  [1]\n(ә) Мезозой дәуірінің басы мен соңын шектейтін, Жер тарихындағы екі жаппай жойылу оқиғасын атаңыз.  [1]\n(б) Юра және Бор кезеңдерінің атаулары қайдан шыққан?  [1]\n(в) Мезозой 251,9 млн жыл бұрын басталып, 66,0 млн жыл бұрын аяқталды. Оның шамамен ұзақтығын есептеңіз.  [1]",
+     "ru": "Задание 10. (4 балла)\n(а) Назовите по порядку три периода мезозойской эры.  [1]\n(ә) Назовите два массовых вымирания в истории Земли, которые ограничивают начало и конец мезозойской эры.  [1]\n(б) Откуда произошли названия юрского и мелового периодов?  [1]\n(в) Мезозой начался 251,9 млн лет назад и закончился 66,0 млн лет назад. Вычислите его приблизительную продолжительность.  [1]",
+     "en": "Task 10. (4 points)\n(а) Name the three periods of the Mesozoic era in order.  [1]\n(ә) Name the two mass extinction events in Earth's history that mark the beginning and the end of the Mesozoic era.  [1]\n(б) Where do the names of the Jurassic and Cretaceous periods come from?  [1]\n(в) The Mesozoic began 251.9 million years ago and ended 66.0 million years ago. Calculate its approximate duration.  [1]"
+    }
+   }
+  ],
+  "category": "geology"
+ },
+ {
+  "updatedAt": "2026-11-17T15:25:03.166Z",
+  "totalPoints": 25,
+  "description": {
+   "kk": "Оқушы деңгейін анықтау",
+   "ru": "Определение уровня учащегося",
+   "en": "Assessing the student's level"
+  },
+  "createdAt": "2026-11-17T15:13:41.673Z",
+  "createdBy": "nursultan.utebayev",
+  "title": {
+   "kk": "Сынама 1",
+   "ru": "Пробный 1",
+   "en": "Trial 1"
+  },
+  "category": "mixed",
+  "published": true,
+  "questions": [
+   {
+    "imageUrl": "",
+    "text": {
+     "kk": "Жер сілкінісі ошағының (гипоцентрдің) жер бетіндегі тік проекциясы қалай аталады?\nA)\tСейсмограф\nB)\tМагнитуда\nC)\tЭпицентр\nD)\tИзосейста\nE)\tСейсмограмма",
+     "ru": "Как называется вертикальная проекция очага землетрясения (гипоцентра) на земную поверхность?\nA)\tСейсмограф\nB)\tМагнитуда\nC)\tЭпицентр\nD)\tИзосейста\nE)\tСейсмограмма",
+     "en": "What is the name of the vertical projection of the focus of an earthquake (hypocentre) onto the Earth's surface?\nA)\tSeismograph\nB)\tMagnitude\nC)\tEpicentre\nD)\tIsoseismal line\nE)\tSeismogram"
+    },
+    "id": "oq_mwktznwm_49iqvq",
+    "modelAnswer": {
+     "kk": "Эпицентр",
+     "ru": "Эпицентр",
+     "en": "Epicentre"
+    },
+    "points": 1,
+    "order": 0
+   },
+   {
+    "order": 1,
+    "imageUrl": "",
+    "modelAnswer": {
+     "kk": "Мрамор",
+     "ru": "Мрамор",
+     "en": "Marble"
+    },
+    "text": {
+     "kk": "Төмендегі тау жыныстарының қайсысы метаморфтық жыныс болып табылады?\nA)\tМрамор\nB)\tӘктас\nC)\tГранит\nD)\tҚұмтас\nE)\tБазальт",
+     "ru": "Какая из перечисленных горных пород является метаморфической?\nA)\tМрамор\nB)\tИзвестняк\nC)\tГранит\nD)\tПесчаник\nE)\tБазальт",
+     "en": "Which of the following rocks is a metamorphic rock?\nA)\tMarble\nB)\tLimestone\nC)\tGranite\nD)\tSandstone\nE)\tBasalt"
+    },
+    "id": "oq_mwku0ciu_pamevu",
+    "points": 1
+   },
+   {
+    "points": 1,
+    "id": "oq_mwku5fsp_eurr2q",
+    "text": {
+     "kk": "Моос шкаласы бойынша қаттылығы 7-ге тең минерал қайсы?\nA)\tАпатит\nB)\tОртоклаз\nC)\tТопаз\nD)\tКорунд\nE)\tКварц",
+     "ru": "Какой минерал имеет твёрдость 7 по шкале Мооса?\nA)\tАпатит\nB)\tОртоклаз\nC)\tТопаз\nD)\tКорунд\nE)\tКварц",
+     "en": "Which mineral has a hardness of 7 on the Mohs scale?\nA)\tApatite\nB)\tOrthoclase\nC)\tTopaz\nD)\tCorundum\nE)\tQuartz"
+    },
+    "modelAnswer": {
+     "kk": "Кварц",
+     "ru": "Кварц",
+     "en": "Quartz"
+    },
+    "order": 2,
+    "imageUrl": ""
+   },
+   {
+    "order": 3,
+    "modelAnswer": {
+     "kk": "Трог",
+     "ru": "Трог",
+     "en": "Trough (U-shaped valley)"
+    },
+    "points": 1,
+    "id": "oq_mwku6iov_ynqba2",
+    "imageUrl": "",
+    "text": {
+     "kk": "Мұздықтың эрозиялық әрекеті нәтижесінде түзілген, көлденең қимасы U-тәрізді тау аңғары қалай аталады?\nA)\tКаньон\nB)\tТрог\nC)\tЖыра\nD)\tКарст воронкасы\nE)\tЯрданг",
+     "ru": "Как называется горная долина с U-образным поперечным профилем, образованная в результате эрозионной деятельности ледника?\nA)\tКаньон\nB)\tТрог\nC)\tОвраг\nD)\tКарстовая воронка\nE)\tЯрданг",
+     "en": "What is the name of a mountain valley with a U-shaped cross-section formed by the erosional action of a glacier?\nA)\tCanyon\nB)\tTrough (U-shaped valley)\nC)\tGully\nD)\tKarst sinkhole\nE)\tYardang"
+    }
+   },
+   {
+    "order": 4,
+    "points": 1,
+    "id": "oq_mwku6xmx_g5t73k",
+    "text": {
+     "kk": "Шөлдегі желдің аккумулятивті әрекетінен түзілетін, орақ (жарты ай) тәрізді жылжымалы құм төбесі қалай аталады?\nA)\tЯрданг\nB)\tТрог\nC)\tКар\nD)\tСай\nE)\tБархан",
+     "ru": "Как называется подвижный песчаный холм серповидной (в форме полумесяца) формы, образующийся в пустыне в результате аккумулятивной деятельности ветра?\nA)\tЯрданг\nB)\tТрог\nC)\tКар\nD)\tБалка\nE)\tБархан",
+     "en": "What is the name of the moving, crescent-shaped (half-moon) sand hill formed in a desert by the accumulative action of wind?\nA)\tYardang\nB)\tTrough\nC)\tCirque\nD)\tGully\nE)\tBarchan"
+    },
+    "imageUrl": "",
+    "modelAnswer": {
+     "kk": "Бархан",
+     "ru": "Бархан",
+     "en": "Barchan"
+    }
+   },
+   {
+    "imageUrl": "",
+    "order": 5,
+    "text": {
+     "kk": "Теңіз жағалауындағы тік жарқабақ - клифтің қалыптасуына негізгі себепші процесс қайсы?\nA)\tАбразия\nB)\tАккумуляция\nC)\tДефляция\nD)\tСуффозия\nE)\tСолифлюкция",
+     "ru": "Какой процесс является основной причиной формирования отвесного обрыва на морском берегу - клифа?\nA)\tАбразия\nB)\tАккумуляция\nC)\tДефляция\nD)\tСуффозия\nE)\tСолифлюкция",
+     "en": "Which process is the main cause of the formation of a steep sea cliff?\nA)\tAbrasion\nB)\tAccumulation\nC)\tDeflation\nD)\tSuffosion\nE)\tSolifluction"
+    },
+    "modelAnswer": {
+     "kk": "Абразия",
+     "ru": "Абразия",
+     "en": "Abrasion"
+    },
+    "points": 1,
+    "id": "oq_mwku8eoa_vhdmvw"
+   },
+   {
+    "text": {
+     "kk": "Масштабы 1:50 000 планда екі пункттің арақашықтығы 4 см. Жергілікті жерде бұл арақашықтық қанша?\nA)\t2 км\nB)\t200 м\nC)\t20 км\nD)\t4 км\nE)\t500 м",
+     "ru": "На плане масштаба 1:50 000 расстояние между двумя пунктами составляет 4 см. Каково это расстояние на местности?\nA)\t2 км\nB)\t200 м\nC)\t20 км\nD)\t4 км\nE)\t500 м",
+     "en": "On a plan with a scale of 1:50 000, the distance between two points is 4 cm. What is this distance on the ground?\nA)\t2 km\nB)\t200 m\nC)\t20 km\nD)\t4 km\nE)\t500 m"
+    },
+    "modelAnswer": {
+     "kk": "2 км",
+     "ru": "2 км",
+     "en": "2 km"
+    },
+    "id": "oq_mwku8rwm_kq1v59",
+    "points": 1,
+    "imageUrl": "",
+    "order": 6
+   },
+   {
+    "modelAnswer": {
+     "kk": "Қашықтан зондтау",
+     "ru": "Дистанционное зондирование",
+     "en": "Remote sensing"
+    },
+    "id": "oq_mwku978s_axq373",
+    "order": 7,
+    "imageUrl": "",
+    "points": 1,
+    "text": {
+     "kk": "Жер бетіндегі объектілер туралы ақпаратты олармен тікелей жанаспай, ұшақ, дрон немесе жер серігі арқылы алу әдісі қалай аталады?\nA)\tКөзбен шолып түсіру\nB)\tКартометрия\nC)\tМаршруттық түсірілім\nD)\tСтационарлық бақылау\nE)\tҚашықтан зондтау",
+     "ru": "Как называется метод получения информации об объектах на земной поверхности без непосредственного контакта с ними, с помощью самолёта, дрона или спутника?\nA)\tГлазомерная съёмка\nB)\tКартометрия\nC)\tМаршрутная съёмка\nD)\tСтационарное наблюдение\nE)\tДистанционное зондирование",
+     "en": "What is the name of the method of obtaining information about objects on the Earth's surface without direct contact with them, using an aircraft, a drone or a satellite?\nA)\tSketch (eye) survey\nB)\tCartometry\nC)\tRoute survey\nD)\tStationary observation\nE)\tRemote sensing"
+    }
+   },
+   {
+    "points": 1,
+    "modelAnswer": {
+     "kk": "20",
+     "ru": "20",
+     "en": "20"
+    },
+    "order": 8,
+    "id": "oq_mwku9lvi_swfv13",
+    "text": {
+     "kk": "Топографиялық картада екі нүктенің абсолют биіктіктері 150 м және 110 м, ал олардың арақашықтығы жергілікті жерде 2 км. Беткейдің орташа еңісі қанша (м/км)?\nA)\t10\nB)\t40\nC)\t20\nD)\t80\nE)\t2",
+     "ru": "На топографической карте абсолютные высоты двух точек равны 150 м и 110 м, а расстояние между ними на местности составляет 2 км. Каков средний уклон склона (м/км)?\nA)\t10\nB)\t40\nC)\t20\nD)\t80\nE)\t2",
+     "en": "On a topographic map, the absolute heights of two points are 150 m and 110 m, and the distance between them on the ground is 2 km. What is the average slope of the hillside (m/km)?\nA)\t10\nB)\t40\nC)\t20\nD)\t80\nE)\t2"
+    },
+    "imageUrl": ""
+   },
+   {
+    "text": {
+     "kk": "Гринвичте жергілікті күн уақыты 12:00 болғанда, 60° шығыс бойлықта орналасқан нүктеде жергілікті күн уақыты қанша болады?\nA)\t08:00\nB)\t10:00\nC)\t14:00\nD)\t18:00\nE)\t16:00",
+     "ru": "Когда местное солнечное время в Гринвиче 12:00, сколько будет местное солнечное время в точке, расположенной на 60° восточной долготы?\nA)\t08:00\nB)\t10:00\nC)\t14:00\nD)\t18:00\nE)\t16:00",
+     "en": "When the local solar time at Greenwich is 12:00, what is the local solar time at a point located at 60° east longitude?\nA)\t08:00\nB)\t10:00\nC)\t14:00\nD)\t18:00\nE)\t16:00"
+    },
+    "id": "oq_mwku9rz3_t4xl02",
+    "points": 1,
+    "imageUrl": "",
+    "modelAnswer": {
+     "kk": "08:00",
+     "ru": "08:00",
+     "en": "08:00"
+    },
+    "order": 9
+   },
+   {
+    "modelAnswer": {
+     "kk": "Солтүстік-шығыстан",
+     "ru": "С северо-востока",
+     "en": "From the north-east"
+    },
+    "order": 10,
+    "text": {
+     "kk": "Солтүстік жарты шардың тропиктік ендіктерінде тұрақты соғатын пассат желдері қай бағыттан соғады?\nA)\tОңтүстік-батыстан\nB)\tСолтүстік-батыстан\nC)\tСолтүстік-шығыстан\nD)\tОңтүстік-шығыстан\nE)\tБатыстан",
+     "ru": "С какого направления дуют постоянно дующие пассаты в тропических широтах Северного полушария?\nA)\tС юго-запада\nB)\tС северо-запада\nC)\tС северо-востока\nD)\tС юго-востока\nE)\tС запада",
+     "en": "From which direction do the steady trade winds blow in the tropical latitudes of the Northern Hemisphere?\nA)\tFrom the south-west\nB)\tFrom the north-west\nC)\tFrom the north-east\nD)\tFrom the south-east\nE)\tFrom the west"
+    },
+    "points": 1,
+    "imageUrl": "",
+    "id": "oq_mwkua6h7_xzw7zb"
+   },
+   {
+    "id": "oq_mwkualoj_cupbvo",
+    "modelAnswer": {
+     "kk": "Перу (Гумбольдт) ағысы",
+     "ru": "Перуанское (Гумбольдта) течение",
+     "en": "Peru (Humboldt) Current"
+    },
+    "order": 11,
+    "text": {
+     "kk": "Төмендегі мұхит ағыстарының қайсысы суық ағыс болып табылады?\nA)\tГольфстрим\nB)\tПеру (Гумбольдт) ағысы\nC)\tКуросио\nD)\tБразилия ағысы\nE)\tСолтүстік Атлант ағысы",
+     "ru": "Какое из перечисленных океанических течений является холодным?\nA)\tГольфстрим\nB)\tПеруанское (Гумбольдта) течение\nC)\tКуросио\nD)\tБразильское течение\nE)\tСеверо-Атлантическое течение",
+     "en": "Which of the following ocean currents is a cold current?\nA)\tGulf Stream\nB)\tPeru (Humboldt) Current\nC)\tKuroshio\nD)\tBrazil Current\nE)\tNorth Atlantic Current"
+    },
+    "imageUrl": "",
+    "points": 1
+   },
+   {
+    "points": 1,
+    "modelAnswer": {
+     "kk": "1,4 %",
+     "ru": "1,4 %",
+     "en": "1.4 %"
+    },
+    "id": "oq_mwkub650_u0kjrh",
+    "text": {
+     "kk": "Елде туу коэффициенті 22‰, өлім коэффициенті 8‰. Халықтың табиғи өсімі қанша?\nA)\t0,14 %\nB)\t2,2 %\nC)\t3,0 %\nD)\t1,4 %\nE)\t14 %",
+     "ru": "В стране коэффициент рождаемости 22‰, коэффициент смертности 8‰. Каков естественный прирост населения?\nA)\t0,14 %\nB)\t2,2 %\nC)\t3,0 %\nD)\t1,4 %\nE)\t14 %",
+     "en": "In a country, the birth rate is 22‰ and the death rate is 8‰. What is the natural increase of the population?\nA)\t0.14 %\nB)\t2.2 %\nC)\t3.0 %\nD)\t1.4 %\nE)\t14 %"
+    },
+    "imageUrl": "",
+    "order": 12
+   },
+   {
+    "points": 1,
+    "text": {
+     "kk": "Төмендегі елдердің қайсысында халықтың қартаю үдерісі ең айқын байқалады (65 жастан асқандардың үлесі өте жоғары)?\nA)\tЖапония\nB)\tНигерия\nC)\tАуғанстан\nD)\tНигер\nE)\tҮндістан",
+     "ru": "В какой из перечисленных стран процесс старения населения выражен наиболее ярко (очень высока доля людей старше 65 лет)?\nA)\tЯпония\nB)\tНигерия\nC)\tАфганистан\nD)\tНигер\nE)\tИндия",
+     "en": "In which of the following countries is the ageing of the population most pronounced (the share of people over 65 is very high)?\nA)\tJapan\nB)\tNigeria\nC)\tAfghanistan\nD)\tNiger\nE)\tIndia"
+    },
+    "imageUrl": "",
+    "id": "oq_mwkubge1_h2osgz",
+    "modelAnswer": {
+     "kk": "Жапония",
+     "ru": "Япония",
+     "en": "Japan"
+    },
+    "order": 13
+   },
+   {
+    "id": "oq_mwkubu4q_iaifea",
+    "modelAnswer": {
+     "kk": "Түрік тілі",
+     "ru": "Турецкий язык",
+     "en": "Turkish"
+    },
+    "order": 14,
+    "text": {
+     "kk": "Төмендегі тілдердің қайсысы түркі тілдерінің қыпшақ тармағына жатпайды?\nA)\tТатар тілі\nB)\tТүрік тілі\nC)\tҚарақалпақ тілі\nD)\tҚырғыз тілі\nE)\tБашқұрт тілі",
+     "ru": "Какой из перечисленных языков не относится к кыпчакской ветви тюркских языков?\nA)\tТатарский язык\nB)\tТурецкий язык\nC)\tКаракалпакский язык\nD)\tКыргызский язык\nE)\tБашкирский язык",
+     "en": "Which of the following languages does not belong to the Kipchak branch of the Turkic languages?\nA)\tTatar\nB)\tTurkish\nC)\tKarakalpak\nD)\tKyrgyz\nE)\tBashkir"
+    },
+    "points": 1,
+    "imageUrl": ""
+   },
+   {
+    "points": 1,
+    "order": 15,
+    "modelAnswer": {
+     "kk": "Норвегия",
+     "ru": "Норвегия",
+     "en": "Norway"
+    },
+    "id": "oq_mwkuc352_s414bx",
+    "imageUrl": "",
+    "text": {
+     "kk": "Төмендегі мұнай өндіруші елдердің қайсысы ОПЕК-ке мүше емес?\nA)\tСауд Арабиясы\nB)\tНорвегия\nC)\tИрак\nD)\tВенесуэла\nE)\tНигерия",
+     "ru": "Какая из перечисленных нефтедобывающих стран не является членом ОПЕК?\nA)\tСаудовская Аравия\nB)\tНорвегия\nC)\tИрак\nD)\tВенесуэла\nE)\tНигерия",
+     "en": "Which of the following oil-producing countries is not a member of OPEC?\nA)\tSaudi Arabia\nB)\tNorway\nC)\tIraq\nD)\tVenezuela\nE)\tNigeria"
+    }
+   },
+   {
+    "points": 1,
+    "text": {
+     "kk": "Халықаралық жүк тасымалында жүк айналымы бойынша басым көлік түрі қайсы?\nA)\tТемір жол көлігі\nB)\tАвтомобиль көлігі\nC)\tТеңіз көлігі\nD)\tӘуе көлігі\nE)\tҚұбыр көлігі",
+     "ru": "Какой вид транспорта преобладает в международных грузоперевозках по грузообороту?\nA)\tЖелезнодорожный транспорт\nB)\tАвтомобильный транспорт\nC)\tМорской транспорт\nD)\tВоздушный транспорт\nE)\tТрубопроводный транспорт",
+     "en": "Which mode of transport dominates international freight transport in terms of freight turnover?\nA)\tRail transport\nB)\tRoad transport\nC)\tSea transport\nD)\tAir transport\nE)\tPipeline transport"
+    },
+    "modelAnswer": {
+     "kk": "Теңіз көлігі",
+     "ru": "Морской транспорт",
+     "en": "Sea transport"
+    },
+    "imageUrl": "",
+    "id": "oq_mwkuchba_duxqbt",
+    "order": 16
+   },
+   {
+    "points": 1,
+    "imageUrl": "",
+    "id": "oq_mwkucub3_k7yvew",
+    "modelAnswer": {
+     "kk": "Уран",
+     "ru": "Уран",
+     "en": "Uranium"
+    },
+    "order": 17,
+    "text": {
+     "kk": "Қазақстан әлемде өндіру көлемі бойынша бірінші орында тұрған шикізат түрі қайсы?\nA)\tУран\nB)\tМұнай\nC)\tКөмір\nD)\tАлтын\nE)\tМыс",
+     "ru": "По добыче какого вида сырья Казахстан занимает первое место в мире?\nA)\tУран\nB)\tНефть\nC)\tУголь\nD)\tЗолото\nE)\tМедь",
+     "en": "For which raw material does Kazakhstan rank first in the world by production volume?\nA)\tUranium\nB)\tOil\nC)\tCoal\nD)\tGold\nE)\tCopper"
+    }
+   },
+   {
+    "id": "oq_mwkud2ho_koeuum",
+    "text": {
+     "kk": "Төмендегі мемлекеттердің қайсысы федеративтік мемлекет болып табылады?\nA)\tФранция\nB)\tИталия\nC)\tПольша\nD)\tЖапония\nE)\tГермания",
+     "ru": "Какое из перечисленных государств является федеративным?\nA)\tФранция\nB)\tИталия\nC)\tПольша\nD)\tЯпония\nE)\tГермания",
+     "en": "Which of the following states is a federation?\nA)\tFrance\nB)\tItaly\nC)\tPoland\nD)\tJapan\nE)\tGermany"
+    },
+    "imageUrl": "",
+    "points": 1,
+    "order": 18,
+    "modelAnswer": {
+     "kk": "Германия",
+     "ru": "Германия",
+     "en": "Germany"
+    }
+   },
+   {
+    "text": {
+     "kk": "Елордасы ең ірі қаласы болып табылмайтын мемлекетті көрсетіңіз.\nA)\tФранция\nB)\tТүркия\nC)\tЖапония\nD)\tАргентина\nE)\tМексика",
+     "ru": "Укажите государство, столица которого не является его крупнейшим городом.\nA)\tФранция\nB)\tТурция\nC)\tЯпония\nD)\tАргентина\nE)\tМексика",
+     "en": "Indicate the state whose capital is not its largest city.\nA)\tFrance\nB)\tTürkiye\nC)\tJapan\nD)\tArgentina\nE)\tMexico"
+    },
+    "modelAnswer": {
+     "kk": "Түркия",
+     "ru": "Турция",
+     "en": "Türkiye"
+    },
+    "order": 19,
+    "imageUrl": "",
+    "id": "oq_mwkudknk_xg4fq1",
+    "points": 1
+   },
+   {
+    "text": {
+     "kk": "Төмендегі мемлекеттердің қайсысының теңізге шығатын жолы бар?\nA)\tЭритрея\nB)\tЭфиопия\nC)\tЧад\nD)\tЛаос\nE)\tБутан",
+     "ru": "Какое из перечисленных государств имеет выход к морю?\nA)\tЭритрея\nB)\tЭфиопия\nC)\tЧад\nD)\tЛаос\nE)\tБутан",
+     "en": "Which of the following states has access to the sea?\nA)\tEritrea\nB)\tEthiopia\nC)\tChad\nD)\tLaos\nE)\tBhutan"
+    },
+    "points": 1,
+    "order": 20,
+    "id": "oq_mwkuduh8_ewgg30",
+    "modelAnswer": {
+     "kk": "Эритрея",
+     "ru": "Эритрея",
+     "en": "Eritrea"
+    },
+    "imageUrl": ""
+   },
+   {
+    "text": {
+     "kk": "Төмендегі мемлекеттердің қайсысымен Қазақстанның құрлықтағы ортақ шекарасы жоқ?\nA)\tҚытай\nB)\tӨзбекстан\nC)\tТәжікстан\nD)\tТүркіменстан\nE)\tҚырғызстан",
+     "ru": "С каким из перечисленных государств Казахстан не имеет общей сухопутной границы?\nA)\tКитай\nB)\tУзбекистан\nC)\tТаджикистан\nD)\tТуркменистан\nE)\tКыргызстан",
+     "en": "With which of the following states does Kazakhstan have no common land border?\nA)\tChina\nB)\tUzbekistan\nC)\tTajikistan\nD)\tTurkmenistan\nE)\tKyrgyzstan"
+    },
+    "modelAnswer": {
+     "kk": "Тәжікстан",
+     "ru": "Таджикистан",
+     "en": "Tajikistan"
+    },
+    "points": 1,
+    "order": 21,
+    "id": "oq_mwkued1r_0fbomt",
+    "imageUrl": ""
+   },
+   {
+    "text": {
+     "kk": "Қазақстан ауданы бойынша әлем елдері арасында қай орында тұр?\nA)\t5-орын\nB)\t7-орын\nC)\t11-орын\nD)\t13-орын\nE)\t9-орын",
+     "ru": "Какое место занимает Казахстан среди стран мира по площади?\nA)\t5-е место\nB)\t7-е место\nC)\t11-е место\nD)\t13-е место\nE)\t9-е место",
+     "en": "What place does Kazakhstan hold among the countries of the world by area?\nA)\t5th place\nB)\t7th place\nC)\t11th place\nD)\t13th place\nE)\t9th place"
+    },
+    "imageUrl": "",
+    "modelAnswer": {
+     "kk": "9-орын",
+     "ru": "9-е место",
+     "en": "9th place"
+    },
+    "points": 1,
+    "order": 22,
+    "id": "oq_mwkuexmn_uzkxvg"
+   },
+   {
+    "id": "oq_mwkufjal_kbn5js",
+    "imageUrl": "",
+    "order": 23,
+    "modelAnswer": {
+     "kk": "НАТО",
+     "ru": "НАТО",
+     "en": "NATO"
+    },
+    "points": 1,
+    "text": {
+     "kk": "Төмендегі халықаралық ұйымдардың қайсысына Қазақстан мүше емес?\nA)\tТМД\nB)\tНАТО\nC)\tҰҚШҰ\nD)\tЕАЭО\nE)\tТүркі мемлекеттері ұйымы",
+     "ru": "В какую из перечисленных международных организаций Казахстан не входит?\nA)\tСНГ\nB)\tНАТО\nC)\tОДКБ\nD)\tЕАЭС\nE)\tОрганизация тюркских государств",
+     "en": "Which of the following international organisations is Kazakhstan not a member of?\nA)\tCIS\nB)\tNATO\nC)\tCSTO\nD)\tEAEU\nE)\tOrganization of Turkic States"
+    }
+   },
+   {
+    "text": {
+     "kk": "Төмендегі өзендердің қайсысы Каспий теңізіне құяды?\nA)\tЖайық (Орал)\nB)\tСырдария\nC)\tІле\nD)\tЕртіс\nE)\tЕсіл",
+     "ru": "Какая из перечисленных рек впадает в Каспийское море?\nA)\tЖайык (Урал)\nB)\tСырдарья\nC)\tИли\nD)\tИртыш\nE)\tЕсиль (Ишим)",
+     "en": "Which of the following rivers flows into the Caspian Sea?\nA)\tZhaiyk (Ural)\nB)\tSyr Darya\nC)\tIli\nD)\tIrtysh\nE)\tEsil (Ishim)"
+    },
+    "points": 1,
+    "imageUrl": "",
+    "order": 24,
+    "modelAnswer": {
+     "kk": "Жайық (Орал)",
+     "ru": "Жайык (Урал)",
+     "en": "Zhaiyk (Ural)"
+    },
+    "id": "oq_mwkuftkb_grm46e"
+   }
+  ],
+  "questionCount": 25,
+  "id": "os_mwktznwm_snacxp"
+ },
+ {
+  "createdAt": "2026-11-17T16:10:17.160Z",
+  "createdBy": "nursultan.utebayev",
+  "updatedAt": "2026-11-17T16:15:10.274Z",
+  "id": "os_mwkvzi0h_b0snaf",
+  "questionCount": 18,
+  "description": {
+   "kk": "Геоморфология бөлімін бекітіу мақсатындағы тапсырмалар",
+   "ru": "Задания для закрепления раздела «Геоморфология»",
+   "en": "Tasks for consolidating the Geomorphology section"
+  },
+  "totalPoints": 18,
+  "published": true,
+  "questions": [
+   {
+    "points": 1,
+    "id": "oq_mwkvzi0h_9h4lmt",
+    "modelAnswer": {
+     "kk": "Құрлық бетінің, мұхиттар мен теңіздер түбінің жер бедерінің пішінін, құрылысын және дамуын",
+     "ru": "Форму, строение и развитие рельефа поверхности суши, дна океанов и морей",
+     "en": "The form, structure and development of the relief of the land surface and of the ocean and sea floor"
+    },
+    "order": 0,
+    "imageUrl": "",
+    "text": {
+     "kk": "Геоморфология ғылымы нені зерттейді?\nA)\tТау жыныстарының химиялық құрамын\nB)\tЖер сілкіністерін тіркеу тәсілдерін\nC)\tҚұрлық бетінің, мұхиттар мен теңіздер түбінің жер бедерінің пішінін, құрылысын және дамуын\nD)\tТопырақ қабатының түзілуі мен құнарлылығын\nE)\tАтмосфераның құрылысы мен қозғалысын",
+     "ru": "Что изучает наука геоморфология?\nA)\tХимический состав горных пород\nB)\tСпособы регистрации землетрясений\nC)\tФорму, строение и развитие рельефа поверхности суши, дна океанов и морей\nD)\tОбразование и плодородие почвенного покрова\nE)\tСтроение и движение атмосферы",
+     "en": "What does the science of geomorphology study?\nA)\tThe chemical composition of rocks\nB)\tMethods of recording earthquakes\nC)\tThe form, structure and development of the relief of the land surface and of the ocean and sea floor\nD)\tThe formation and fertility of the soil cover\nE)\tThe structure and movement of the atmosphere"
+    }
+   },
+   {
+    "text": {
+     "kk": "Мына құбылыстардың қайсысы эндогендік (ішкі) күштерге жатады?\nA)\tЖанартау атқылауы және жер сілкінісі\nB)\tЖел мен су эрозиясы\nC)\tФизикалық және химиялық үгілу\nD)\tМұздықтардың әрекеті\nE)\tАдамның шаруашылық әрекеті",
+     "ru": "Какое из этих явлений относится к эндогенным (внутренним) силам?\nA)\tИзвержение вулкана и землетрясение\nB)\tВетровая и водная эрозия\nC)\tФизическое и химическое выветривание\nD)\tДеятельность ледников\nE)\tХозяйственная деятельность человека",
+     "en": "Which of these phenomena belongs to the endogenous (internal) forces?\nA)\tVolcanic eruption and earthquake\nB)\tWind and water erosion\nC)\tPhysical and chemical weathering\nD)\tThe action of glaciers\nE)\tHuman economic activity"
+    },
+    "imageUrl": "",
+    "modelAnswer": {
+     "kk": "Жанартау атқылауы және жер сілкінісі",
+     "ru": "Извержение вулкана и землетрясение",
+     "en": "Volcanic eruption and earthquake"
+    },
+    "points": 1,
+    "order": 1,
+    "id": "oq_mwkw106h_kum3su"
+   },
+   {
+    "points": 1,
+    "imageUrl": "",
+    "text": {
+     "kk": "Жер қыртысы мен мантияны бөліп тұратын шекара қалай аталады?\nA)\tГутенберг беті\nB)\tЛеманн–Буллен беті\nC)\tКонрад беті\nD)\tВегенер беті\nE)\tМохоровичич беті",
+     "ru": "Как называется граница, разделяющая земную кору и мантию?\nA)\tПоверхность Гутенберга\nB)\tПоверхность Леманн–Буллена\nC)\tПоверхность Конрада\nD)\tПоверхность Вегенера\nE)\tПоверхность Мохоровичича",
+     "en": "What is the name of the boundary separating the Earth's crust and the mantle?\nA)\tGutenberg discontinuity\nB)\tLehmann–Bullen discontinuity\nC)\tConrad discontinuity\nD)\tWegener discontinuity\nE)\tMohorovičić discontinuity"
+    },
+    "id": "oq_mwkw1kk0_02q6f2",
+    "modelAnswer": {
+     "kk": "Мохоровичич беті",
+     "ru": "Поверхность Мохоровичича",
+     "en": "Mohorovičić discontinuity"
+    },
+    "order": 2
+   },
+   {
+    "points": 1,
+    "order": 3,
+    "text": {
+     "kk": "Литосфералық плиталардың бір-бірінен алшақтауымен (спрединг, рифтинг) сипатталатын шекара қалай аталады?\nA)\tКонсервативті (трансформды)\nB)\tКонструктивті (дивергентті)\nC)\tДеструктивті (конвергентті)\nD)\tГеосинклинальды\nE)\tПлатформалық",
+     "ru": "Как называется граница, характеризующаяся расхождением литосферных плит (спрединг, рифтинг)?\nA)\tКонсервативная (трансформная)\nB)\tКонструктивная (дивергентная)\nC)\tДеструктивная (конвергентная)\nD)\tГеосинклинальная\nE)\tПлатформенная",
+     "en": "What is the name of the boundary characterised by lithospheric plates moving apart (spreading, rifting)?\nA)\tConservative (transform)\nB)\tConstructive (divergent)\nC)\tDestructive (convergent)\nD)\tGeosynclinal\nE)\tPlatform"
+    },
+    "id": "oq_mwkw27vb_vhvgwb",
+    "modelAnswer": {
+     "kk": "Конструктивті (дивергентті)",
+     "ru": "Конструктивная (дивергентная)",
+     "en": "Constructive (divergent)"
+    },
+    "imageUrl": ""
+   },
+   {
+    "order": 4,
+    "points": 1,
+    "modelAnswer": {
+     "kk": "Гималай таулары",
+     "ru": "Гималаи",
+     "en": "Himalayas"
+    },
+    "text": {
+     "kk": "Үндістан мен Еуразия плиталарының соқтығысуы (коллизиясы) нәтижесінде қандай жер бедері түзілді?\nA)\tМариан шұңғымасы\nB)\tАтлант орта мұхит жотасы\nC)\tҚызыл теңіз\nD)\tГималай таулары\nE)\tКалифорния түбегі",
+     "ru": "Какая форма рельефа образовалась в результате столкновения (коллизии) Индийской и Евразийской плит?\nA)\tМарианская впадина\nB)\tСрединно-Атлантический хребет\nC)\tКрасное море\nD)\tГималаи\nE)\tПолуостров Калифорния",
+     "en": "Which landform was formed as a result of the collision of the Indian and Eurasian plates?\nA)\tMariana Trench\nB)\tMid-Atlantic Ridge\nC)\tRed Sea\nD)\tHimalayas\nE)\tBaja California Peninsula"
+    },
+    "id": "oq_mwkw2nlb_wdre13",
+    "imageUrl": ""
+   },
+   {
+    "id": "oq_mwkw3imn_e80nf0",
+    "order": 5,
+    "imageUrl": "",
+    "modelAnswer": {
+     "kk": "Трансформды",
+     "ru": "Трансформная",
+     "en": "Transform"
+    },
+    "text": {
+     "kk": "Плиталар бір-біріне қатысты бүйірлік сырғанау арқылы қозғалатын және жанартау атқылауы болмайтын шекара типі қайсы?\nA)\tДивергентті\nB)\tТрансформды\nC)\tКонвергентті\nD)\tРифттік\nE)\tСубдукциялық",
+     "ru": "Какой тип границы, при котором плиты движутся относительно друг друга путём бокового скольжения и извержений вулканов не происходит?\nA)\tДивергентная\nB)\tТрансформная\nC)\tКонвергентная\nD)\tРифтовая\nE)\tСубдукционная",
+     "en": "Which type of boundary is one where plates move relative to each other by sliding sideways and no volcanic eruptions occur?\nA)\tDivergent\nB)\tTransform\nC)\tConvergent\nD)\tRift\nE)\tSubduction"
+    },
+    "points": 1
+   },
+   {
+    "text": {
+     "kk": "Жер сілкінісінің ошағы дегеніміз не?\nA)\tЖер бетінде тербеліс ең күшті болатын нүкте\nB)\tЖер сілкінісін тіркейтін құрал\nC)\tЖер сілкінісінің күшін 12 балдық шәкілмен бағалау\nD)\tСейсмикалық толқын жер бетіне шығатын жер\nE)\tЖер қойнауында тау жыныстарының үзілуі мен жылжуы болатын тереңдегі нүкте",
+     "ru": "Что такое очаг землетрясения?\nA)\tТочка на земной поверхности, где колебания наиболее сильны\nB)\tПрибор, регистрирующий землетрясения\nC)\tОценка силы землетрясения по 12-балльной шкале\nD)\tМесто, где сейсмическая волна выходит на земную поверхность\nE)\tТочка на глубине в недрах Земли, где происходит разрыв и смещение горных пород",
+     "en": "What is the focus of an earthquake?\nA)\tThe point on the Earth's surface where the shaking is strongest\nB)\tAn instrument that records earthquakes\nC)\tAn assessment of earthquake strength on a 12-point scale\nD)\tThe place where a seismic wave reaches the Earth's surface\nE)\tA point at depth within the Earth where rocks rupture and are displaced"
+    },
+    "imageUrl": "",
+    "id": "oq_mwkw401g_5czpzv",
+    "order": 6,
+    "points": 1,
+    "modelAnswer": {
+     "kk": "Жер қойнауында тау жыныстарының үзілуі мен жылжуы болатын тереңдегі нүкте",
+     "ru": "Точка на глубине в недрах Земли, где происходит разрыв и смещение горных пород",
+     "en": "A point at depth within the Earth where rocks rupture and are displaced"
+    }
+   },
+   {
+    "order": 7,
+    "id": "oq_mwkw4dmg_4dtkt4",
+    "points": 1,
+    "modelAnswer": {
+     "kk": "Лава",
+     "ru": "Лава",
+     "en": "Lava"
+    },
+    "imageUrl": "",
+    "text": {
+     "kk": "Жанартау атқылауы кезінде жер бетіне шыққан магма қалай аталады?\nA)\tЛава\nB)\tЛахар\nC)\tВулкандық күл\nD)\tЛапилли\nE)\tВулкандық бомба",
+     "ru": "Как называется магма, вышедшая на земную поверхность при извержении вулкана?\nA)\tЛава\nB)\tЛахар\nC)\tВулканический пепел\nD)\tЛапилли\nE)\tВулканическая бомба",
+     "en": "What is magma that reaches the Earth's surface during a volcanic eruption called?\nA)\tLava\nB)\tLahar\nC)\tVolcanic ash\nD)\tLapilli\nE)\tVolcanic bomb"
+    }
+   },
+   {
+    "imageUrl": "",
+    "points": 1,
+    "modelAnswer": {
+     "kk": "Химиялық",
+     "ru": "Химическое",
+     "en": "Chemical"
+    },
+    "text": {
+     "kk": "Карстық үңгірлер мен сталактиттердің түзілуі үгілудің қай түріне жатады?\nA)\tФизикалық (қату–еру)\nB)\tБиологиялық\nC)\tТартылыс күшінен болатын\nD)\tХимиялық\nE)\tЖелдік",
+     "ru": "К какому типу выветривания относится образование карстовых пещер и сталактитов?\nA)\tФизическое (замерзание–оттаивание)\nB)\tБиологическое\nC)\tВызванное силой тяжести\nD)\tХимическое\nE)\tВетровое",
+     "en": "To which type of weathering does the formation of karst caves and stalactites belong?\nA)\tPhysical (freeze–thaw)\nB)\tBiological\nC)\tCaused by gravity\nD)\tChemical\nE)\tWind"
+    },
+    "order": 8,
+    "id": "oq_mwkw4o65_fu1ljj"
+   },
+   {
+    "modelAnswer": {
+     "kk": "Сырғыма",
+     "ru": "Оползень",
+     "en": "Landslide"
+    },
+    "id": "oq_mwkw4zg4_ybvw2j",
+    "order": 9,
+    "points": 1,
+    "text": {
+     "kk": "Тау беткейіндегі жыныс массасының тартылыс күші әсерінен бір бүтін болып төмен жылжуы қалай аталады?\nA)\tТасқорым\nB)\tОпырылым\nC)\tСырғыма\nD)\tҚар көшкіні\nE)\tДефляция",
+     "ru": "Как называется смещение массы горных пород на склоне горы вниз единым целым под действием силы тяжести?\nA)\tКаменная осыпь\nB)\tОбвал\nC)\tОползень\nD)\tСнежная лавина\nE)\tДефляция",
+     "en": "What is the name for a mass of rock on a mountain slope moving down as a single body under the force of gravity?\nA)\tTalus (scree)\nB)\tRockfall\nC)\tLandslide\nD)\tSnow avalanche\nE)\tDeflation"
+    },
+    "imageUrl": ""
+   },
+   {
+    "text": {
+     "kk": "Жыныс жарықтарына енген судың қатып, қайта еруінің қайталануынан тау жыныстарының бұзылуы үгілудің қай түріне жатады?\nA)\tХимиялық\nB)\tБиологиялық\nC)\tКарстық\nD)\tФизикалық (механикалық)\nE)\tАнтропогендік",
+     "ru": "К какому типу выветривания относится разрушение горных пород из-за повторяющегося замерзания и оттаивания воды, проникшей в трещины пород?\nA)\tХимическое\nB)\tБиологическое\nC)\tКарстовое\nD)\tФизическое (механическое)\nE)\tАнтропогенное",
+     "en": "To which type of weathering does the breakdown of rocks caused by repeated freezing and thawing of water that has entered rock cracks belong?\nA)\tChemical\nB)\tBiological\nC)\tKarst\nD)\tPhysical (mechanical)\nE)\tAnthropogenic"
+    },
+    "imageUrl": "",
+    "points": 1,
+    "order": 10,
+    "id": "oq_mwkw5k6i_5mm9pu",
+    "modelAnswer": {
+     "kk": "Физикалық (механикалық)",
+     "ru": "Физическое (механическое)",
+     "en": "Physical (mechanical)"
+    }
+   },
+   {
+    "order": 11,
+    "points": 1,
+    "imageUrl": "",
+    "text": {
+     "kk": "Желдің борпылдақ жыныстарды үрлеп әкетуі қалай аталады?\nA)\tДефляция\nB)\tАккумуляция\nC)\tАбразия\nD)\tКарст\nE)\tЭкзорация",
+     "ru": "Как называется выдувание рыхлых пород ветром?\nA)\tДефляция\nB)\tАккумуляция\nC)\tАбразия\nD)\tКарст\nE)\tЭкзарация",
+     "en": "What is the blowing away of loose rock material by the wind called?\nA)\tDeflation\nB)\tAccumulation\nC)\tAbrasion\nD)\tKarst\nE)\tExaration"
+    },
+    "modelAnswer": {
+     "kk": "Дефляция",
+     "ru": "Дефляция",
+     "en": "Deflation"
+    },
+    "id": "oq_mwkw5r23_kfa1er"
+   },
+   {
+    "text": {
+     "kk": "Өзеннің жоғарғы (таулы) ағысына қандай белгілер тән?\nA)\tАңғары жәшік тәрізді, ағысы баяу, бүйірлік эрозия басым\nB)\tМеандрлар мен қалдық көлдер түзіледі\nC)\tАғысы жылдам, тереңдік эрозия басым, аңғары V тәрізді, шоңғалдар мен сарқырамалар болады\nD)\tСағасында атырау мен лиман пайда болады\nE)\tШөгінділер жиналып, кең жайылма түзіледі",
+     "ru": "Какие признаки характерны для верхнего (горного) течения реки?\nA)\tДолина ящикообразная, течение медленное, преобладает боковая эрозия\nB)\tОбразуются меандры и старицы\nC)\tТечение быстрое, преобладает глубинная эрозия, долина V-образная, есть пороги и водопады\nD)\tВ устье образуются дельта и лиман\nE)\tНакапливаются наносы и образуется широкая пойма",
+     "en": "Which features are characteristic of the upper (mountain) course of a river?\nA)\tThe valley is box-shaped, the flow is slow, lateral erosion dominates\nB)\tMeanders and oxbow lakes are formed\nC)\tThe flow is fast, vertical erosion dominates, the valley is V-shaped, there are rapids and waterfalls\nD)\tA delta and a liman form at the mouth\nE)\tSediments accumulate and a wide floodplain forms"
+    },
+    "order": 12,
+    "modelAnswer": {
+     "kk": "Ағысы жылдам, тереңдік эрозия басым, аңғары V тәрізді, шоңғалдар мен сарқырамалар болады",
+     "ru": "Течение быстрое, преобладает глубинная эрозия, долина V-образная, есть пороги и водопады",
+     "en": "The flow is fast, vertical erosion dominates, the valley is V-shaped, there are rapids and waterfalls"
+    },
+    "imageUrl": "",
+    "points": 1,
+    "id": "oq_mwkw60f8_t0j3jw"
+   },
+   {
+    "text": {
+     "kk": "Ортаңғы ағыста бүйірлік эрозия басым болғанда өзен арнасының түзілетін ирелеңдері қалай аталады?\nA)\tШоңғал\nB)\tШатқал\nC)\tЛиман\nD)\tЕстуари\nE)\tМеандр",
+     "ru": "Как называются изгибы русла реки, образующиеся в среднем течении при преобладании боковой эрозии?\nA)\tПорог\nB)\tУщелье\nC)\tЛиман\nD)\tЭстуарий\nE)\tМеандр",
+     "en": "What are the bends of a river channel formed in the middle course when lateral erosion dominates called?\nA)\tRapid\nB)\tGorge\nC)\tLiman\nD)\tEstuary\nE)\tMeander"
+    },
+    "id": "oq_mwkw6aqa_le8v9h",
+    "points": 1,
+    "modelAnswer": {
+     "kk": "Меандр",
+     "ru": "Меандр",
+     "en": "Meander"
+    },
+    "order": 13,
+    "imageUrl": ""
+   },
+   {
+    "text": {
+     "kk": "Төменгі ағыста, өзен сағасында ағыс баяулап, шөгінділердің жиналуынан түзілетін форма қайсы?\nA)\tШатқал\nB)\tСарқырама\nC)\tМеандр\nD)\tКаньон\nE)\tАтырау",
+     "ru": "Какая форма образуется в нижнем течении, в устье реки, когда течение замедляется и накапливаются наносы?\nA)\tУщелье\nB)\tВодопад\nC)\tМеандр\nD)\tКаньон\nE)\tДельта",
+     "en": "Which landform is formed in the lower course, at the river mouth, when the flow slows down and sediments accumulate?\nA)\tGorge\nB)\tWaterfall\nC)\tMeander\nD)\tCanyon\nE)\tDelta"
+    },
+    "modelAnswer": {
+     "kk": "Атырау",
+     "ru": "Дельта",
+     "en": "Delta"
+    },
+    "order": 14,
+    "imageUrl": "",
+    "points": 1,
+    "id": "oq_mwkw6jqz_xs1yu5"
+   },
+   {
+    "modelAnswer": {
+     "kk": "Морена",
+     "ru": "Морена",
+     "en": "Moraine"
+    },
+    "imageUrl": "",
+    "text": {
+     "kk": "Мұздықтың жылжуынан пайда болған борпылдақ, тасымалданатын тау жыныстары жиынтығы қалай аталады?\nA)\tЛахар\nB)\tМорена\nC)\tДелювий\nD)\tПролювий\nE)\tАллювий",
+     "ru": "Как называется совокупность рыхлых, переносимых горных пород, образованная движением ледника?\nA)\tЛахар\nB)\tМорена\nC)\tДелювий\nD)\tПролювий\nE)\tАллювий",
+     "en": "What is the name of the loose, transported rock material produced by the movement of a glacier?\nA)\tLahar\nB)\tMoraine\nC)\tDeluvium\nD)\tProluvium\nE)\tAlluvium"
+    },
+    "order": 15,
+    "points": 1,
+    "id": "oq_mwkw6vpm_yd02bt"
+   },
+   {
+    "id": "oq_mwkw76h4_yn0eam",
+    "order": 16,
+    "text": {
+     "kk": "Мұздықтың жылжуы кезінде тау жынысын қазып, қырнауынан (экзорациядан) қандай жер бедері түзіледі?\nA)\tДрумлин\nB)\tЗандрлы жазық\nC)\tЦирк\nD)\tКам\nE)\tОз",
+     "ru": "Какая форма рельефа образуется в результате выпахивания и истирания (экзарации) горных пород при движении ледника?\nA)\tДрумлин\nB)\tЗандровая равнина\nC)\tКар (цирк)\nD)\tКам\nE)\tОз",
+     "en": "Which landform is formed by the glacial ploughing and abrasion (exaration) of rock as a glacier moves?\nA)\tDrumlin\nB)\tOutwash (sandur) plain\nC)\tCirque\nD)\tKame\nE)\tEsker"
+    },
+    "imageUrl": "",
+    "points": 1,
+    "modelAnswer": {
+     "kk": "Цирк",
+     "ru": "Кар (цирк)",
+     "en": "Cirque"
+    }
+   },
+   {
+    "order": 17,
+    "points": 1,
+    "id": "oq_mwkw7hqy_ug2zkm",
+    "text": {
+     "kk": "Абразия дегеніміз не?\nA)\tЖелдің борпылдақ жыныстарды үрлеп әкетуі\nB)\tМұздықтың жылжып, тау жынысын қазуы\nC)\tӨзеннің тереңдік эрозиясы\nD)\tТеңіз, көл толқындарының жағалауды бұзуы\nE)\tЖыныстардың суда еруі",
+     "ru": "Что такое абразия?\nA)\tВыдувание рыхлых пород ветром\nB)\tВыпахивание горных пород движущимся ледником\nC)\tГлубинная эрозия реки\nD)\tРазрушение берега волнами моря и озёр\nE)\tРастворение пород в воде",
+     "en": "What is abrasion?\nA)\tThe blowing away of loose rock material by the wind\nB)\tThe ploughing of rock by a moving glacier\nC)\tThe vertical erosion of a river\nD)\tThe destruction of the shore by sea and lake waves\nE)\tThe dissolution of rocks in water"
+    },
+    "modelAnswer": {
+     "kk": "Теңіз, көл толқындарының жағалауды бұзуы",
+     "ru": "Разрушение берега волнами моря и озёр",
+     "en": "The destruction of the shore by sea and lake waves"
+    },
+    "imageUrl": ""
+   }
+  ],
+  "category": "geomorphology",
+  "title": {
+   "kk": "Геоморфология",
+   "ru": "Геоморфология",
+   "en": "Geomorphology"
+  }
+ },
+ {
+  "category": "social",
+  "description": "",
+  "totalPoints": 10,
+  "questions": [
+   {
+    "id": "oq_mwkwe1lj_5jg69y",
+    "modelAnswer": {
+     "kk": "Христиан діні",
+     "ru": "Христианство",
+     "en": "Christianity"
+    },
+    "imageUrl": "",
+    "text": {
+     "kk": "Әлемдік діндердің ішінде ең көнесі - біздің дәуірімізге дейінгі VI ғасырда пайда болған дін қайсы?\nA)\tИслам\nB)\tХристиан діні\nC)\tБуддизм\nD)\tКатолицизм\nE)\tПротестантизм",
+     "ru": "Какая из мировых религий является самой древней, возникшей в VI веке до нашей эры?\nA)\tИслам\nB)\tХристианство\nC)\tБуддизм\nD)\tКатолицизм\nE)\tПротестантизм",
+     "en": "Which of the world religions is the oldest, having arisen in the 6th century BC?\nA)\tIslam\nB)\tChristianity\nC)\tBuddhism\nD)\tCatholicism\nE)\tProtestantism"
+    },
+    "points": 1,
+    "order": 0
+   },
+   {
+    "order": 1,
+    "imageUrl": "",
+    "modelAnswer": {
+     "kk": "Мулаттар",
+     "ru": "Мулаты",
+     "en": "Mulattoes"
+    },
+    "text": {
+     "kk": "Еуропеоидтар мен экваторлық нәсіл өкілдерінің аралас некесінен туған адамдар қалай аталады?\nA)\tМетистер\nB)\tСамбо\nC)\tМалагасийлер\nD)\tКреолдар\nE)\tМулаттар",
+     "ru": "Как называются люди, родившиеся от смешанного брака европеоидов и представителей экваториальной расы?\nA)\tМетисы\nB)\tСамбо\nC)\tМалагасийцы\nD)\tКреолы\nE)\tМулаты",
+     "en": "What are people born from a mixed marriage between Europeans (Caucasoids) and members of the equatorial race called?\nA)\tMestizos\nB)\tSambos\nC)\tMalagasy\nD)\tCreoles\nE)\tMulattoes"
+    },
+    "id": "oq_mwkwf4a1_c1z4bq",
+    "points": 1
+   },
+   {
+    "text": {
+     "kk": "Басқа тілдермен туыстығы дәлелденбеген, тілдік семьяға кірмейтін оқшау тіл (изолят) қайсы?\nA)\tФин тілі\nB)\tБаск тілі\nC)\tПарсы тілі\nD)\tТүрік тілі\nE)\tНеміс тілі",
+     "ru": "Какой язык является изолированным (изолятом), родство которого с другими языками не доказано и который не входит ни в одну языковую семью?\nA)\tФинский язык\nB)\tБаскский язык\nC)\tПерсидский язык\nD)\tТурецкий язык\nE)\tНемецкий язык",
+     "en": "Which language is an isolated language (isolate), whose relationship to other languages has not been proven and which does not belong to any language family?\nA)\tFinnish\nB)\tBasque\nC)\tPersian\nD)\tTurkish\nE)\tGerman"
+    },
+    "id": "oq_mwkwfduw_xtc3je",
+    "points": 1,
+    "imageUrl": "",
+    "modelAnswer": {
+     "kk": "Баск тілі",
+     "ru": "Баскский язык",
+     "en": "Basque"
+    },
+    "order": 2
+   },
+   {
+    "modelAnswer": {
+     "kk": "Қатынамалы",
+     "ru": "Маятниковая",
+     "en": "Commuting (pendulum)"
+    },
+    "text": {
+     "kk": "Үлкен қала аймағына тән, ауыл және шағын қала тұрғындарының басым бөлігі күнделікті жұмысқа үлкен қалаға келіп, кешке үйіне қайтатын көші-қон түрі қалай аталады?\nA)\tМаусымдық\nB)\tВахталық\nC)\tТұрақты\nD)\tОтбасылық-тұрмыстық\nE)\tҚатынамалы",
+     "ru": "Как называется вид миграции, характерный для зоны крупного города, при котором большая часть жителей сёл и малых городов ежедневно приезжает на работу в крупный город и вечером возвращается домой?\nA)\tСезонная\nB)\tВахтовая\nC)\tПостоянная\nD)\tСемейно-бытовая\nE)\tМаятниковая",
+     "en": "What is the name of the type of migration typical of a large city area, in which most residents of villages and small towns travel to the large city for work every day and return home in the evening?\nA)\tSeasonal\nB)\tRotational (shift)\nC)\tPermanent\nD)\tFamily and household\nE)\tCommuting (pendulum)"
+    },
+    "points": 1,
+    "id": "oq_mwkwfsy7_crs4ec",
+    "imageUrl": "",
+    "order": 3
+   },
+   {
+    "id": "oq_mwkwg3up_1dkvv7",
+    "modelAnswer": {
+     "kk": "Фавела",
+     "ru": "Фавела",
+     "en": "Favela"
+    },
+    "points": 1,
+    "imageUrl": "",
+    "text": {
+     "kk": "Бразилияда инфрақұрылымы жоқ, стихиялық салынған тығыз тұрғын үй массивтері (лашықтар) қалай аталады?\nA)\tФавела\nB)\tГеджеконду\nC)\tБанлиуэ\nD)\tБидонвиль\nE)\tГетто",
+     "ru": "Как называются стихийно построенные, плотные жилые массивы (трущобы) без инфраструктуры в Бразилии?\nA)\tФавела\nB)\tГеджеконду\nC)\tБанльё\nD)\tБидонвиль\nE)\tГетто",
+     "en": "What are the spontaneously built, dense residential areas (slums) without infrastructure in Brazil called?\nA)\tFavela\nB)\tGecekondu\nC)\tBanlieue\nD)\tBidonville\nE)\tGhetto"
+    },
+    "order": 4
+   },
+   {
+    "modelAnswer": {
+     "kk": "Стационарлық; Замбия",
+     "ru": "Стационарная; Замбия",
+     "en": "Stationary; Zambia"
+    },
+    "order": 5,
+    "text": {
+     "kk": "Туу көрсеткіші жоғары, түбі кең, төбесі тар жас-жыныстық пирамида қалай аталады және ол қай елге тән?\nA)\tРегрессивті; Канада\nB)\tСтационарлық; Канада\nC)\tРегрессивті; Замбия\nD)\tПрогрессивті; Замбия\nE)\tСтационарлық; Замбия",
+     "ru": "Как называется половозрастная пирамида с высокой рождаемостью, широким основанием и узкой вершиной, и для какой страны она характерна?\nA)\tРегрессивная; Канада\nB)\tСтационарная; Канада\nC)\tРегрессивная; Замбия\nD)\tПрогрессивная; Замбия\nE)\tСтационарная; Замбия",
+     "en": "What is a population pyramid with a high birth rate, a wide base and a narrow top called, and for which country is it typical?\nA)\tRegressive; Canada\nB)\tStationary; Canada\nC)\tRegressive; Zambia\nD)\tProgressive; Zambia\nE)\tStationary; Zambia"
+    },
+    "imageUrl": "",
+    "id": "oq_mwkwgm6h_2ck2nm",
+    "points": 1
+   },
+   {
+    "order": 6,
+    "id": "oq_mwkwgxja_26y49y",
+    "modelAnswer": {
+     "kk": "Ұлы Отан соғысында ерлердің көптеп қаза табуы",
+     "ru": "Массовая гибель мужчин в Великой Отечественной войне",
+     "en": "The mass death of men in the Great Patriotic War"
+    },
+    "imageUrl": "",
+    "text": {
+     "kk": "1959 жылғы санақ бойынша Қазақстанда ерлер үлесі 47,5 %, әйелдер үлесі 52,5 % болды. Бұл ауытқудың негізгі себебі қандай?\nA)\tЕрлердің басқа елге көшуі\nB)\tӘйелдердің туу көрсеткішінің жоғары болуы\nC)\tҰлы Отан соғысында ерлердің көптеп қаза табуы\nD)\tТың игеруге ерлердің көптеп келуі\nE)\tЕрлердің орташа өмір ұзақтығының жоғары болуы",
+     "ru": "По переписи 1959 года в Казахстане доля мужчин составляла 47,5 %, доля женщин - 52,5 %. Какова основная причина этого дисбаланса?\nA)\tЭмиграция мужчин в другие страны\nB)\tВысокая рождаемость девочек\nC)\tМассовая гибель мужчин в Великой Отечественной войне\nD)\tМассовый приезд мужчин на освоение целины\nE)\tВысокая средняя продолжительность жизни мужчин",
+     "en": "According to the 1959 census, men made up 47.5 % of the population of Kazakhstan and women 52.5 %. What is the main cause of this imbalance?\nA)\tMen emigrating to other countries\nB)\tA higher birth rate of girls\nC)\tThe mass death of men in the Great Patriotic War\nD)\tThe mass arrival of men for the development of virgin lands\nE)\tA higher average life expectancy of men"
+    },
+    "points": 1
+   },
+   {
+    "id": "oq_mwkwhay7_q9b0v5",
+    "order": 7,
+    "imageUrl": "",
+    "modelAnswer": {
+     "kk": "Түрікмендер",
+     "ru": "Туркмены",
+     "en": "Turkmens"
+    },
+    "text": {
+     "kk": "Төмендегі халықтардың қайсысы 1930–40 жылдары күшпен Қазақстанға қоныс аударылғандар қатарына жатпайды?\nA)\tНемістер\nB)\tТүрікмендер\nC)\tПоляктар\nD)\tШешендер\nE)\tКәрістер",
+     "ru": "Какой из перечисленных народов не относится к народам, принудительно переселённым в Казахстан в 1930–40-е годы?\nA)\tНемцы\nB)\tТуркмены\nC)\tПоляки\nD)\tЧеченцы\nE)\tКорейцы",
+     "en": "Which of the following peoples was not among those forcibly resettled to Kazakhstan in the 1930s and 1940s?\nA)\tGermans\nB)\tTurkmens\nC)\tPoles\nD)\tChechens\nE)\tKoreans"
+    },
+    "points": 1
+   },
+   {
+    "points": 1,
+    "imageUrl": "",
+    "order": 8,
+    "id": "oq_mwkwi03b_ahu1md",
+    "modelAnswer": {
+     "kk": "Репатриация",
+     "ru": "Репатриация",
+     "en": "Repatriation"
+    },
+    "text": {
+     "kk": "Түрлі себептермен бөгде мемлекет аумағында қалған адамдарды өз отанына қайтару қалай аталады?\nA)\tДепортация\nB)\tЭмиграция\nC)\tИммиграция\nD)\tУрбандалу\nE)\tРепатриация",
+     "ru": "Как называется возвращение на родину людей, по разным причинам оказавшихся на территории другого государства?\nA)\tДепортация\nB)\tЭмиграция\nC)\tИммиграция\nD)\tУрбанизация\nE)\tРепатриация",
+     "en": "What is the return to their homeland of people who, for various reasons, found themselves on the territory of another state called?\nA)\tDeportation\nB)\tEmigration\nC)\tImmigration\nD)\tUrbanisation\nE)\tRepatriation"
+    }
+   },
+   {
+    "imageUrl": "",
+    "text": {
+     "kk": "Қазақстан халқының санының кемуіне әсер етпеген оқиға қайсы?\nA)\t1931–1933 жылдардағы ашаршылық\nB)\t1937–1938 жылдардағы қуғын-сүргін\nC)\t1991 жылы КСРО-ның ыдырауы\nD)\tТың және тыңайған жерлерді игеру (1954–1962)\nE)\t1920–1921 жылдардағы ашаршылық",
+     "ru": "Какое событие не повлияло на сокращение численности населения Казахстана?\nA)\tГолод 1931–1933 годов\nB)\tРепрессии 1937–1938 годов\nC)\tРаспад СССР в 1991 году\nD)\tОсвоение целинных и залежных земель (1954–1962)\nE)\tГолод 1920–1921 годов",
+     "en": "Which event did not contribute to the decline of the population of Kazakhstan?\nA)\tThe famine of 1931–1933\nB)\tThe repressions of 1937–1938\nC)\tThe collapse of the USSR in 1991\nD)\tThe development of virgin and fallow lands (1954–1962)\nE)\tThe famine of 1920–1921"
+    },
+    "modelAnswer": {
+     "kk": "Тың және тыңайған жерлерді игеру (1954–1962)",
+     "ru": "Освоение целинных и залежных земель (1954–1962)",
+     "en": "The development of virgin and fallow lands (1954–1962)"
+    },
+    "order": 9,
+    "id": "oq_mwkwi647_zf1a4l",
+    "points": 1
+   }
+  ],
+  "published": true,
+  "questionCount": 10,
+  "title": {
+   "kk": "Демография",
+   "ru": "Демография",
+   "en": "Demography"
+  },
+  "id": "os_mwkwe1lj_70en6b",
+  "createdAt": "2026-11-17T16:23:13.207Z",
+  "createdBy": "nursultan.utebayev",
+  "updatedAt": "2026-11-17T16:23:46.864Z"
+ },
+ {
+  "createdAt": "2026-11-17T17:48:35.897Z",
+  "createdBy": "nursultan.utebayev",
+  "updatedAt": "2026-11-17T17:48:35.897Z",
+  "category": "mixed",
+  "questionCount": 10,
+  "description": "",
+  "totalPoints": 10,
+  "title": {
+   "kk": "Биогеография",
+   "ru": "Биогеография",
+   "en": "Biogeography"
+  },
+  "id": "os_mwkzh1xo_tds86g",
+  "published": true,
+  "questions": [
+   {
+    "points": 1,
+    "text": {
+     "kk": "Биом дегеніміз не?\nA)\tБір түрдің таралу аумағы\nB)\tБір табиғи-климаттық аймақтың экожүйелерінің жиынтығы\nC)\tБір жерде бірге тіршілік ететін организмдердің бірлестігі\nD)\tЖердің тіршілік таралған қабығы\nE)\tОрганизмнің өмір сүру жағдайларының жиынтығы",
+     "ru": "Что такое биом?\nA)\tАреал распространения одного вида\nB)\tСовокупность экосистем одной природно-климатической зоны\nC)\tСообщество организмов, совместно обитающих в одном месте\nD)\tОболочка Земли, в которой распространена жизнь\nE)\tСовокупность условий существования организма",
+     "en": "What is a biome?\nA)\tThe distribution area of one species\nB)\tThe set of ecosystems of one natural-climatic zone\nC)\tA community of organisms living together in one place\nD)\tThe envelope of the Earth in which life is found\nE)\tThe set of living conditions of an organism"
+    },
+    "modelAnswer": {
+     "kk": "Бір табиғи-климаттық аймақтың экожүйелерінің жиынтығы",
+     "ru": "Совокупность экосистем одной природно-климатической зоны",
+     "en": "The set of ecosystems of one natural-climatic zone"
+    },
+    "id": "oq_mwkzh1xo_8gzzim",
+    "imageUrl": "",
+    "order": 0
+   },
+   {
+    "imageUrl": "",
+    "order": 1,
+    "id": "oq_mwkzi7gh_gd5tvl",
+    "text": {
+     "kk": "Қоректік тізбекте өлі органикалық затты минералдарға ыдыратып, заттар айналымын жалғастыратын организмдер қалай аталады?\nA)\tПродуценттер\nB)\tБірінші ретті консументтер\nC)\tЕкінші ретті консументтер\nD)\tРедуценттер\nE)\tЭпифиттер",
+     "ru": "Как называются организмы в пищевой цепи, которые разлагают мёртвое органическое вещество до минеральных веществ и поддерживают круговорот веществ?\nA)\tПродуценты\nB)\tКонсументы первого порядка\nC)\tКонсументы второго порядка\nD)\tРедуценты\nE)\tЭпифиты",
+     "en": "What are the organisms in a food chain that break down dead organic matter into minerals and keep the cycle of matter going called?\nA)\tProducers\nB)\tPrimary consumers\nC)\tSecondary consumers\nD)\tDecomposers\nE)\tEpiphytes"
+    },
+    "points": 1,
+    "modelAnswer": ""
+   },
+   {
+    "text": {
+     "kk": "Эндемик дегеніміз не?\nA)\tТек белгілі шағын аумақта ғана кездесетін түр\nB)\tБарлық материктерде кең таралған түр\nC)\tАдам басқа аймаққа әкелген түр\nD)\tЖер бетінен толық жойылған түр\nE)\tТек теңізде тіршілік ететін түр",
+     "ru": "Что такое эндемик?\nA)\tВид, встречающийся только на определённой небольшой территории\nB)\tВид, широко распространённый на всех материках\nC)\tВид, завезённый человеком в другой регион\nD)\tВид, полностью исчезнувший с лица Земли\nE)\tВид, обитающий только в море",
+     "en": "What is an endemic species?\nA)\tA species found only in a certain small area\nB)\tA species widely distributed on all continents\nC)\tA species introduced by humans to another region\nD)\tA species that has completely disappeared from the Earth\nE)\tA species that lives only in the sea"
+    },
+    "id": "oq_mwkziiur_c85jfs",
+    "order": 2,
+    "imageUrl": "",
+    "modelAnswer": "",
+    "points": 1
+   },
+   {
+    "points": 1,
+    "imageUrl": "",
+    "order": 3,
+    "text": {
+     "kk": "Қоректік тізбекте бір қоректік деңгейден келесі деңгейге энергияның шамамен қандай бөлігі өтеді?\nA)\t50 %\nB)\t25 %\nC)\t1 %\nD)\t75 %\nE)\t10 %",
+     "ru": "Примерно какая часть энергии переходит в пищевой цепи с одного трофического уровня на следующий?\nA)\t50 %\nB)\t25 %\nC)\t1 %\nD)\t75 %\nE)\t10 %",
+     "en": "Approximately what share of energy passes from one trophic level to the next in a food chain?\nA)\t50 %\nB)\t25 %\nC)\t1 %\nD)\t75 %\nE)\t10 %"
+    },
+    "modelAnswer": "",
+    "id": "oq_mwkziosk_1jpanr"
+   },
+   {
+    "modelAnswer": "",
+    "text": {
+     "kk": "Жапырақ қалдықтары басқа биомдарға қарағанда тез ыдырайтын және жоғарғы бұтақтарда эпифиттер өсетін биом қайсы?\nA)\tҚылқан жапырақты орман\nB)\tСаванна\nC)\tТропикалық жаңбырлы орман\nD)\tДала\nE)\tТундра",
+     "ru": "В каком биоме листовой опад разлагается быстрее, чем в других биомах, а на верхних ветвях растут эпифиты?\nA)\tХвойный лес\nB)\tСаванна\nC)\tТропический дождевой лес\nD)\tСтепь\nE)\tТундра",
+     "en": "In which biome does leaf litter decompose faster than in other biomes and epiphytes grow on the upper branches?\nA)\tConiferous forest\nB)\tSavanna\nC)\tTropical rainforest\nD)\tSteppe\nE)\tTundra"
+    },
+    "id": "oq_mwkzj00a_gn57kp",
+    "order": 4,
+    "imageUrl": "",
+    "points": 1
+   },
+   {
+    "order": 5,
+    "text": {
+     "kk": "Қарағай, шырша, балқарағай басым болатын, қысы ұзақ әрі суық биом қайсы?\nA)\tДала\nB)\tШөл\nC)\tСаванна\nD)\tТундра\nE)\tТайга",
+     "ru": "Какой биом, где преобладают сосна, ель и лиственница, имеет долгую и холодную зиму?\nA)\tСтепь\nB)\tПустыня\nC)\tСаванна\nD)\tТундра\nE)\tТайга",
+     "en": "Which biome, dominated by pine, spruce and larch, has a long and cold winter?\nA)\tSteppe\nB)\tDesert\nC)\tSavanna\nD)\tTundra\nE)\tTaiga"
+    },
+    "imageUrl": "",
+    "modelAnswer": "",
+    "id": "oq_mwkzj6bd_8dwnyk",
+    "points": 1
+   },
+   {
+    "points": 1,
+    "text": {
+     "kk": "Қара топырақ қалыптасқан, бетеге мен жусан сияқты шөптесін өсімдіктер басым биом қайсы?\nA)\tШөл\nB)\tДала\nC)\tТайга\nD)\tСаванна\nE)\tТундра",
+     "ru": "В каком биоме сформировался чернозём и преобладают травянистые растения, такие как типчак и полынь?\nA)\tПустыня\nB)\tСтепь\nC)\tТайга\nD)\tСаванна\nE)\tТундра",
+     "en": "In which biome has chernozem formed and herbaceous plants such as fescue and wormwood dominate?\nA)\tDesert\nB)\tSteppe\nC)\tTaiga\nD)\tSavanna\nE)\tTundra"
+    },
+    "modelAnswer": "",
+    "imageUrl": "",
+    "id": "oq_mwkzje8y_tuj1qh",
+    "order": 6
+   },
+   {
+    "modelAnswer": "",
+    "imageUrl": "",
+    "text": {
+     "kk": "Мына топырақтардың қайсысы зоналық топыраққа жатады?\nA)\tСор\nB)\tҚара топырақ\nC)\tБатпақты топырақ\nD)\tСортаң\nE)\tЖайылма топырақ",
+     "ru": "Какая из этих почв относится к зональным почвам?\nA)\tСолончак\nB)\tЧернозём\nC)\tБолотная почва\nD)\tСолонец\nE)\tПойменная почва",
+     "en": "Which of these soils is a zonal soil?\nA)\tSolonchak\nB)\tChernozem\nC)\tBog soil\nD)\tSolonetz\nE)\tFloodplain soil"
+    },
+    "order": 7,
+    "id": "oq_mwkzjm6z_uyswux",
+    "points": 1
+   },
+   {
+    "id": "oq_mwkzjrx4_cyrthp",
+    "order": 8,
+    "imageUrl": "",
+    "text": {
+     "kk": "Гумусқа ең бай, ең құнарлы топырақ қайсы?\nA)\tҚара топырақ (чернозем)\nB)\tКүлгін топырақ (подзол)\nC)\tСұр топырақ\nD)\tСор\nE)\tТундралық топырақ",
+     "ru": "Какая почва самая богатая гумусом и самая плодородная?\nA)\tЧернозём\nB)\tПодзолистая почва (подзол)\nC)\tСерозём\nD)\tСолончак\nE)\tТундровая почва",
+     "en": "Which soil is richest in humus and most fertile?\nA)\tChernozem\nB)\tPodzol\nC)\tSerozem (grey desert soil)\nD)\tSolonchak\nE)\tTundra soil"
+    },
+    "modelAnswer": "",
+    "points": 1
+   },
+   {
+    "order": 9,
+    "modelAnswer": "",
+    "imageUrl": "",
+    "id": "oq_mwkzk68h_36tk59",
+    "text": {
+     "kk": "Қызыл кітап дегеніміз не?\nA)\tДүниежүзілік мұра нысандарының тізімі\nB)\tЖойылу қаупі бар өсімдіктер мен жануарлардың тізімі\nC)\tҚорықтардың картографиялық атласы\nD)\tЭндемик түрлердің анықтамалығы\nE)\tКлиматтық аймақтардың жіктемесі",
+     "ru": "Что такое Красная книга?\nA)\tСписок объектов всемирного наследия\nB)\tСписок растений и животных, находящихся под угрозой исчезновения\nC)\tКартографический атлас заповедников\nD)\tСправочник эндемичных видов\nE)\tКлассификация климатических зон",
+     "en": "What is the Red Data Book?\nA)\tA list of World Heritage sites\nB)\tA list of plants and animals threatened with extinction\nC)\tA cartographic atlas of nature reserves\nD)\tA reference book of endemic species\nE)\tA classification of climatic zones"
+    },
+    "points": 1
+   }
+  ]
+ },
+ {
+  "questions": [
+   {
+    "imageUrl": "",
+    "text": {
+     "kk": "Мемлекеттің ішкі және сыртқы саясатты өзі дербес жүргізу құқығы қалай аталады?\nA)\tАумақ\nB)\tЕгемендік\nC)\tХалық\nD)\tШекара\nE)\tАстана",
+     "ru": "Как называется право государства самостоятельно проводить внутреннюю и внешнюю политику?\nA)\tТерритория\nB)\tСуверенитет\nC)\tНаселение\nD)\tГраница\nE)\tСтолица",
+     "en": "What is the right of a state to conduct its domestic and foreign policy independently called?\nA)\tTerritory\nB)\tSovereignty\nC)\tPopulation\nD)\tBorder\nE)\tCapital"
+    },
+    "order": 0,
+    "id": "oq_mwkzqy4i_lz7ne9",
+    "modelAnswer": "",
+    "points": 1
+   },
+   {
+    "imageUrl": "",
+    "id": "oq_mwkzrfuy_2vxked",
+    "order": 1,
+    "points": 1,
+    "modelAnswer": "",
+    "text": {
+     "kk": "Билігі конституция мен парламентпен шектелген монархия қалай аталады?\nA)\tАбсолютті монархия\nB)\tПарламенттік республика\nC)\tПрезиденттік республика\nD)\tКонституциялық монархия\nE)\tКонфедерация",
+     "ru": "Как называется монархия, власть в которой ограничена конституцией и парламентом?\nA)\tАбсолютная монархия\nB)\tПарламентская республика\nC)\tПрезидентская республика\nD)\tКонституционная монархия\nE)\tКонфедерация",
+     "en": "What is a monarchy whose power is limited by a constitution and a parliament called?\nA)\tAbsolute monarchy\nB)\tParliamentary republic\nC)\tPresidential republic\nD)\tConstitutional monarchy\nE)\tConfederation"
+    }
+   },
+   {
+    "text": {
+     "kk": "Мына мемлекеттердің қайсысы конституциялық монархия?\nA)\tАҚШ\nB)\tҚазақстан\nC)\tСауд Арабиясы\nD)\tФранция\nE)\tНидерланды",
+     "ru": "Какое из этих государств является конституционной монархией?\nA)\tСША\nB)\tКазахстан\nC)\tСаудовская Аравия\nD)\tФранция\nE)\tНидерланды",
+     "en": "Which of these states is a constitutional monarchy?\nA)\tUSA\nB)\tKazakhstan\nC)\tSaudi Arabia\nD)\tFrance\nE)\tNetherlands"
+    },
+    "points": 1,
+    "order": 2,
+    "imageUrl": "",
+    "id": "oq_mwkzrn3z_7njfpy",
+    "modelAnswer": ""
+   },
+   {
+    "text": {
+     "kk": "Токелау қай мемлекеттің тәуелді аумағы?\nA)\tАвстралия\nB)\tҰлыбритания\nC)\tЖаңа Зеландия\nD)\tФранция\nE)\tАҚШ",
+     "ru": "Зависимой территорией какого государства является Токелау?\nA)\tАвстралия\nB)\tВеликобритания\nC)\tНовая Зеландия\nD)\tФранция\nE)\tСША",
+     "en": "Tokelau is a dependent territory of which state?\nA)\tAustralia\nB)\tUnited Kingdom\nC)\tNew Zealand\nD)\tFrance\nE)\tUSA"
+    },
+    "points": 1,
+    "order": 3,
+    "id": "oq_mwkzrr16_ivrrji",
+    "modelAnswer": "",
+    "imageUrl": ""
+   },
+   {
+    "order": 4,
+    "imageUrl": "",
+    "modelAnswer": "",
+    "id": "oq_mwkzryrr_j6iw5a",
+    "text": {
+     "kk": "Мына мемлекеттердің қайсысы федеративті?\nA)\tФилиппин\nB)\tВьетнам\nC)\tМалайзия\nD)\tИндонезия\nE)\tТаиланд",
+     "ru": "Какое из этих государств является федеративным?\nA)\tФилиппины\nB)\tВьетнам\nC)\tМалайзия\nD)\tИндонезия\nE)\tТаиланд",
+     "en": "Which of these states is a federation?\nA)\tPhilippines\nB)\tVietnam\nC)\tMalaysia\nD)\tIndonesia\nE)\tThailand"
+    },
+    "points": 1
+   },
+   {
+    "points": 1,
+    "text": {
+     "kk": "Швейцарияның мемлекеттік бірлігі қалай аталады?\nA)\tШтат\nB)\tОблыс\nC)\tПровинция\nD)\tФедералды жер\nE)\tКантон",
+     "ru": "Как называется единица государственного устройства Швейцарии?\nA)\tШтат\nB)\tОбласть\nC)\tПровинция\nD)\tФедеральная земля\nE)\tКантон",
+     "en": "What is a unit of the state structure of Switzerland called?\nA)\tState\nB)\tRegion (oblast)\nC)\tProvince\nD)\tFederal state (Land)\nE)\tCanton"
+    },
+    "id": "oq_mwkzs3if_fv9gi8",
+    "imageUrl": "",
+    "modelAnswer": "",
+    "order": 5
+   },
+   {
+    "points": 1,
+    "text": {
+     "kk": "Германиядағы Баден-Вюртемберг жерінің әкімшілік орталығы қай қала?\nA)\tМюнхен\nB)\tШтутгарт\nC)\tБерлин\nD)\tГамбург\nE)\tФранкфурт",
+     "ru": "Какой город является административным центром земли Баден-Вюртемберг в Германии?\nA)\tМюнхен\nB)\tШтутгарт\nC)\tБерлин\nD)\tГамбург\nE)\tФранкфурт",
+     "en": "Which city is the administrative centre of the state of Baden-Württemberg in Germany?\nA)\tMunich\nB)\tStuttgart\nC)\tBerlin\nD)\tHamburg\nE)\tFrankfurt"
+    },
+    "imageUrl": "",
+    "modelAnswer": "",
+    "order": 6,
+    "id": "oq_mwkzs7g7_uikmdj"
+   },
+   {
+    "id": "oq_mwkzscfj_dt2xof",
+    "points": 1,
+    "imageUrl": "",
+    "text": {
+     "kk": "Мына аумақтардың қайсысы эксклавқа жатады?\nA)\tЛесото\nB)\tКалининград облысы\nC)\tМонғолия\nD)\tШвейцария\nE)\tПарагвай",
+     "ru": "Какая из этих территорий относится к эксклавам?\nA)\tЛесото\nB)\tКалининградская область\nC)\tМонголия\nD)\tШвейцария\nE)\tПарагвай",
+     "en": "Which of these territories is an exclave?\nA)\tLesotho\nB)\tKaliningrad Oblast\nC)\tMongolia\nD)\tSwitzerland\nE)\tParaguay"
+    },
+    "order": 7,
+    "modelAnswer": ""
+   },
+   {
+    "points": 1,
+    "text": {
+     "kk": "Мына мемлекеттердің қайсысы теңізге шықпайды?\nA)\tПортугалия\nB)\tФиджи\nC)\tТонга\nD)\tПарагвай\nE)\tНауру",
+     "ru": "Какое из этих государств не имеет выхода к морю?\nA)\tПортугалия\nB)\tФиджи\nC)\tТонга\nD)\tПарагвай\nE)\tНауру",
+     "en": "Which of these states has no access to the sea?\nA)\tPortugal\nB)\tFiji\nC)\tTonga\nD)\tParaguay\nE)\tNauru"
+    },
+    "imageUrl": "",
+    "id": "oq_mwkzsilb_jy7yzv",
+    "modelAnswer": "",
+    "order": 8
+   },
+   {
+    "imageUrl": "",
+    "points": 1,
+    "text": {
+     "kk": "Колониялық кезеңде жүргізілген шекаралар неліктен ұзақ қақтығыстарға себеп болды?\nA)\tЖер бедері тым күрделі болғандықтан\nB)\tТеңіз жағалауы бөлініп кеткендіктен\nC)\tХалықтардың этникалық және діни айырмашылығы ескерілмегендіктен\nD)\tШекара тым ұзын болғандықтан\nE)\tХалық саны аз болғандықтан",
+     "ru": "Почему границы, проведённые в колониальный период, стали причиной долгих конфликтов?\nA)\tПотому что рельеф был слишком сложным\nB)\tПотому что морское побережье было разделено\nC)\tПотому что не были учтены этнические и религиозные различия народов\nD)\tПотому что граница была слишком длинной\nE)\tПотому что численность населения была мала",
+     "en": "Why did borders drawn in the colonial period cause long-lasting conflicts?\nA)\tBecause the relief was too complex\nB)\tBecause the sea coast was divided\nC)\tBecause the ethnic and religious differences of peoples were not taken into account\nD)\tBecause the border was too long\nE)\tBecause the population was small"
+    },
+    "id": "oq_mwkzsn6n_sb7th9",
+    "order": 9,
+    "modelAnswer": ""
+   }
+  ],
+  "published": true,
+  "category": "mixed",
+  "id": "os_mwkzqy4i_fcmak1",
+  "title": {
+   "kk": "Саяси география",
+   "ru": "Политическая география",
+   "en": "Political geography"
+  },
+  "description": "",
+  "totalPoints": 10,
+  "createdBy": "nursultan.utebayev",
+  "createdAt": "2026-11-17T17:55:37.641Z",
+  "questionCount": 10,
+  "updatedAt": "2026-11-17T17:55:37.641Z"
+ },
+ {
+  "published": true,
+  "questions": [
+   {
+    "modelAnswer": "",
+    "order": 0,
+    "id": "oq_mwkzxp8u_fhjhn1",
+    "text": {
+     "kk": "Ел аумағында бір жылда өндірілген түпкілікті тауарлар мен қызметтердің жиынтық құны қалай аталады?\nA)\tХалық саны\nB)\tЖалпы ішкі өнім (ЖІӨ)\nC)\tЖүк айналымы\nD)\tСыртқы сауда айналымы\nE)\tҰлттық байлық",
+     "ru": "Как называется совокупная стоимость конечных товаров и услуг, произведённых на территории страны за один год?\nA)\tЧисленность населения\nB)\tВаловой внутренний продукт (ВВП)\nC)\tГрузооборот\nD)\tВнешнеторговый оборот\nE)\tНациональное богатство",
+     "en": "What is the total value of final goods and services produced within a country in one year called?\nA)\tPopulation\nB)\tGross domestic product (GDP)\nC)\tFreight turnover\nD)\tForeign trade turnover\nE)\tNational wealth"
+    },
+    "imageUrl": "",
+    "points": 1
+   },
+   {
+    "text": {
+     "kk": "Өңдеу өнеркәсібі мен құрылыс шаруашылықтың қай секторына жатады?\nA)\tБастапқы сектор\nB)\tҮшіншілік сектор\nC)\tТөртіншілік сектор\nD)\tЕкіншілік сектор\nE)\tАқпараттық сектор",
+     "ru": "К какому сектору хозяйства относятся обрабатывающая промышленность и строительство?\nA)\tПервичный сектор\nB)\tТретичный сектор\nC)\tЧетвертичный сектор\nD)\tВторичный сектор\nE)\tИнформационный сектор",
+     "en": "To which sector of the economy do manufacturing and construction belong?\nA)\tPrimary sector\nB)\tTertiary sector\nC)\tQuaternary sector\nD)\tSecondary sector\nE)\tInformation sector"
+    },
+    "order": 1,
+    "imageUrl": "",
+    "modelAnswer": "",
+    "points": 1,
+    "id": "oq_mwkzxyh5_piumun"
+   },
+   {
+    "id": "oq_mwkzy454_3xejub",
+    "text": {
+     "kk": "Экономикасы жоғары дамыған елдерде ЖІӨ-нің басым бөлігін қай сектор береді?\nA)\tҚызмет көрсету секторы\nB)\tАуыл шаруашылығы\nC)\tТау-кен өндірісі\nD)\tОрман шаруашылығы\nE)\tБалық аулау",
+     "ru": "Какой сектор даёт основную часть ВВП в странах с высокоразвитой экономикой?\nA)\tСектор услуг\nB)\tСельское хозяйство\nC)\tГорнодобывающая промышленность\nD)\tЛесное хозяйство\nE)\tРыболовство",
+     "en": "Which sector provides most of the GDP in highly developed economies?\nA)\tService sector\nB)\tAgriculture\nC)\tMining\nD)\tForestry\nE)\tFishing"
+    },
+    "imageUrl": "",
+    "points": 1,
+    "modelAnswer": "",
+    "order": 2
+   },
+   {
+    "modelAnswer": "",
+    "imageUrl": "",
+    "order": 3,
+    "points": 1,
+    "text": {
+     "kk": "Жан басына шаққандағы ЖІӨ қалай есептеледі?\nA)\tЖүк массасын қашықтыққа көбейту\nB)\tЭкспортты импортқа бөлу\nC)\tХалық санын ЖІӨ-ге бөлу\nD)\tЖІӨ-ні ауданға бөлу\nE)\tЖІӨ-ні халық санына бөлу",
+     "ru": "Как рассчитывается ВВП на душу населения?\nA)\tУмножить массу груза на расстояние\nB)\tРазделить экспорт на импорт\nC)\tРазделить численность населения на ВВП\nD)\tРазделить ВВП на площадь\nE)\tРазделить ВВП на численность населения",
+     "en": "How is GDP per capita calculated?\nA)\tMultiply the mass of freight by the distance\nB)\tDivide exports by imports\nC)\tDivide the population by GDP\nD)\tDivide GDP by area\nE)\tDivide GDP by the population"
+    },
+    "id": "oq_mwkzy9e9_uo8r03"
+   },
+   {
+    "id": "oq_mwkzydkw_pyetka",
+    "text": {
+     "kk": "Бірнеше елде филиалдары мен кәсіпорындары бар ірі компания қалай аталады?\nA)\tМоноқала\nB)\tЕркін экономикалық аймақ\nC)\tТранснационалды корпорация\nD)\tАгломерация\nE)\tКластер",
+     "ru": "Как называется крупная компания, имеющая филиалы и предприятия в нескольких странах?\nA)\tМоногород\nB)\tСвободная экономическая зона\nC)\tТранснациональная корпорация\nD)\tАгломерация\nE)\tКластер",
+     "en": "What is a large company with branches and enterprises in several countries called?\nA)\tSingle-industry town\nB)\tFree economic zone\nC)\tTransnational corporation\nD)\tAgglomeration\nE)\tCluster"
+    },
+    "imageUrl": "",
+    "points": 1,
+    "order": 4,
+    "modelAnswer": ""
+   },
+   {
+    "order": 5,
+    "imageUrl": "",
+    "id": "oq_mwkzyhjt_d412au",
+    "modelAnswer": "",
+    "points": 1,
+    "text": {
+     "kk": "Қазақстанда кокстелетін көмір қай бассейнде өндіріледі?\nA)\tҚарағанды\nB)\tЕкібастұз\nC)\tМайкөбе\nD)\tТорғай\nE)\tМаңғыстау",
+     "ru": "В каком бассейне Казахстана добывается коксующийся уголь?\nA)\tКарагандинский\nB)\tЭкибастузский\nC)\tМайкубенский\nD)\tТургайский\nE)\tМангистауский",
+     "en": "In which basin of Kazakhstan is coking coal mined?\nA)\tKaragandy\nB)\tEkibastuz\nC)\tMaikuben\nD)\tTorgai\nE)\tMangystau"
+    }
+   },
+   {
+    "text": {
+     "kk": "Қазақстанда темір кені өндірілетін негізгі аймақ қайсы?\nA)\tМаңғыстау облысы\nB)\tҚостанай облысы\nC)\tЖамбыл облысы\nD)\tАлматы облысы\nE)\tАтырау облысы",
+     "ru": "Какой регион является основным районом добычи железной руды в Казахстане?\nA)\tМангистауская область\nB)\tКостанайская область\nC)\tЖамбылская область\nD)\tАлматинская область\nE)\tАтырауская область",
+     "en": "Which region is the main iron ore mining area in Kazakhstan?\nA)\tMangystau Region\nB)\tKostanay Region\nC)\tZhambyl Region\nD)\tAlmaty Region\nE)\tAtyrau Region"
+    },
+    "id": "oq_mwkzylih_c6g685",
+    "points": 1,
+    "imageUrl": "",
+    "modelAnswer": "",
+    "order": 6
+   },
+   {
+    "imageUrl": "",
+    "modelAnswer": "",
+    "order": 7,
+    "points": 1,
+    "text": {
+     "kk": "Қорғасын-мырыш өндірісінің Шығыс Қазақстанда (Өскемен) орналасуының негізгі себебі қандай?\nA)\tТеңіз порттарына жақындығы\nB)\tХалықтың тығыздығы жоғарылығы\nC)\tМұнай құбырының болуы\nD)\tПолиметалл кендері мен арзан ГЭС энергиясы\nE)\tАстық өсіретін жерлердің көптігі",
+     "ru": "Какова основная причина размещения свинцово-цинкового производства в Восточном Казахстане (Усть-Каменогорск)?\nA)\tБлизость к морским портам\nB)\tВысокая плотность населения\nC)\tНаличие нефтепровода\nD)\tПолиметаллические руды и дешёвая энергия ГЭС\nE)\tБольшое количество земель, засеянных зерновыми",
+     "en": "What is the main reason for the location of lead-zinc production in East Kazakhstan (Oskemen)?\nA)\tProximity to sea ports\nB)\tHigh population density\nC)\tThe presence of an oil pipeline\nD)\tPolymetallic ores and cheap hydroelectric power\nE)\tA large amount of grain-growing land"
+    },
+    "id": "oq_mwkzypdm_ly7kz2"
+   },
+   {
+    "modelAnswer": "",
+    "id": "oq_mwkzytrk_skq90l",
+    "text": {
+     "kk": "Мұнай мен газды құрлықта алыс қашықтыққа тасымалдаудың ең тиімді түрі қайсы?\nA)\tӘуе көлігі\nB)\tАвтомобиль көлігі\nC)\tӨзен көлігі\nD)\tҚұбыр көлігі\nE)\tЖолаушылар поезы",
+     "ru": "Какой вид транспорта наиболее эффективен для перевозки нефти и газа на суше на большие расстояния?\nA)\tВоздушный транспорт\nB)\tАвтомобильный транспорт\nC)\tРечной транспорт\nD)\tТрубопроводный транспорт\nE)\tПассажирский поезд",
+     "en": "Which mode of transport is the most efficient for transporting oil and gas over long distances on land?\nA)\tAir transport\nB)\tRoad transport\nC)\tRiver transport\nD)\tPipeline transport\nE)\tPassenger train"
+    },
+    "points": 1,
+    "order": 8,
+    "imageUrl": ""
+   },
+   {
+    "points": 1,
+    "text": {
+     "kk": "Мұнай мен газды құрлықта алыс қашықтыққа тасымалдаудың ең тиімді түрі қайсы?\nA)\tӘуе көлігі\nB)\tАвтомобиль көлігі\nC)\tӨзен көлігі\nD)\tҚұбыр көлігі\nE)\tЖолаушылар поезы",
+     "ru": "Какой вид транспорта наиболее эффективен для перевозки нефти и газа на суше на большие расстояния?\nA)\tВоздушный транспорт\nB)\tАвтомобильный транспорт\nC)\tРечной транспорт\nD)\tТрубопроводный транспорт\nE)\tПассажирский поезд",
+     "en": "Which mode of transport is the most efficient for transporting oil and gas over long distances on land?\nA)\tAir transport\nB)\tRoad transport\nC)\tRiver transport\nD)\tPipeline transport\nE)\tPassenger train"
+    },
+    "modelAnswer": "",
+    "imageUrl": "",
+    "order": 9,
+    "id": "oq_mwkzz4fb_2mzta6"
+   }
+  ],
+  "id": "os_mwkzxp8u_ib1v42",
+  "questionCount": 10,
+  "description": "",
+  "totalPoints": 10,
+  "category": "economic",
+  "title": {
+   "kk": "Экономикалық география",
+   "ru": "Экономическая география",
+   "en": "Economic geography"
+  },
+  "createdBy": "nursultan.utebayev",
+  "createdAt": "2026-11-17T18:00:14.776Z",
+  "updatedAt": "2026-11-17T18:00:14.776Z"
+ },
+ {
+  "questionCount": 8,
+  "category": "cartography",
+  "questions": [
+   {
+    "id": "oq_mwlvpoa0_ynyfdn",
+    "imageUrl": "",
+    "modelAnswer": "",
+    "order": 0,
+    "points": 2,
+    "text": {
+     "kk": "Топографиялық картаның масштабы 1:25 000. Картада екі ауыл арасындағы қашықтық 6,4 см.\nа) Масштабты атаулы түрде жазыңыз және жердегі нақты қашықтықты метрмен есептеңіз.\nә) Осы қашықтық 1:100 000 масштабты картада неше сантиметр болады?",
+     "ru": "Масштаб топографической карты 1:25 000. Расстояние между двумя сёлами на карте 6,4 см.\nа) Запишите масштаб в именованном виде и вычислите реальное расстояние на местности в метрах.\nә) Сколько сантиметров составит это расстояние на карте масштаба 1:100 000?",
+     "en": "The scale of a topographic map is 1:25 000. The distance between two villages on the map is 6.4 cm.\nа) Write the scale in words (verbal scale) and calculate the actual distance on the ground in metres.\nә) How many centimetres will this distance be on a map with a scale of 1:100 000?"
+    }
+   },
+   {
+    "modelAnswer": "",
+    "order": 1,
+    "text": {
+     "kk": "1:50 000 масштабты картада тікбұрышты егістік алқабының қабырғалары 4,0 см және 2,5 см. Алқаптың нақты ауданын гектармен анықтаңыз. Есептеу жолын көрсетіңіз.",
+     "ru": "На карте масштаба 1:50 000 стороны прямоугольного поля равны 4,0 см и 2,5 см. Определите реальную площадь поля в гектарах. Покажите ход вычислений.",
+     "en": "On a map with a scale of 1:50 000, the sides of a rectangular field are 4.0 cm and 2.5 cm. Determine the actual area of the field in hectares. Show your calculations."
+    },
+    "id": "oq_mwlvqyxy_8hzdxi",
+    "points": 1,
+    "imageUrl": ""
+   },
+   {
+    "imageUrl": "",
+    "id": "oq_mwlvrr0u_2uobvl",
+    "modelAnswer": "",
+    "text": {
+     "kk": "Атлас картасы бойынша: Астана – 51°10′ с.е., 71°26′ ш.б.; Алматы – 43°15′ с.е., 76°55′ ш.б.\nа) Қалалар арасындағы ендік айырмасын градус пен минутпен табыңыз және оны меридиан бойымен километрге айналдырыңыз.\nә) Бойлық айырмасы бойынша қалалардың жергілікті (күн) уақытының айырмасын табыңыз. Қай қалада күн ертерек шығады?",
+     "ru": "По карте атласа: Астана - 51°10′ с. ш., 71°26′ в. д.; Алматы - 43°15′ с. ш., 76°55′ в. д.\nа) Найдите разность широт между городами в градусах и минутах и переведите её в километры вдоль меридиана.\nә) По разности долгот найдите разницу местного (солнечного) времени городов. В каком городе солнце восходит раньше?",
+     "en": "From an atlas map: Astana - 51°10′ N, 71°26′ E; Almaty - 43°15′ N, 76°55′ E.\nа) Find the difference in latitude between the cities in degrees and minutes and convert it into kilometres along the meridian.\nә) Using the difference in longitude, find the difference in local (solar) time between the cities. In which city does the sun rise earlier?"
+    },
+    "order": 2,
+    "points": 2
+   },
+   {
+    "order": 3,
+    "imageUrl": "",
+    "modelAnswer": "",
+    "text": {
+     "kk": "Карта бойынша бақылау нүктесінен мұнараға дейінгі шын азимут 75°. Картаның шетіндегі мәлімет бойынша магниттік бұрылу шығысқа қарай 8°.\nа) Мұнараға бағытталған магниттік азимутты анықтаңыз.\nә) Мұнарадан бақылау нүктесіне қайтатын кері шын азимутты табыңыз.\nб) Тура бағыттың румбын жазыңыз.",
+     "ru": "По карте истинный азимут от точки наблюдения на башню равен 75°. По данным на краю карты магнитное склонение восточное, 8°.\nа) Определите магнитный азимут направления на башню.\nә) Найдите обратный истинный азимут от башни к точке наблюдения.\nб) Запишите румб прямого направления.",
+     "en": "On a map, the true azimuth from an observation point to a tower is 75°. According to the information at the edge of the map, the magnetic declination is 8° to the east.\nа) Determine the magnetic azimuth of the direction to the tower.\nә) Find the reverse true azimuth from the tower back to the observation point.\nб) Write the bearing (rhumb) of the forward direction."
+    },
+    "points": 3,
+    "id": "oq_mwlvs3nu_okh8yy"
+   },
+   {
+    "order": 4,
+    "imageUrl": "",
+    "text": {
+     "kk": "Картада 200 м және 300 м деп белгіленген екі жуан горизонтальдың арасында 3 жіңішке горизонталь бар. C нүктесі 200 м-ден бастап санағандағы 2-ші және 3-ші жіңішке горизонтальдардың дәл ортасында орналасқан.\nа) Горизонтальдар қимасының биіктігін анықтаңыз.\nә) C нүктесінің абсолют биіктігін есептеңіз.",
+     "ru": "На карте между двумя утолщёнными горизонталями, подписанными 200 м и 300 м, находятся 3 тонкие горизонтали. Точка C расположена точно посередине между 2-й и 3-й тонкими горизонталями, считая от 200 м.\nа) Определите высоту сечения горизонталей.\nә) Вычислите абсолютную высоту точки C.",
+     "en": "On a map, there are 3 thin contour lines between two index contour lines labelled 200 m and 300 m. Point C lies exactly halfway between the 2nd and 3rd thin contour lines, counting from 200 m.\nа) Determine the contour interval.\nә) Calculate the absolute height of point C."
+    },
+    "id": "oq_mwlvsoyi_joilxo",
+    "points": 2,
+    "modelAnswer": ""
+   },
+   {
+    "points": 2,
+    "id": "oq_mwlvt2of_dqr8q9",
+    "modelAnswer": "",
+    "text": {
+     "kk": "Картада меридиандар бір нүктеде тоғысатын түзу сызықтар, ал параллельдер ортақ центрлі шеңбер доғалары түрінде бейнеленген.\nа) Бұл қандай проекция? Ол қандай геометриялық фигураға проекциялау арқылы алынады?\nә) Неліктен Қазақстан картасы үшін осы проекция жиі қолданылады? Бұрмаланусыз сызық қай жерде өтеді?",
+     "ru": "На карте меридианы изображены прямыми линиями, сходящимися в одной точке, а параллели - дугами окружностей с общим центром.\nа) Что это за проекция? Проецированием на какую геометрическую фигуру она получена?\nә) Почему эта проекция часто используется для карты Казахстана? Где проходит линия без искажений?",
+     "en": "On a map, the meridians are shown as straight lines meeting at one point, and the parallels as arcs of circles with a common centre.\nа) What projection is this? By projecting onto which geometric figure is it obtained?\nә) Why is this projection often used for a map of Kazakhstan? Where does the line with no distortion run?"
+    },
+    "imageUrl": "",
+    "order": 5
+   },
+   {
+    "imageUrl": "",
+    "id": "oq_mwlvtph9_qhgqfg",
+    "order": 6,
+    "text": {
+     "kk": "1:1 000 000 масштабты халықаралық карта парақтары ендік бойынша 4°, бойлық бойынша 6° болып бөлінеді. Қатарлар экватордан бастап латын әріптерімен (A, B, C…), бағаналар 180° меридианнан шығысқа қарай 1-ден 60-қа дейін нөмірленеді.\nа) M-43 парағының ендік және бойлық шекараларын анықтаңыз.\nә) Алматы (43°15′ с.е., 76°55′ ш.б.) орналасқан парақтың номенклатурасын жазыңыз.\nб) Астана (51°10′ с.е., 71°26′ ш.б.) Алматымен бір парақта жата ма? Жауабыңызды дәлелдеңіз.",
+     "ru": "Листы международной карты масштаба 1:1 000 000 делятся по широте через 4°, по долготе через 6°. Ряды обозначаются латинскими буквами (A, B, C…) начиная от экватора, колонны нумеруются от 1 до 60 на восток от меридиана 180°.\nа) Определите границы листа M-43 по широте и долготе.\nә) Запишите номенклатуру листа, на котором находится Алматы (43°15′ с. ш., 76°55′ в. д.).\nб) Находится ли Астана (51°10′ с. ш., 71°26′ в. д.) на одном листе с Алматы? Обоснуйте ответ.",
+     "en": "Sheets of the international map at a scale of 1:1 000 000 are divided every 4° of latitude and every 6° of longitude. Rows are labelled with Latin letters (A, B, C…) starting from the equator, and columns are numbered from 1 to 60 eastward from the 180° meridian.\nа) Determine the latitude and longitude boundaries of sheet M-43.\nә) Write the nomenclature of the sheet on which Almaty (43°15′ N, 76°55′ E) is located.\nб) Is Astana (51°10′ N, 71°26′ E) on the same sheet as Almaty? Justify your answer."
+    },
+    "points": 3,
+    "modelAnswer": ""
+   },
+   {
+    "order": 7,
+    "imageUrl": "",
+    "points": 2,
+    "text": {
+     "kk": "1:200 000 масштабты картада көлдің ауданы 3 см². Көл 1:50 000 масштабты картаға көшірілді.\nа) Көлдің сызықтық өлшемдері мен картадағы ауданы неше есе ұлғаяды? Жаңа картадағы ауданы неше см²?\nә) Көлдің нақты ауданын км²-мен есептеңіз.",
+     "ru": "На карте масштаба 1:200 000 площадь озера составляет 3 см². Озеро перенесли на карту масштаба 1:50 000.\nа) Во сколько раз увеличатся линейные размеры озера и его площадь на карте? Сколько см² составит его площадь на новой карте?\nә) Вычислите реальную площадь озера в км².",
+     "en": "On a map with a scale of 1:200 000, the area of a lake is 3 cm². The lake was transferred to a map with a scale of 1:50 000.\nа) By how many times will the linear dimensions of the lake and its area on the map increase? What will its area be on the new map, in cm²?\nә) Calculate the actual area of the lake in km²."
+    },
+    "modelAnswer": "",
+    "id": "oq_mwlvucwu_rd2gir"
+   }
+  ],
+  "totalPoints": 17,
+  "description": "",
+  "published": true,
+  "createdBy": "nursultan.utebayev",
+  "createdAt": "2026-11-18T08:53:40.069Z",
+  "updatedAt": "2026-11-18T08:54:05.805Z",
+  "id": "os_mwlvpoa0_lmbsqz",
+  "title": {
+   "kk": "Картография",
+   "ru": "Картография",
+   "en": "Cartography"
+  }
+ },
+ {
+  "questionCount": 13,
+  "questions": [
+   {
+    "text": {
+     "kk": "Жер Күнге қаңтардың басында ең жақын (перигелий), ал шілденің басында ең алыс (афелий) болады.\nа) Неліктен Солтүстік жарты шарда Жер Күнге ең жақын кезде қыс болады?\nә) Логикаға салсақ, Оңтүстік жарты шардың жазы Солтүстік жарты шардың жазынан ыстық болуы керек. Бірақ іс жүзінде Оңтүстік жарты шардың климаты жұмсақ әрі жылдық температура тербелісі аз. Мұны қалай түсіндіресіз?\nб) Перигелий кезінде Жердің орбита бойымен қозғалу жылдамдығы өзгереді. Бұл жарты шарлардағы жыл мезгілдерінің ұзақтығына қалай әсер етеді?",
+     "ru": "В начале января Земля находится ближе всего к Солнцу (перигелий), а в начале июля - дальше всего (афелий).\nа) Почему в Северном полушарии зима наступает тогда, когда Земля ближе всего к Солнцу?\nә) Логично было бы ожидать, что лето в Южном полушарии жарче лета в Северном полушарии. Однако на деле климат Южного полушария мягче, а годовые колебания температуры меньше. Как это объяснить?\nб) В перигелии скорость движения Земли по орбите изменяется. Как это влияет на продолжительность времён года в полушариях?",
+     "en": "The Earth is closest to the Sun (perihelion) at the beginning of January and farthest from it (aphelion) at the beginning of July.\nа) Why is it winter in the Northern Hemisphere when the Earth is closest to the Sun?\nә) Logically, the summer of the Southern Hemisphere should be hotter than the summer of the Northern Hemisphere. In reality, however, the climate of the Southern Hemisphere is milder and the annual temperature range is smaller. How would you explain this?\nб) At perihelion, the speed of the Earth's movement along its orbit changes. How does this affect the length of the seasons in the two hemispheres?"
+    },
+    "points": 3,
+    "modelAnswer": "",
+    "imageUrl": "",
+    "order": 0,
+    "id": "oq_mwlzph28_agioa1"
+   },
+   {
+    "id": "oq_mwlzpzwt_8maakq",
+    "imageUrl": "",
+    "points": 2,
+    "text": {
+     "kk": "а) Мұхит суы экватор маңында да жылы болса да, тропиктік циклондар (дауылдар) неліктен 5° ендікке дейінгі аймақта түзілмейді және экваторды кесіп өтпейді?\nә) Құрлыққа шыққан циклон неліктен тез әлсірейді? Оның негізгі энергия көзін көрсете отырып түсіндіріңіз.",
+     "ru": "а) Почему тропические циклоны (ураганы) не образуются в зоне до 5° широты и не пересекают экватор, хотя вода океана тёплая даже вблизи экватора?\nә) Почему циклон быстро ослабевает, выйдя на сушу? Объясните, указав его основной источник энергии.",
+     "en": "а) Although ocean water is warm even near the equator, why do tropical cyclones (hurricanes) not form in the zone within 5° of latitude and why do they not cross the equator?\nә) Why does a cyclone weaken quickly after moving onto land? Explain, indicating its main source of energy."
+    },
+    "order": 1,
+    "modelAnswer": ""
+   },
+   {
+    "imageUrl": "",
+    "points": 2,
+    "order": 2,
+    "modelAnswer": "",
+    "text": {
+     "kk": "Антарктида Жердегі тұщы су қорының басым бөлігін сақтайды, бірақ климатологтар оны дүниежүзіндегі ең ірі шөл деп атайды. Бұл қарама-қайшылықты түсіндіріңіз. Жауын-шашын аз түсетін жерде қалыңдығы бірнеше шақырым мұз қалай жиналды?",
+     "ru": "Антарктида хранит большую часть запасов пресной воды на Земле, но климатологи называют её самой большой пустыней мира. Объясните это противоречие. Как в месте с малым количеством осадков накопился лёд толщиной в несколько километров?",
+     "en": "Antarctica holds most of the Earth's fresh water reserves, yet climatologists call it the largest desert in the world. Explain this contradiction. How did ice several kilometres thick accumulate in a place with little precipitation?"
+    },
+    "id": "oq_mwlzqcc1_eao1ak"
+   },
+   {
+    "text": {
+     "kk": "Эверест (8 848 м) – теңіз деңгейінен ең биік шың. Алайда Жер центрінен ең алыс жатқан нүкте – Эквадордағы Чимборасо жанартауының шыңы (6 263 м). Ал табанынан өлшегенде ең биік тау – Гавай аралдарындағы Мауна-Кеа.\nа) Чимборасо шыңының Жер центрінен Эвересттен алысырақ болуын Жердің пішінімен байланыстырып түсіндіріңіз.\nә) Мауна-Кеа табанынан өлшегенде неліктен ең биік тау болып саналады?\nб) Осы мысалдар негізінде абсолют және салыстырмалы биіктік ұғымдарын салыстырыңыз. Қандай жағдайда қай көрсеткіш маңыздырақ?",
+     "ru": "Эверест (8 848 м) - самая высокая вершина над уровнем моря. Однако самая удалённая от центра Земли точка - вершина вулкана Чимборасо в Эквадоре (6 263 м). А самая высокая гора, если измерять от подножия, - Мауна-Кеа на Гавайских островах.\nа) Объясните, почему вершина Чимборасо находится дальше от центра Земли, чем Эверест, связав это с формой Земли.\nә) Почему Мауна-Кеа считается самой высокой горой при измерении от подножия?\nб) На основе этих примеров сравните понятия абсолютной и относительной высоты. В каком случае какой показатель важнее?",
+     "en": "Everest (8,848 m) is the highest peak above sea level. However, the point farthest from the Earth's centre is the summit of the Chimborazo volcano in Ecuador (6,263 m). And the tallest mountain measured from its base is Mauna Kea in the Hawaiian Islands.\nа) Explain why the summit of Chimborazo is farther from the Earth's centre than Everest, relating it to the shape of the Earth.\nә) Why is Mauna Kea considered the tallest mountain when measured from its base?\nб) Using these examples, compare the concepts of absolute and relative height. In which situation is which measure more important?"
+    },
+    "modelAnswer": "",
+    "points": 3,
+    "order": 3,
+    "imageUrl": "",
+    "id": "oq_mwlzre3d_k7kg7v"
+   },
+   {
+    "order": 4,
+    "imageUrl": "",
+    "id": "oq_mwlzrx35_ef1bz7",
+    "modelAnswer": "",
+    "text": {
+     "kk": "Скандинавия түбегі мен Канададағы Гудзон шығанағы маңындағы жер қыртысы мұз дәуірі аяқталғаннан кейін мыңдаған жыл өтсе де әлі көтеріліп келеді. Бұл құбылыстың себебін түсіндіріңіз. Оның жағалаудағы елді мекендер мен порттарға қандай салдары бар?",
+     "ru": "Земная кора на Скандинавском полуострове и в районе Гудзонова залива в Канаде продолжает подниматься, хотя после окончания ледникового периода прошли тысячи лет. Объясните причину этого явления. Какие последствия оно имеет для прибрежных населённых пунктов и портов?",
+     "en": "The Earth's crust on the Scandinavian Peninsula and around Hudson Bay in Canada is still rising, even though thousands of years have passed since the end of the ice age. Explain the cause of this phenomenon. What consequences does it have for coastal settlements and ports?"
+    },
+    "points": 2
+   },
+   {
+    "points": 3,
+    "modelAnswer": "",
+    "text": {
+     "kk": "а) Айдың бетінде миллиардтаған жыл бұрын пайда болған кратерлер әлі сақталған, ал Жерде көне кратерлер өте сирек. Кемінде екі себебін атап, түсіндіріңіз.\nә) Сарыарқа (Қазақтың ұсақ шоқысы) аумағы геологиялық өткенде биік таулы өлке болған. Неліктен қазір ол аласа шоқылар мен жазықтарға айналды?\nб) Неліктен геологиялық тұрғыдан жас таулар (Гималай, Альпі) биік әрі шыңдары үшкір, ал көне таулар (Орал, Аппалачи) аласа әрі жұмыр болады?",
+     "ru": "а) Кратеры, образовавшиеся на поверхности Луны миллиарды лет назад, сохранились до сих пор, а на Земле древние кратеры встречаются очень редко. Назовите и объясните не менее двух причин.\nә) Территория Сарыарки (Казахского мелкосопочника) в геологическом прошлом была высокогорной областью. Почему сейчас она превратилась в низкие сопки и равнины?\nб) Почему геологически молодые горы (Гималаи, Альпы) высокие и имеют острые вершины, а древние горы (Урал, Аппалачи) низкие и сглаженные?",
+     "en": "а) Craters formed on the Moon's surface billions of years ago are still preserved, while ancient craters are very rare on Earth. Name and explain at least two reasons.\nә) The territory of Saryarka (the Kazakh Uplands) was a high mountain region in the geological past. Why has it now turned into low hills and plains?\nб) Why are geologically young mountains (the Himalayas, the Alps) high with sharp peaks, while old mountains (the Urals, the Appalachians) are low and rounded?"
+    },
+    "imageUrl": "",
+    "order": 5,
+    "id": "oq_mwlzsbcw_5bqlan"
+   },
+   {
+    "imageUrl": "",
+    "id": "oq_mwlzsqcg_6qz1xr",
+    "modelAnswer": "",
+    "text": {
+     "kk": "Арктикадағы теңіз мұзының ауданы азайған сайын бұл аймақта жылыну басқа аймақтарға қарағанда тезірек жүреді.\nа) Бұл құбылысты альбедо ұғымы арқылы себеп-салдар тізбегі түрінде түсіндіріңіз.\nә) Климаттық жүйедегі оң кері байланыстың тағы бір мысалын келтіріп, түсіндіріңіз.",
+     "ru": "По мере сокращения площади морского льда в Арктике потепление в этом регионе идёт быстрее, чем в других регионах.\nа) Объясните это явление через понятие альбедо в виде причинно-следственной цепочки.\nә) Приведите и объясните ещё один пример положительной обратной связи в климатической системе.",
+     "en": "As the area of sea ice in the Arctic decreases, warming in this region proceeds faster than in other regions.\nа) Explain this phenomenon using the concept of albedo, in the form of a cause-and-effect chain.\nә) Give and explain another example of positive feedback in the climate system."
+    },
+    "points": 2,
+    "order": 6
+   },
+   {
+    "id": "oq_mwlzt3if_e0jpb5",
+    "order": 7,
+    "text": {
+     "kk": "Кейбір жылдары Тынық мұхитының шығыс бөлігінде, Перу жағалауында, беткі су қалыпты жағдаймен салыстырғанда айтарлықтай жылиды (Эль-Ниньо құбылысы).\nа) Пассат желдерінің рөлін көрсете отырып, бұл құбылыстың пайда болу механизмін түсіндіріңіз.\nә) Эль-Ниньо жылдары Перудің балық аулау кәсібі неліктен құлдырайды?\nб) Эль-Ниньо Тынық мұхитының екі жағалауындағы ауа райына қалай әсер етеді (Оңтүстік Американың батыс жағалауы және Индонезия мен Австралия)?",
+     "ru": "В некоторые годы в восточной части Тихого океана, у побережья Перу, поверхностная вода значительно нагревается по сравнению с обычным состоянием (явление Эль-Ниньо).\nа) Объясните механизм возникновения этого явления, показав роль пассатов.\nә) Почему в годы Эль-Ниньо рыболовство Перу приходит в упадок?\nб) Как Эль-Ниньо влияет на погоду на двух побережьях Тихого океана (западное побережье Южной Америки, а также Индонезия и Австралия)?",
+     "en": "In some years, in the eastern Pacific Ocean off the coast of Peru, the surface water becomes significantly warmer than normal (the El Niño phenomenon).\nа) Explain the mechanism by which this phenomenon occurs, showing the role of the trade winds.\nә) Why does Peru's fishing industry decline in El Niño years?\nб) How does El Niño affect the weather on the two sides of the Pacific Ocean (the west coast of South America, and Indonesia and Australia)?"
+    },
+    "imageUrl": "",
+    "modelAnswer": "",
+    "points": 3
+   },
+   {
+    "imageUrl": "",
+    "text": {
+     "kk": "а) Солтүстік Мұзды мұхиттағы теңіз мұзы толық ерісе де, мұхит деңгейі іс жүзінде өзгермейді. Ал Гренландия мен Антарктида мұзы ерісе, деңгей айтарлықтай көтеріледі. Неліктен?\nә) Мұхит деңгейінің көтерілуі мұздың еруінен басқа тағы қандай физикалық себепке байланысты?\nб) Деңгейдің көтерілуі ең үлкен қауіп төндіретін бір елді немесе аймақты атап, оның неліктен осал екенін түсіндіріңіз.",
+     "ru": "а) Даже если морской лёд в Северном Ледовитом океане полностью растает, уровень океана практически не изменится. А если растает лёд Гренландии и Антарктиды, уровень заметно поднимется. Почему?\nә) С какой ещё физической причиной, кроме таяния льда, связан подъём уровня океана?\nб) Назовите одну страну или регион, для которых подъём уровня представляет наибольшую угрозу, и объясните, почему они уязвимы.",
+     "en": "а) Even if the sea ice in the Arctic Ocean melted completely, the sea level would hardly change. But if the ice of Greenland and Antarctica melted, the level would rise significantly. Why?\nә) Apart from the melting of ice, what other physical cause is sea level rise linked to?\nб) Name one country or region for which sea level rise poses the greatest threat, and explain why it is vulnerable."
+    },
+    "modelAnswer": "",
+    "order": 8,
+    "id": "oq_mwlztghh_2z19ug",
+    "points": 3
+   },
+   {
+    "order": 9,
+    "imageUrl": "",
+    "id": "oq_mwlztwjt_ozth0f",
+    "text": {
+     "kk": "Тайгада бір гектарға келетін өсімдік массасы даладан әлдеқайда көп. Соған қарамастан тайганың күлгін топырағы жұтаң, ал даланың қара топырағы әлемдегі ең құнарлы топырақтардың бірі.\nа) Тайгада органикалық қалдықтардың ыдырауы мен гумустың жиналуына қандай жағдайлар кедергі келтіреді?\nә) Далада гумустың көп жиналуына қандай жағдайлар қолайлы?\nб) Неліктен тропиктік ылғалды ормандарда да топырақ жұтаң болады?",
+     "ru": "Растительная масса на один гектар в тайге значительно больше, чем в степи. Несмотря на это, подзолистая почва тайги бедная, а чернозём степи - одна из самых плодородных почв мира.\nа) Какие условия мешают разложению органических остатков и накоплению гумуса в тайге?\nә) Какие условия благоприятствуют большому накоплению гумуса в степи?\nб) Почему почвы бедны и во влажных тропических лесах?",
+     "en": "The plant biomass per hectare in the taiga is much greater than in the steppe. Nevertheless, the podzolic soil of the taiga is poor, while the chernozem of the steppe is one of the most fertile soils in the world.\nа) Which conditions hinder the decomposition of organic remains and the accumulation of humus in the taiga?\nә) Which conditions favour the large accumulation of humus in the steppe?\nб) Why are soils also poor in tropical rainforests?"
+    },
+    "modelAnswer": "",
+    "points": 3
+   },
+   {
+    "modelAnswer": "",
+    "text": {
+     "kk": "Солтүстік Қазақстанның жазықтарында (54° с.е.) мәңгі тоң жоқ, ал оңтүстікте, 43° с.е.-те жатқан Іле Алатауында мәңгі тоң кездеседі. Мұны түсіндіріңіз. Тау беткейлеріндегі мәңгі тоңның еруі қандай қауіп тудырады?",
+     "ru": "На равнинах Северного Казахстана (54° с. ш.) многолетней мерзлоты нет, а южнее, в Иле Алатау, расположенном на 43° с. ш., многолетняя мерзлота встречается. Объясните это. Какую опасность создаёт таяние многолетней мерзлоты на горных склонах?",
+     "en": "There is no permafrost on the plains of northern Kazakhstan (54° N), while farther south, in the Ile Alatau at 43° N, permafrost is found. Explain this. What danger does the thawing of permafrost on mountain slopes create?"
+    },
+    "points": 2,
+    "id": "oq_mwlzukx1_mlkvhx",
+    "imageUrl": "",
+    "order": 10
+   },
+   {
+    "text": {
+     "kk": "Кейбір климаттық модельдер Атлант мұхитындағы жылы ағыстар жүйесі (Гольфстрим мен Солтүстік Атлант ағысы) болашақта әлсіреуі мүмкін екенін болжайды. Бұл ағыс әлсіресе, табиғатта және шаруашылықта қандай өзгерістер болатынын болжаңыз. Кемінде үш салдарды себеп-салдар тізбегі түрінде түсіндіріңіз.",
+     "ru": "Некоторые климатические модели прогнозируют, что система тёплых течений в Атлантическом океане (Гольфстрим и Северо-Атлантическое течение) в будущем может ослабнуть. Предположите, какие изменения произойдут в природе и хозяйстве, если это течение ослабнет. Объясните не менее трёх последствий в виде причинно-следственной цепочки.",
+     "en": "Some climate models predict that the system of warm currents in the Atlantic Ocean (the Gulf Stream and the North Atlantic Current) may weaken in the future. Predict what changes would occur in nature and the economy if this current weakened. Explain at least three consequences in the form of a cause-and-effect chain."
+    },
+    "order": 11,
+    "imageUrl": "",
+    "id": "oq_mwlzusyv_kda2iv",
+    "modelAnswer": "",
+    "points": 3
+   },
+   {
+    "modelAnswer": "",
+    "order": 12,
+    "text": {
+     "kk": "а) Неліктен полярлық шұғыла негізінен жоғары ендіктерде байқалады? Жердің магнит өрісінің рөлін түсіндіріңіз.\nә) Компастың магниттік тілі неліктен географиялық солтүстікті дәл көрсетпейді? Бұл ауытқу Жердің әр нүктесінде неліктен әр түрлі және уақыт өте өзгеріп отырады?",
+     "ru": "а) Почему полярное сияние наблюдается в основном в высоких широтах? Объясните роль магнитного поля Земли.\nә) Почему магнитная стрелка компаса не указывает точно на географический север? Почему это отклонение различно в разных точках Земли и изменяется со временем?",
+     "en": "а) Why are polar auroras observed mainly at high latitudes? Explain the role of the Earth's magnetic field.\nә) Why does the magnetic needle of a compass not point exactly to geographic north? Why does this deviation differ at different points on Earth and change over time?"
+    },
+    "points": 2,
+    "imageUrl": "",
+    "id": "oq_mwlzv46f_81cliv"
+   }
+  ],
+  "id": "os_mwlzph28_tjfp81",
+  "description": "",
+  "totalPoints": 33,
+  "published": true,
+  "title": {
+   "kk": "Физ Гео",
+   "ru": "Физ. география",
+   "en": "Physical geography"
+  },
+  "category": "physical",
+  "updatedAt": "2026-11-18T10:45:14.219Z",
+  "createdAt": "2026-11-18T10:45:10.868Z",
+  "createdBy": "nursultan.utebayev"
+ },
+ {
+  "title": {
+   "kk": "Елтану",
+   "ru": "Страноведение",
+   "en": "Country studies"
+  },
+  "totalPoints": 30,
+  "description": "",
+  "createdAt": "2026-11-18T11:01:35.352Z",
+  "createdBy": "nursultan.utebayev",
+  "id": "os_mwlzx88a_tx6s3f",
+  "updatedAt": "2026-11-18T11:01:35.352Z",
+  "category": "country",
+  "questionCount": 12,
+  "published": true,
+  "questions": [
+   {
+    "imageUrl": "",
+    "text": {
+     "kk": "Бұл елдің жағалауы фьордтарға бай. Ол мұнай мен газ экспортынан түскен табыстан әлемдегі ең ірі мемлекеттік инвестициялық қорлардың бірін құрған. Ел Еуропалық одақтың мүшесі емес, ал электр энергиясының басым бөлігін су электр станциялары өндіреді.\nа) Елді анықтаңыз.\nә) Елдің табиғи жағдайлары су энергетикасының дамуына неліктен қолайлы?\nб) Мұнайға бай ел электр энергиясын неліктен мұнайдан емес, судан өндіреді? Мұнай табысын қорға жинаудың экономикалық мәні неде?",
+     "ru": "Побережье этой страны богато фьордами. На доходы от экспорта нефти и газа она создала один из крупнейших в мире государственных инвестиционных фондов. Страна не является членом Европейского союза, а большую часть электроэнергии вырабатывают гидроэлектростанции.\nа) Определите страну.\nә) Почему природные условия страны благоприятны для развития гидроэнергетики?\nб) Почему богатая нефтью страна производит электроэнергию не из нефти, а с помощью воды? В чём экономический смысл накопления нефтяных доходов в фонде?",
+     "en": "The coast of this country is rich in fjords. From the income earned by exporting oil and gas, it has built one of the largest sovereign wealth funds in the world. The country is not a member of the European Union, and most of its electricity is produced by hydroelectric power stations.\nа) Identify the country.\nә) Why are the natural conditions of the country favourable for the development of hydropower?\nб) Why does an oil-rich country produce electricity from water rather than from oil? What is the economic purpose of saving oil revenues in a fund?"
+    },
+    "modelAnswer": "",
+    "id": "oq_mwlzx88a_aur07z",
+    "points": 3,
+    "order": 0
+   },
+   {
+    "modelAnswer": "",
+    "text": {
+     "kk": "а) Экономикадағы «голланд ауруы» ұғымы нені білдіреді? Бұл атау қай елдің қандай оқиғасына байланысты пайда болды?\nә) Бұл құбылыстың ел экономикасына тигізетін кемінде екі теріс салдарын түсіндіріңіз.\nб) Шикізатқа бай бір ел бұл «аурудан» қалай сақтанды? Ал қандай ел оның зардабын тартты? Әрқайсысына бір мысал келтіріңіз.",
+     "ru": "а) Что означает понятие «голландская болезнь» в экономике? С каким событием в какой стране связано появление этого названия?\nә) Объясните не менее двух отрицательных последствий этого явления для экономики страны.\nб) Как одна богатая сырьём страна защитилась от этой «болезни»? А какая страна пострадала от неё? Приведите по одному примеру для каждого случая.",
+     "en": "а) What does the term \"Dutch disease\" mean in economics? The name arose in connection with which event in which country?\nә) Explain at least two negative consequences of this phenomenon for a country's economy.\nб) How did one resource-rich country protect itself from this \"disease\"? And which country suffered from it? Give one example of each."
+    },
+    "points": 3,
+    "order": 1,
+    "imageUrl": "",
+    "id": "oq_mwm09e13_d19uv4"
+   },
+   {
+    "points": 2,
+    "order": 2,
+    "imageUrl": "",
+    "modelAnswer": "",
+    "text": {
+     "kk": "Сингапурда пайдалы қазбалар жоқ, жері өте аз, тіпті тұщы судың бір бөлігін сырттан алады. Соған қарамастан ел жан басына шаққандағы ЖІӨ бойынша әлемдегі ең бай елдердің қатарында. Мұның себебін түсіндіріңіз: географиялық орнының рөлін және тағы бір географиялық емес факторды көрсетіңіз.",
+     "ru": "В Сингапуре нет полезных ископаемых, очень мало земли, и даже часть пресной воды он получает извне. Несмотря на это, по ВВП на душу населения страна входит в число самых богатых стран мира. Объясните причину этого: укажите роль географического положения и ещё один негеографический фактор.",
+     "en": "Singapore has no mineral resources and very little land, and it even imports part of its fresh water. Nevertheless, in terms of GDP per capita the country is among the richest in the world. Explain the reason for this: indicate the role of its geographical location and one other, non-geographical factor."
+    },
+    "id": "oq_mwm0a0wj_cvcdzu"
+   },
+   {
+    "id": "oq_mwm0ah6t_50m55h",
+    "imageUrl": "",
+    "order": 3,
+    "points": 3,
+    "text": {
+     "kk": "а) Жапония өнеркәсібі мен халқы неліктен негізінен Тынық мұхит жағалауындағы тар белдеуде шоғырланған?\nә) Темір кені мен көмірді түгелдей дерлік импорттайтын Жапония неліктен әлемдегі ірі болат өндірушілердің біріне айналды?\nб) Халықтың қартаюы Жапония экономикасына қандай мәселелер туғызады? Мемлекет оны шешудің қандай жолдарын іздеуде?",
+     "ru": "а) Почему промышленность и население Японии сосредоточены в основном в узкой полосе вдоль побережья Тихого океана?\nә) Почему Япония, почти полностью импортирующая железную руду и уголь, стала одним из крупнейших производителей стали в мире?\nб) Какие проблемы создаёт старение населения для экономики Японии? Какие пути решения ищет государство?",
+     "en": "а) Why are Japan's industry and population concentrated mainly in a narrow belt along the Pacific coast?\nә) Why has Japan, which imports almost all of its iron ore and coal, become one of the world's major steel producers?\nб) What problems does population ageing create for Japan's economy? What solutions is the government looking for?"
+    },
+    "modelAnswer": ""
+   },
+   {
+    "imageUrl": "",
+    "text": {
+     "kk": "Египет халқының шамамен 95 %-ы ел аумағының 5 %-ынан аз бөлігінде тұрады.\nа) Халықтың осылай орналасуын табиғи жағдайлармен түсіндіріңіз.\nә) Асуан бөгетінің салынуы елге қандай пайда әкелді және қандай экологиялық мәселелер туғызды? Әрқайсысына бір мысал келтіріңіз.",
+     "ru": "Около 95 % населения Египта живёт менее чем на 5 % территории страны.\nа) Объясните такое размещение населения природными условиями.\nә) Какую пользу принесло стране строительство Асуанской плотины и какие экологические проблемы оно вызвало? Приведите по одному примеру для каждого.",
+     "en": "About 95 % of Egypt's population lives on less than 5 % of the country's territory.\nа) Explain this distribution of the population in terms of natural conditions.\nә) What benefits did the construction of the Aswan Dam bring to the country, and what environmental problems did it cause? Give one example of each."
+    },
+    "points": 2,
+    "order": 4,
+    "modelAnswer": "",
+    "id": "oq_mwm0arhd_7l5xni"
+   },
+   {
+    "text": {
+     "kk": "а) 1960 жылы Бразилия астанасын жағалаудағы Рио-де-Жанейродан ел ішіндегі жаңа салынған Бразилиа қаласына көшірді. Бұл шешімнің географиялық себептерін түсіндіріңіз.\nә) Бұл шешімді Қазақстан астанасының Алматыдан Астанаға көшірілуімен салыстырыңыз: ұқсастығы мен айырмашылығы неде?\nб) Амазонияны шаруашылыққа игеру Бразилия үшін экономикалық пайда мен экологиялық қатер арасындағы қайшылық тудырады. Бұл қайшылықтың мәнін ашыңыз.",
+     "ru": "а) В 1960 году Бразилия перенесла столицу из прибрежного Рио-де-Жанейро в новый построенный город Бразилиа внутри страны. Объясните географические причины этого решения.\nә) Сравните это решение с переносом столицы Казахстана из Алматы в Астану: в чём сходство и различие?\nб) Хозяйственное освоение Амазонии создаёт для Бразилии противоречие между экономической выгодой и экологической угрозой. Раскройте суть этого противоречия.",
+     "en": "а) In 1960, Brazil moved its capital from coastal Rio de Janeiro to the newly built city of Brasília in the interior of the country. Explain the geographical reasons for this decision.\nә) Compare this decision with the move of Kazakhstan's capital from Almaty to Astana: what are the similarities and differences?\nб) The economic development of Amazonia creates a contradiction for Brazil between economic benefit and environmental risk. Explain the essence of this contradiction."
+    },
+    "modelAnswer": "",
+    "imageUrl": "",
+    "points": 3,
+    "id": "oq_mwm0b2fr_hzu0ll",
+    "order": 5
+   },
+   {
+    "modelAnswer": "",
+    "points": 3,
+    "text": {
+     "kk": "а) Қытай халқының басым бөлігі (шамамен 94 %-ы) ел аумағының шығыс жартысында тұрады. Мұны табиғи жағдайлармен түсіндіріңіз.\nә) 1980–2015 жылдары жүргізілген «бір отбасы – бір бала» саясатының кемінде екі ұзақ мерзімді демографиялық және экономикалық салдарын түсіндіріңіз.",
+     "ru": "а) Большая часть населения Китая (около 94 %) живёт в восточной половине территории страны. Объясните это природными условиями.\nә) Объясните не менее двух долгосрочных демографических и экономических последствий политики «одна семья - один ребёнок», проводившейся в 1980–2015 годах.",
+     "en": "а) Most of China's population (about 94 %) lives in the eastern half of the country. Explain this in terms of natural conditions.\nә) Explain at least two long-term demographic and economic consequences of the \"one family, one child\" policy carried out in 1980–2015."
+    },
+    "id": "oq_mwm0bhst_hr2nfe",
+    "imageUrl": "",
+    "order": 6
+   },
+   {
+    "points": 2,
+    "order": 7,
+    "text": {
+     "kk": "Үндістан бағдарламалық қамтамасыз ету мен IT-қызметтер экспорты бойынша әлемдегі жетекші елдердің біріне айналды. Бұған ықпал еткен кемінде үш факторды атап, түсіндіріңіз. Олардың бірі елдің географиялық орнына байланысты болуы керек.",
+     "ru": "Индия стала одной из ведущих стран мира по экспорту программного обеспечения и IT-услуг. Назовите и объясните не менее трёх факторов, способствовавших этому. Один из них должен быть связан с географическим положением страны.",
+     "en": "India has become one of the world's leading countries in the export of software and IT services. Name and explain at least three factors that contributed to this. One of them must be related to the country's geographical location."
+    },
+    "imageUrl": "",
+    "id": "oq_mwm0eomd_rt4u2u",
+    "modelAnswer": ""
+   },
+   {
+    "modelAnswer": "",
+    "order": 8,
+    "text": {
+     "kk": "Африка мемлекеттерінің шекараларының едәуір бөлігі түзу сызықтар түрінде өтеді.\nа) Мұның тарихи-географиялық себебі неде?\nә) Мұндай шекаралар Африка елдерінің саяси және әлеуметтік дамуына қандай әсер етті?\nб) Бұл мәселемен байланысты бір нақты мысал келтіріңіз (жаңа мемлекеттің құрылуы, этникалық қақтығыс және т.б.).",
+     "ru": "Значительная часть границ африканских государств проходит в виде прямых линий.\nа) Какова историко-географическая причина этого?\nә) Как такие границы повлияли на политическое и социальное развитие африканских стран?\nб) Приведите один конкретный пример, связанный с этой проблемой (образование нового государства, этнический конфликт и т. д.).",
+     "en": "A large share of the borders of African states runs as straight lines.\nа) What is the historical-geographical reason for this?\nә) How have such borders affected the political and social development of African countries?\nб) Give one specific example related to this issue (the creation of a new state, an ethnic conflict, etc.)."
+    },
+    "id": "oq_mwm0f043_sv4qk8",
+    "points": 3,
+    "imageUrl": ""
+   },
+   {
+    "imageUrl": "",
+    "text": {
+     "kk": "Израильдің аумағының үлкен бөлігі құрғақ әрі шөлді, бірақ ел ауыл шаруашылығы өнімдерін экспорттайды және су тапшылығын жеңе алды. Израильдің су тапшылығын шешудің кемінде екі жолын түсіндіріп, олардың Қазақстанның оңтүстік өңірлері үшін маңызын көрсетіңіз.",
+     "ru": "Большая часть территории Израиля засушливая и пустынная, но страна экспортирует сельскохозяйственную продукцию и смогла преодолеть дефицит воды. Объясните не менее двух способов, которыми Израиль решает проблему дефицита воды, и покажите их значение для южных регионов Казахстана.",
+     "en": "Much of Israel's territory is dry and desert, yet the country exports agricultural products and has managed to overcome water scarcity. Explain at least two ways in which Israel tackles water scarcity, and show their importance for the southern regions of Kazakhstan."
+    },
+    "points": 2,
+    "modelAnswer": "",
+    "order": 9,
+    "id": "oq_mwm0fg0q_kemrfh"
+   },
+   {
+    "id": "oq_mwm0g2r8_q45sjn",
+    "order": 10,
+    "modelAnswer": "",
+    "imageUrl": "",
+    "text": {
+     "kk": "Индонезия – 17 000-нан астам аралдан тұратын ел. Үкімет астананы Ява аралындағы Джакартадан Калимантан аралындағы жаңа Нусантара қаласына көшіру туралы шешім қабылдады.\nа) Архипелаг ел болу мемлекетті басқару мен экономикаға қандай қиындықтар туғызады?\nә) Астананы көшірудің табиғи және әлеуметтік-экономикалық себептерін түсіндіріңіз.",
+     "ru": "Индонезия - страна, состоящая более чем из 17 000 островов. Правительство приняло решение перенести столицу из Джакарты на острове Ява в новый город Нусантара на острове Калимантан.\nа) Какие трудности для управления государством и экономики создаёт положение страны-архипелага?\nә) Объясните природные и социально-экономические причины переноса столицы.",
+     "en": "Indonesia is a country made up of more than 17,000 islands. The government decided to move the capital from Jakarta on the island of Java to the new city of Nusantara on the island of Kalimantan.\nа) What difficulties does being an archipelagic country create for governing the state and for the economy?\nә) Explain the natural and socio-economic reasons for moving the capital."
+    },
+    "points": 2
+   },
+   {
+    "points": 2,
+    "imageUrl": "",
+    "order": 11,
+    "id": "oq_mwm0gcon_3zn1tk",
+    "modelAnswer": "",
+    "text": {
+     "kk": "Канада мен Австралия – аумағы бойынша әлемдегі ірі, бірақ халқы салыстырмалы түрде аз мемлекеттер. Екі елде де халық аумақтың шағын бөлігінде шоғырланған. Халықтың орналасуындағы ұқсастықты көрсетіп, оның себептері екі елде неліктен әр түрлі екенін түсіндіріңіз.",
+     "ru": "Канада и Австралия - одни из крупнейших по площади, но сравнительно малонаселённые государства мира. В обеих странах население сосредоточено на небольшой части территории. Покажите сходство в размещении населения и объясните, почему его причины в двух странах различны.",
+     "en": "Canada and Australia are among the largest countries in the world by area, but have relatively small populations. In both countries the population is concentrated in a small part of the territory. Show the similarity in the distribution of the population and explain why its causes differ between the two countries."
+    }
+   }
+  ]
+ },
+ {
+  "updatedAt": "2026-11-18T11:16:54.850Z",
+  "createdAt": "2026-11-18T11:16:54.850Z",
+  "createdBy": "nursultan.utebayev",
+  "description": "",
+  "totalPoints": 27,
+  "questionCount": 11,
+  "published": true,
+  "title": {
+   "kk": "Әлем картасы",
+   "ru": "Карта мира",
+   "en": "World map"
+  },
+  "questions": [
+   {
+    "points": 3,
+    "imageUrl": "",
+    "order": 0,
+    "modelAnswer": "",
+    "text": {
+     "kk": "Контейнер тасушы кеме Шанхай портынан шығып, Суэц каналы арқылы Роттердамға (Нидерланды) барады.\nа) Кеме жолындағы теңіздерді, шығанақтарды, бұғаздарды және каналды өту ретімен жазыңыз.\nә) Соңғы жылдары кейбір кемелер Суэц каналын пайдаланбай, Африканы айналып жүзеді. Бұл жол қай мүйіс арқылы өтеді? Кемелер неліктен ұзағырақ жолды таңдайды? Екі себебін көрсетіңіз.",
+     "ru": "Контейнеровоз выходит из порта Шанхай и через Суэцкий канал направляется в Роттердам (Нидерланды).\nа) Запишите моря, заливы, проливы и канал на пути судна в порядке их прохождения.\nә) В последние годы некоторые суда не пользуются Суэцким каналом и огибают Африку. Через какой мыс проходит этот путь? Почему суда выбирают более длинный путь? Укажите две причины.",
+     "en": "A container ship leaves the port of Shanghai and sails to Rotterdam (Netherlands) through the Suez Canal.\nа) Write the seas, gulfs, straits and the canal along the ship's route in the order they are passed.\nә) In recent years some ships have avoided the Suez Canal and sailed around Africa. Around which cape does this route pass? Why do ships choose the longer route? Give two reasons."
+    },
+    "id": "oq_mwm0rrj1_a5fuyp"
+   },
+   {
+    "order": 1,
+    "imageUrl": "",
+    "text": {
+     "kk": "Саяхатшы 0° меридиан бойымен Солтүстік полюстен Оңтүстік полюске дейін жүріп өтеді.\nа) Жолда кездесетін кемінде бес мемлекетті солтүстіктен оңтүстікке қарай ретімен атаңыз. Саяхатшы қай материктерді басып өтеді?\nә) 0° ендік пен 0° бойлық қиылысатын нүкте қай мұхиттың қандай бөлігінде жатыр?",
+     "ru": "Путешественник идёт вдоль меридиана 0° от Северного полюса до Южного полюса.\nа) Назовите не менее пяти государств, встречающихся на пути, по порядку с севера на юг. Какие материки пересекает путешественник?\nә) В какой части какого океана лежит точка пересечения 0° широты и 0° долготы?",
+     "en": "A traveller walks along the 0° meridian from the North Pole to the South Pole.\nа) Name at least five countries encountered on the way, in order from north to south. Which continents does the traveller cross?\nә) In which part of which ocean does the point where 0° latitude and 0° longitude intersect lie?"
+    },
+    "modelAnswer": "",
+    "points": 2,
+    "id": "oq_mwm0wzth_0mi5n6"
+   },
+   {
+    "imageUrl": "",
+    "text": {
+     "kk": "а) Экваторды екі рет қиып өтетін ірі өзенді және экватор қиып өтетін ең ірі көлді атаңыз.\nә) Атауы экваторға байланысты мемлекетті атаңыз. Экватор осы елдің аумағынан басқа қай материктердің құрлығы арқылы өтеді?",
+     "ru": "а) Назовите крупную реку, дважды пересекающую экватор, и самое большое озеро, через которое проходит экватор.\nә) Назовите государство, название которого связано с экватором. Через сушу каких ещё материков, кроме территории этой страны, проходит экватор?",
+     "en": "а) Name a major river that crosses the equator twice, and the largest lake crossed by the equator.\nә) Name a country whose name is related to the equator. Apart from the territory of this country, the land of which other continents does the equator cross?"
+    },
+    "id": "oq_mwm0x9h9_28x749",
+    "order": 2,
+    "points": 2,
+    "modelAnswer": ""
+   },
+   {
+    "text": {
+     "kk": "Антипод – Жер шарының диаметрлік қарама-қарсы жағындағы нүкте.\nа) Берілген нүктенің антиподының координаттары қалай анықталады? Ережені жазыңыз.\nә) Қазақстанның антиподтары қай жерде жатыр: құрлықта ма, әлде мұхитта ма? Неліктен құрлықтағы нүктелердің көпшілігінің антиподы мұхитқа түседі?\nб) Антиподтары екеуі де құрлықта жатқан бір жұп мемлекетті атаңыз.",
+     "ru": "Антипод - точка на диаметрально противоположной стороне земного шара.\nа) Как определяются координаты антипода данной точки? Запишите правило.\nә) Где находятся антиподы Казахстана: на суше или в океане? Почему антиподы большинства точек суши попадают в океан?\nб) Назовите одну пару государств, антиподы которых оба находятся на суше.",
+     "en": "An antipode is a point on the diametrically opposite side of the globe.\nа) How are the coordinates of the antipode of a given point determined? Write the rule.\nә) Where do the antipodes of Kazakhstan lie: on land or in the ocean? Why do the antipodes of most points on land fall in the ocean?\nб) Name one pair of countries whose antipodes both lie on land."
+    },
+    "modelAnswer": "",
+    "points": 3,
+    "id": "oq_mwm0xjq6_so866l",
+    "order": 3,
+    "imageUrl": ""
+   },
+   {
+    "modelAnswer": "",
+    "id": "oq_mwm0xs54_j93rrm",
+    "text": {
+     "kk": "а) Аумағы түгелдей бір ғана мемлекеттің ішінде орналасқан (анклав) кемінде екі мемлекетті атаңыз және олардың қай елмен қоршалғанын жазыңыз.\nә) «Екі қабат ішкі» мемлекет деп теңізге шығатын жолы жоқ елдермен ғана шектесетін елді айтады. Әлемде мұндай екі мемлекет бар. Оларды атап, қай материкте жатқанын жазыңыз.",
+     "ru": "а) Назовите не менее двух государств, территория которых полностью окружена территорией одного государства (анклав), и запишите, какой страной они окружены.\nә) «Дважды внутриконтинентальным» называют государство, которое граничит только со странами, не имеющими выхода к морю. В мире есть два таких государства. Назовите их и запишите, на каком материке они находятся.",
+     "en": "а) Name at least two countries whose territory lies entirely within a single other country (an enclave), and write which country surrounds them.\nә) A \"doubly landlocked\" country is one that borders only countries that have no access to the sea. There are two such countries in the world. Name them and write on which continent they lie."
+    },
+    "points": 2,
+    "imageUrl": "",
+    "order": 4
+   },
+   {
+    "imageUrl": "",
+    "text": {
+     "kk": "а) Төрт жарты шардың (солтүстік, оңтүстік, батыс және шығыс) бәрінде де жатқан мұхиттарды атаңыз. Жауабыңызды дәлелдеңіз.\nә) Тек Оңтүстік және Шығыс жарты шарларда ғана жатқан материкті атаңыз.\nб) Экватор да, бас меридиан да қиып өтетін материкті атаңыз.",
+     "ru": "а) Назовите океаны, которые лежат во всех четырёх полушариях (северном, южном, западном и восточном). Обоснуйте ответ.\nә) Назовите материк, который лежит только в Южном и Восточном полушариях.\nб) Назовите материк, который пересекают и экватор, и нулевой меридиан.",
+     "en": "а) Name the oceans that lie in all four hemispheres (northern, southern, western and eastern). Justify your answer.\nә) Name the continent that lies only in the Southern and Eastern Hemispheres.\nб) Name the continent crossed by both the equator and the prime meridian."
+    },
+    "points": 3,
+    "id": "oq_mwm0y4l8_zhtzbt",
+    "order": 5,
+    "modelAnswer": ""
+   },
+   {
+    "points": 2,
+    "modelAnswer": "",
+    "text": {
+     "kk": "Әлем картасында Сары, Қызыл, Ақ және Қара теңіздер бар.\nа) Әр теңіз қай мұхиттың алабына жататынын және қандай елдердің жағалауын шаятынын жазыңыз.\nә) Кез келген екі теңіздің атауының шығуы туралы географиялық болжамды түсіндіріңіз.",
+     "ru": "На карте мира есть Жёлтое, Красное, Белое и Чёрное моря.\nа) Для каждого моря запишите, к бассейну какого океана оно относится и берега каких стран оно омывает.\nә) Объясните географическую гипотезу о происхождении названия любых двух из этих морей.",
+     "en": "There are Yellow, Red, White and Black Seas on the world map.\nа) For each sea, write which ocean basin it belongs to and the coasts of which countries it washes.\nә) Explain a geographical hypothesis about the origin of the names of any two of these seas."
+    },
+    "imageUrl": "",
+    "order": 6,
+    "id": "oq_mwm0yfo3_9srcft"
+   },
+   {
+    "points": 3,
+    "text": {
+     "kk": "Төмендегі су жолдарының әрқайсысы үшін: қандай су айдындарын жалғайтынын, жағалауында қай мемлекеттер орналасқанын және оның әлемдік экономика үшін маңызын жазыңыз: Ормуз бұғазы, Малакка бұғазы, Баб-эль-Мандеб бұғазы, Панама каналы",
+     "ru": "Для каждого из следующих водных путей запишите, какие водоёмы он соединяет, какие государства расположены на его берегах и каково его значение для мировой экономики: Ормузский пролив, Малаккский пролив, Баб-эль-Мандебский пролив, Панамский канал",
+     "en": "For each of the following waterways, write which bodies of water it connects, which countries are located on its shores, and its importance for the world economy: Strait of Hormuz, Strait of Malacca, Bab-el-Mandeb Strait, Panama Canal"
+    },
+    "id": "oq_mwm0yrii_posgrl",
+    "modelAnswer": "",
+    "imageUrl": "",
+    "order": 7
+   },
+   {
+    "order": 8,
+    "points": 2,
+    "id": "oq_mwm0z70r_g5osh3",
+    "imageUrl": "",
+    "text": {
+     "kk": "а) Неліктен күн ауысу сызығы 180° меридианнан дәл өтпей, бірнеше жерде иіліп өтеді? Мысал келтіріңіз.\nә) Батыстан шығысқа қарай жүзген кеме бұл сызықты кесіп өткенде күнтізбедегі күн қалай өзгереді? Магеллан экспедициясы осы құбылысты қалай байқады?",
+     "ru": "а) Почему линия перемены дат не проходит точно по меридиану 180°, а в нескольких местах отклоняется? Приведите пример.\nә) Как изменяется календарная дата, когда судно, идущее с запада на восток, пересекает эту линию? Как экспедиция Магеллана обнаружила это явление?",
+     "en": "а) Why does the International Date Line not run exactly along the 180° meridian but bend in several places? Give an example.\nә) How does the calendar date change when a ship sailing from west to east crosses this line? How did Magellan's expedition notice this phenomenon?"
+    },
+    "modelAnswer": ""
+   },
+   {
+    "id": "oq_mwm0zuhv_zyxouu",
+    "imageUrl": "",
+    "modelAnswer": "",
+    "order": 9,
+    "text": {
+     "kk": "Алматы шамамен 43° с.е.-те орналасқан.\nа) Осы ендікке жақын жатқан, басқа материктерде немесе Еуразияның басқа шетінде орналасқан кемінде үш ірі қаланы атаңыз.\nә) Сіз атаған қалалардың біреуінің климатын Алматының климатымен салыстырыңыз.\nб) Бір ендікте жатқан қалалардың климаты неліктен әр түрлі болатынын түсіндіріңіз.",
+     "ru": "Алматы расположен примерно на 43° с. ш.\nа) Назовите не менее трёх крупных городов, расположенных вблизи этой широты на других материках или на другой окраине Евразии.\nә) Сравните климат одного из названных вами городов с климатом Алматы.\nб) Объясните, почему климат городов, лежащих на одной широте, может быть разным.",
+     "en": "Almaty is located at about 43° N.\nа) Name at least three large cities located near this latitude on other continents or at the other end of Eurasia.\nә) Compare the climate of one of the cities you named with the climate of Almaty.\nб) Explain why the climates of cities lying at the same latitude can differ."
+    },
+    "points": 3
+   },
+   {
+    "id": "oq_mwm105c0_jm28i7",
+    "points": 2,
+    "order": 10,
+    "text": {
+     "kk": "а) Қазақстан аумағы арқылы Еуропа мен Азияның шартты шекарасы өтеді. Ол қандай табиғи нысандар бойымен жүргізіледі? Бұл шекараның бірнеше нұсқасы неліктен бар?\nә) Аумағы екі дүние бөлігінде жатқан тағы екі мемлекетті атап, олардың аумағының қай бөлігі қай дүние бөлігіне жататынын көрсетіңіз.",
+     "ru": "а) Через территорию Казахстана проходит условная граница Европы и Азии. Вдоль каких природных объектов она проводится? Почему существует несколько вариантов этой границы?\nә) Назовите ещё два государства, территория которых лежит в двух частях света, и укажите, какая часть их территории к какой части света относится.",
+     "en": "а) The conventional boundary between Europe and Asia runs through the territory of Kazakhstan. Along which natural features is it drawn? Why are there several versions of this boundary?\nә) Name two other countries whose territory lies in two parts of the world, and indicate which part of their territory belongs to which part of the world."
+    },
+    "modelAnswer": "",
+    "imageUrl": ""
+   }
+  ],
+  "id": "os_mwm0rrj1_fuimfx",
+  "category": "world_map"
+ },
+ {
+  "questions": [
+   {
+    "text": {
+     "kk": "Копаониктің шыршалы және самырсынды ормандарында көптеген ағаштар құрап жатыр. Бұл ормандар Еуропадағы бореалдық (тайга тектес) қылқан жапырақты ормандардың ең оңтүстік шекарасы болып саналады.\nа) Тайга тектес ормандар неліктен 43° с.е. сияқты оңтүстік ендікте кездеседі? Түсіндіріңіз.\nә) Ағаштардың құрауының үш ықтимал себебін атаңыз.\nб) Неліктен таралу аймағының шетінде өсетін түрлер климаттың өзгеруіне ең осал болады?",
+     "ru": "В еловых и пихтовых лесах Копаоника усыхает много деревьев. Эти леса считаются самой южной границей бореальных (таёжного типа) хвойных лесов в Европе.\nа) Почему леса таёжного типа встречаются на такой южной широте, как 43° с. ш.? Объясните.\nә) Назовите три возможные причины усыхания деревьев.\nб) Почему виды, растущие на краю ареала, наиболее уязвимы к изменению климата?",
+     "en": "In the spruce and fir forests of Kopaonik, many trees are dying. These forests are considered the southernmost limit of boreal (taiga-type) coniferous forests in Europe.\nа) Why are taiga-type forests found at such a southern latitude as 43° N? Explain.\nә) Name three possible causes of the dying of the trees.\nб) Why are species growing at the edge of their range the most vulnerable to climate change?"
+    },
+    "order": 0,
+    "modelAnswer": "",
+    "imageUrl": "",
+    "id": "oq_mwm26kdl_p28neh",
+    "points": 3
+   },
+   {
+    "points": 2,
+    "id": "oq_mwm28x2r_99u5cd",
+    "text": {
+     "kk": "Копаоникте Марко жартасы деп аталатын гранит жартастары айналадағы жер бедерінен анық бөлініп, биік мұнара тәрізді көтеріліп тұр.\nа) Бұл жартастардың айналадағы жер бедерінен неліктен ерекшеленіп тұратынын түсіндіріңіз. Бұл процесс қалай аталады?\nә) Қазақстанда осыған ұқсас жолмен қалыптасқан гранит жартастарының бір мысалын келтіріңіз.",
+     "ru": "На Копаонике гранитные скалы, называемые скалой Марко, заметно выделяются на фоне окружающего рельефа и возвышаются, как высокая башня.\nа) Объясните, почему эти скалы выделяются на фоне окружающего рельефа. Как называется этот процесс?\nә) Приведите один пример гранитных скал в Казахстане, образовавшихся похожим путём.",
+     "en": "On Kopaonik, the granite rocks known as Marko's Rock stand out clearly from the surrounding relief and rise like a tall tower.\nа) Explain why these rocks stand out from the surrounding relief. What is this process called?\nә) Give one example of granite rocks in Kazakhstan formed in a similar way."
+    },
+    "modelAnswer": "",
+    "order": 1,
+    "imageUrl": ""
+   },
+   {
+    "points": 3,
+    "text": {
+     "kk": "Копаоникте 1 710 м биіктікте орналасқан метеостанцияның 1991–2020 жылдардағы деректері бойынша 16 бағыт пен төрт жылдамдық класы үшін желдің қайталануы (%) анықталған. Тымық күндер (1,3 %) желдер раушанына енгізілмейді.\nа) Желдер раушаны қандай ақпарат береді? Неліктен тымық күндер диаграммаға енгізілмейді?\nә) Басым жел бағыты туралы мәлімет тау курортын жоспарлауда қалай пайдаланылады? Кемінде екі мысал келтіріңіз (көтергіштер, қар жиналуы, көшкін қаупі, ғимараттардың орны және т.б.).\nб) Неліктен тауда басым жел бағыты көрші жазықтағы басым жел бағытынан өзгеше болуы мүмкін?",
+     "ru": "По данным метеостанции на Копаонике, расположенной на высоте 1 710 м, за 1991–2020 годы определена повторяемость ветра (%) для 16 направлений и четырёх классов скорости. Штили (1,3 %) не включаются в розу ветров.\nа) Какую информацию даёт роза ветров? Почему штили не включаются в диаграмму?\nә) Как сведения о преобладающем направлении ветра используются при планировании горного курорта? Приведите не менее двух примеров (подъёмники, накопление снега, лавинная опасность, расположение зданий и т. д.).\nб) Почему преобладающее направление ветра в горах может отличаться от преобладающего направления ветра на соседней равнине?",
+     "en": "Using 1991–2020 data from the weather station on Kopaonik, located at an altitude of 1,710 m, the frequency of wind (%) has been determined for 16 directions and four speed classes. Calm days (1.3 %) are not included in the wind rose.\nа) What information does a wind rose give? Why are calms not included in the diagram?\nә) How is information about the prevailing wind direction used in planning a mountain resort? Give at least two examples (lifts, snow accumulation, avalanche danger, location of buildings, etc.).\nб) Why can the prevailing wind direction in the mountains differ from the prevailing wind direction on the neighbouring plain?"
+    },
+    "order": 2,
+    "id": "oq_mwm29kme_npcdbf",
+    "modelAnswer": "",
+    "imageUrl": ""
+   },
+   {
+    "order": 3,
+    "points": 3,
+    "modelAnswer": "",
+    "text": {
+     "kk": "2014 жылдың мамырында Балқанда (Сербия, Босния және Герцеговина) бірнеше күнге созылған нөсерден апатты су тасқыны болды.\nа) Табиғи апаттың тәуекелі қандай үш құрамдас бөліктен тұрады? Олардың әрқайсысын түсіндіріңіз.\nә) Неліктен бірдей күштегі табиғи құбылыс дамыған және дамушы елдерде әр түрлі зардап әкеледі?\nб) Су тасқынының зардабын азайтатын бір құрылымдық (инженерлік) және бір құрылымдық емес шараны атаңыз.",
+     "ru": "В мае 2014 года на Балканах (Сербия, Босния и Герцеговина) из-за ливней, продолжавшихся несколько дней, произошло катастрофическое наводнение.\nа) Из каких трёх составляющих складывается риск стихийного бедствия? Объясните каждую из них.\nә) Почему природное явление одинаковой силы приводит к разным последствиям в развитых и развивающихся странах?\nб) Назовите одну структурную (инженерную) и одну неструктурную меру, снижающую ущерб от наводнений.",
+     "en": "In May 2014, several days of heavy rain caused a catastrophic flood in the Balkans (Serbia, Bosnia and Herzegovina).\nа) Which three components make up the risk of a natural disaster? Explain each of them.\nә) Why does a natural event of the same strength cause different damage in developed and developing countries?\nб) Name one structural (engineering) measure and one non-structural measure that reduce flood damage."
+    },
+    "imageUrl": "",
+    "id": "oq_mwm2adt4_ldasux"
+   },
+   {
+    "points": 2,
+    "order": 4,
+    "imageUrl": "",
+    "text": {
+     "kk": "Шығыс және Оңтүстік-Шығыс Еуропаның көптеген елдерінде (Болгария, Сербия, Литва, Латвия) соңғы онжылдықтарда халық саны азайып келеді. Бұл құбылыстың екі негізгі себебін және оның ауылдық аймақтарға тигізетін салдарын түсіндіріңіз.",
+     "ru": "Во многих странах Восточной и Юго-Восточной Европы (Болгария, Сербия, Литва, Латвия) в последние десятилетия численность населения сокращается. Объясните две основные причины этого явления и его последствия для сельских районов.",
+     "en": "In many countries of Eastern and South-Eastern Europe (Bulgaria, Serbia, Lithuania, Latvia), the population has been declining in recent decades. Explain two main causes of this phenomenon and its consequences for rural areas."
+    },
+    "id": "oq_mwm2aqdk_9r46aw",
+    "modelAnswer": ""
+   },
+   {
+    "text": {
+     "kk": "Көптеген ірі қалалардың маңында жаңа тұрғын үй аудандары тез өсіп жатыр (субурбанизация). Қазақстанда бұл процесс Алматы мен Астананың маңындағы елді мекендерде байқалады.\nа) Субурбанизацияның себептерін атаңыз.\nә) Оның көлікке, инфрақұрылымға және қоршаған ортаға тигізетін салдарын түсіндіріңіз.\nб) Субурбанизацияның теріс салдарын азайтатын қала құрылысы шешімін ұсыныңыз.",
+     "ru": "Вокруг многих крупных городов быстро растут новые жилые районы (субурбанизация). В Казахстане этот процесс наблюдается в населённых пунктах вокруг Алматы и Астаны.\nа) Назовите причины субурбанизации.\nә) Объясните её последствия для транспорта, инфраструктуры и окружающей среды.\nб) Предложите градостроительное решение, снижающее отрицательные последствия субурбанизации.",
+     "en": "New residential areas are growing rapidly around many large cities (suburbanisation). In Kazakhstan, this process is seen in the settlements around Almaty and Astana.\nа) Name the causes of suburbanisation.\nә) Explain its consequences for transport, infrastructure and the environment.\nб) Propose an urban planning solution that reduces the negative consequences of suburbanisation."
+    },
+    "points": 3,
+    "modelAnswer": "",
+    "order": 5,
+    "id": "oq_mwm2ayj3_fgk04l",
+    "imageUrl": ""
+   },
+   {
+    "order": 6,
+    "points": 2,
+    "text": {
+     "kk": "Сербиядағы Ядар өзені аңғарында литий кен орнын игеру жобасы қоғамда үлкен пікірталас тудырды. Литийдің қазіргі әлем экономикасы үшін неліктен маңызды екенін түсіндіріңіз. Кен орнын игеруді жақтаушылар мен қарсылар қандай дәлелдер келтіреді? Әр жақтан бір дәлел жазыңыз",
+     "ru": "Проект разработки месторождения лития в долине реки Ядар в Сербии вызвал большую общественную дискуссию. Объясните, почему литий важен для современной мировой экономики. Какие доводы приводят сторонники и противники разработки месторождения? Запишите по одному доводу с каждой стороны.",
+     "en": "The project to develop a lithium deposit in the valley of the Jadar River in Serbia has caused a major public debate. Explain why lithium is important for the modern world economy. What arguments do supporters and opponents of developing the deposit put forward? Write one argument from each side."
+    },
+    "id": "oq_mwm2b5lp_zw686b",
+    "modelAnswer": "",
+    "imageUrl": ""
+   },
+   {
+    "imageUrl": "",
+    "modelAnswer": "",
+    "id": "oq_mwm2bcyk_jengnj",
+    "text": {
+     "kk": "Соңғы 30 жылда Еуропаның ірі автомобиль компаниялары зауыттарын Орталық және Шығыс Еуропаға көшірді. Қазір Словакия жан басына шаққанда автомобиль өндіру бойынша әлемде алдыңғы орындардың бірінде.\nа) Өндірісті осы аймаққа көшірудің кемінде үш факторын атаңыз.\nә) Бұл процестің қабылдаушы елдер үшін бір оң және бір теріс салдарын түсіндіріңіз.",
+     "ru": "За последние 30 лет крупные автомобильные компании Европы перенесли свои заводы в Центральную и Восточную Европу. Сейчас Словакия занимает одно из первых мест в мире по производству автомобилей на душу населения.\nа) Назовите не менее трёх факторов переноса производства в этот регион.\nә) Объясните одно положительное и одно отрицательное последствие этого процесса для принимающих стран.",
+     "en": "Over the last 30 years, major European car companies have moved their plants to Central and Eastern Europe. Today Slovakia is among the world leaders in car production per capita.\nа) Name at least three factors behind the relocation of production to this region.\nә) Explain one positive and one negative consequence of this process for the host countries."
+    },
+    "points": 3,
+    "order": 7
+   },
+   {
+    "id": "oq_mwm2bvlv_dynsd2",
+    "imageUrl": "",
+    "order": 8,
+    "points": 2,
+    "modelAnswer": "",
+    "text": {
+     "kk": "Венеция мен Дубровник «шектен тыс туризм» (overtourism) мәселесімен бетпе-бет келді. Венеция 2024 жылы бір күндік туристерден кіру ақысын ала бастады.\nа) Шектен тыс туризмнің жергілікті тұрғындар мен қалаға тигізетін екі салдарын түсіндіріңіз.\nә) Туристер ағынын реттейтін тағы бір шараны ұсынып, оның тиімділігін бағалаңыз.",
+     "ru": "Венеция и Дубровник столкнулись с проблемой «чрезмерного туризма» (овертуризма). В 2024 году Венеция начала взимать плату за вход с однодневных туристов.\nа) Объясните два последствия чрезмерного туризма для местных жителей и города.\nә) Предложите ещё одну меру регулирования потока туристов и оцените её эффективность.",
+     "en": "Venice and Dubrovnik have faced the problem of \"overtourism\". In 2024, Venice began charging an entrance fee to day-trip tourists.\nа) Explain two consequences of overtourism for local residents and the city.\nә) Propose one more measure to regulate the flow of tourists and assess its effectiveness."
+    }
+   },
+   {
+    "order": 9,
+    "imageUrl": "",
+    "modelAnswer": "",
+    "id": "oq_mwm2c2uc_ona3me",
+    "text": {
+     "kk": "«Карст» термині Словениядағы Крас үстіртінің атауынан шыққан. Балқан түбегінің батысында Динар таулары әлемдегі ең ірі карст аймақтарының бірі болып саналады.\nа) Карст қандай жағдайда қалыптасады? Карстың жер бетіндегі және жер астындағы пішіндерін атаңыз.\nә) Карст аймақтарында сумен қамтамасыз ету мен егіншілік неліктен қиын?",
+     "ru": "Термин «карст» происходит от названия плато Крас в Словении. Динарское нагорье на западе Балканского полуострова считается одной из крупнейших карстовых областей мира.\nа) При каких условиях формируется карст? Назовите поверхностные и подземные формы карста.\nә) Почему в карстовых районах затруднены водоснабжение и земледелие?",
+     "en": "The term \"karst\" comes from the name of the Kras Plateau in Slovenia. The Dinaric Alps in the west of the Balkan Peninsula are considered one of the largest karst regions in the world.\nа) Under what conditions does karst form? Name the surface and underground karst landforms.\nә) Why are water supply and farming difficult in karst areas?"
+    },
+    "points": 2
+   }
+  ],
+  "published": true,
+  "category": "international",
+  "questionCount": 10,
+  "id": "os_mwm26kdl_88jel8",
+  "title": {
+   "kk": "EGeO",
+   "ru": "EGeO",
+   "en": "EGeO"
+  },
+  "totalPoints": 25,
+  "description": "",
+  "updatedAt": "2026-11-18T11:54:23.056Z",
+  "createdBy": "nursultan.utebayev",
+  "createdAt": "2026-11-18T11:54:23.056Z"
+ }
+]

@@ -4,6 +4,41 @@ function t(key) {
   return Lang.t(key);
 }
 
+/* Content language tabs in the editor (ҚАЗ / РУС / EN), kept across re-renders */
+const EDIT_LANG_LABELS = { kk: "ҚАЗ", ru: "РУС", en: "EN" };
+let editorLang = "kk";
+
+function editLangTabsHtml(state) {
+  const filled = (l) => {
+    const has = (v) => !!OpenSets.langMap(v)[l];
+    return has(state.title) || state.questions.some((q) => has(q.text));
+  };
+  return `<div class="card edit-lang-card" style="margin-bottom:1rem">
+      <div class="edit-lang-row" style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center">
+        <span style="font-weight:600">${escapeHtml(
+          Lang.pick({ kk: "Мазмұн тілі:", ru: "Язык содержания:", en: "Content language:" })
+        )}</span>
+        <div class="mode-row" id="edit-lang-tabs">
+          ${OpenSets.langs
+            .map(
+              (l) =>
+                `<button type="button" class="mode-chip edit-lang-tab${
+                  editorLang === l ? " is-on" : ""
+                }" data-lang="${l}">${EDIT_LANG_LABELS[l]}${filled(l) ? " ✓" : ""}</button>`
+            )
+            .join("")}
+        </div>
+      </div>
+      <p class="meta" style="margin-top:0.4rem">${escapeHtml(
+        Lang.pick({
+          kk: "Әр тілге атауын, сипаттамасын, сұрақтар мен үлгі жауаптарды бөлек енгізіңіз. Аудармасы жоқ тілде оқушыға қазақша мәтін көрсетіледі.",
+          ru: "Для каждого языка отдельно введите название, описание, вопросы и образцы ответов. Если перевода нет, ученик увидит текст на казахском.",
+          en: "Enter the title, description, questions and model answers separately for each language. If a translation is missing, students see the Kazakh text.",
+        })
+      )}</p>
+    </div>`;
+}
+
 async function bootTeacherOpen() {
   const user = Auth.require("teacher");
   if (!user) return;
@@ -70,7 +105,7 @@ async function renderList(user) {
               ${mine
                 .map(
                   (s) => `<tr>
-                  <td><strong>${escapeHtml(s.title)}</strong><br/>
+                  <td><strong>${escapeHtml(OpenSets.text(s.title))}</strong><br/>
                     <span style="color:var(--text-dim);font-size:0.8rem">${s.questionCount || 0} ${t("q_of")}</span></td>
                   <td>${OpenCategories.icon(s.category)} ${escapeHtml(OpenCategories.label(s.category))}</td>
                   <td>${s.totalPoints || 0} ${t("points_short")}</td>
@@ -109,7 +144,7 @@ async function renderList(user) {
     btn.addEventListener("click", async () => {
       const id = btn.dataset.id;
       const row = mine.find((s) => s.id === id);
-      const label = row ? row.title : id;
+      const label = row ? OpenSets.text(row.title) : id;
       const msg =
         Lang.pick({
           kk: `Жинақты толығымен жоясыз ба?\n«${label}»\n\nБарлық сұрақтар өшеді. Қайтаруға болмайды.`,
@@ -145,10 +180,10 @@ function formatDate(iso) {
 function emptyQuestion() {
   return {
     id: OpenSets._uid("oq"),
-    text: "",
+    text: { kk: "", ru: "", en: "" },
     points: 1,
     imageUrl: "",
-    modelAnswer: "",
+    modelAnswer: { kk: "", ru: "", en: "" },
   };
 }
 
@@ -168,19 +203,29 @@ async function renderEditor(user, setId) {
   const isNew = !set;
   const state = {
     id: set ? set.id : OpenSets._uid("os"),
-    title: set ? set.title : "",
-    description: set ? set.description || "" : "",
+    title: OpenSets.langMap(set ? set.title : ""),
+    description: OpenSets.langMap(set ? set.description || "" : ""),
     category: set ? set.category || "mixed" : "mixed",
     mode: set && set.questions && set.questions.length > 1 ? "patch" : "single",
     published: set ? !!set.published : true,
     createdAt: set ? set.createdAt : null,
     createdBy: set ? set.createdBy : user.username,
     questions: set && set.questions && set.questions.length
-      ? set.questions.map((q) => ({ ...q }))
+      ? set.questions.map((q) => ({
+          ...q,
+          text: OpenSets.langMap(q.text),
+          modelAnswer: OpenSets.langMap(q.modelAnswer),
+        }))
       : [emptyQuestion()],
   };
 
+  let editorPainted = false;
+  let syncEditorFields = null;
+  let shownLang = editorLang;
   function paint() {
+    // keep unsaved edits when the form re-renders (category, mode, image url, language tab)
+    if (editorPainted && syncEditorFields) syncEditorFields();
+    editorPainted = true;
     // single mode keeps only first question visible for editing simplicity
     if (state.mode === "single" && state.questions.length > 1) {
       // keep all in state when switching from patch; show all if already multi on edit
@@ -206,6 +251,8 @@ async function renderEditor(user, setId) {
           }
         </div>
       </div>
+
+      ${editLangTabsHtml(state)}
 
       <div class="card" style="margin-bottom:1rem">
         <div class="form-group">
@@ -235,13 +282,13 @@ async function renderEditor(user, setId) {
         ? `<span style="font-weight:400;color:var(--text-dim)">(${t("optional")})</span>`
         : ""
     }</label>
-          <input id="set-title" type="text" value="${escapeHtml(state.title)}" placeholder="${
+          <input id="set-title" type="text" value="${escapeHtml(state.title[editorLang] || "")}" placeholder="${
       state.mode === "single" ? t("open_title_auto") : ""
     }" />
         </div>
         <div class="form-group" ${state.mode === "single" ? 'style="display:none"' : ""}>
           <label>${t("open_set_desc")}</label>
-          <textarea id="set-desc" rows="2">${escapeHtml(state.description)}</textarea>
+          <textarea id="set-desc" rows="2">${escapeHtml(state.description[editorLang] || "")}</textarea>
         </div>
         <label class="check-row">
           <input type="checkbox" id="set-published" ${state.published ? "checked" : ""} />
@@ -276,7 +323,9 @@ async function renderEditor(user, setId) {
         </div>
         <div class="form-group">
           <label>${t("open_q_text")}</label>
-          <textarea class="q-text-in" data-i="${i}" rows="3">${escapeHtml(q.text || "")}</textarea>
+          <textarea class="q-text-in" data-i="${i}" rows="3">${escapeHtml(
+          OpenSets.langMap(q.text)[editorLang]
+        )}</textarea>
         </div>
         <div class="form-group">
           <label>${t("open_q_points")}</label>
@@ -300,13 +349,37 @@ async function renderEditor(user, setId) {
       )})</span></label>
           <textarea class="q-model-in" data-i="${i}" rows="2" placeholder="${t(
         "open_q_model_hint"
-      )}">${escapeHtml(q.modelAnswer || "")}</textarea>
+      )}">${escapeHtml(OpenSets.langMap(q.modelAnswer)[editorLang])}</textarea>
         </div>
       `;
       qList.appendChild(card);
     });
 
     Lang.apply();
+
+    shownLang = editorLang;
+
+    syncEditorFields = () => {
+      const L = shownLang;
+      const titleEl = document.getElementById("set-title");
+      if (titleEl) state.title[L] = titleEl.value;
+      const descEl = document.getElementById("set-desc");
+      if (descEl) state.description[L] = descEl.value;
+      root.querySelectorAll(".q-text-in").forEach((el) => {
+        state.questions[Number(el.dataset.i)].text[L] = el.value;
+      });
+      root.querySelectorAll(".q-model-in").forEach((el) => {
+        state.questions[Number(el.dataset.i)].modelAnswer[L] = el.value;
+      });
+    };
+
+    root.querySelectorAll(".edit-lang-tab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        editorLang = btn.dataset.lang;
+        paint(); // paint syncs the fields of the language currently shown
+
+      });
+    });
 
     document.getElementById("mode-single").onclick = () => {
       state.mode = "single";
@@ -327,7 +400,7 @@ async function renderEditor(user, setId) {
 
     root.querySelectorAll(".q-text-in").forEach((el) => {
       el.addEventListener("input", () => {
-        state.questions[Number(el.dataset.i)].text = el.value;
+        state.questions[Number(el.dataset.i)].text[editorLang] = el.value;
       });
     });
     root.querySelectorAll(".q-pts-in").forEach((el) => {
@@ -344,16 +417,14 @@ async function renderEditor(user, setId) {
     });
     root.querySelectorAll(".q-model-in").forEach((el) => {
       el.addEventListener("input", () => {
-        state.questions[Number(el.dataset.i)].modelAnswer = el.value;
+        state.questions[Number(el.dataset.i)].modelAnswer[editorLang] = el.value;
       });
     });
     root.querySelectorAll(".btn-rm-q").forEach((btn) => {
       btn.addEventListener("click", async () => {
         const i = Number(btn.dataset.i);
         // Sync DOM into state first
-        root.querySelectorAll(".q-text-in").forEach((el) => {
-          state.questions[Number(el.dataset.i)].text = el.value;
-        });
+        syncEditorFields();
 
         if (state.questions.length <= 1) {
           // Only one question left → deleting it means delete whole set (if saved) or reset form
@@ -375,7 +446,7 @@ async function renderEditor(user, setId) {
           } else {
             if (!confirm(t("open_delete_question_confirm"))) return;
             state.questions = [emptyQuestion()];
-            state.title = "";
+            state.title = OpenSets.langMap("");
             paint();
           }
           return;
@@ -388,16 +459,12 @@ async function renderEditor(user, setId) {
         // Auto-save if editing an existing set so deletion sticks immediately
         if (set) {
           try {
-            const title =
-              document.getElementById("set-title").value.trim() ||
-              state.title ||
-              "Open set";
-            const descEl = document.getElementById("set-desc");
+            const title = OpenSets.text(state.title, "kk") ? state.title : "Open set";
             await OpenSets.save(
               {
                 id: state.id,
                 title,
-                description: descEl ? descEl.value : state.description,
+                description: state.description,
                 category: state.category,
                 published: document.getElementById("set-published").checked,
                 createdAt: state.createdAt,
@@ -420,7 +487,7 @@ async function renderEditor(user, setId) {
     const delWhole = document.getElementById("btn-delete-whole-set");
     if (delWhole) {
       delWhole.onclick = async () => {
-        const label = state.title || state.id;
+        const label = OpenSets.text(state.title) || state.id;
         const msg =
           Lang.pick({
             kk: `Жинақты толығымен жоясыз ба?\n«${label}»\n\nБарлық сұрақтар өшеді.`,
@@ -452,14 +519,9 @@ async function renderEditor(user, setId) {
     document.getElementById("btn-save-set").onclick = async () => {
       const status = document.getElementById("save-status");
       // sync latest text from DOM before save
-      root.querySelectorAll(".q-text-in").forEach((el) => {
-        state.questions[Number(el.dataset.i)].text = el.value;
-      });
+      syncEditorFields();
       root.querySelectorAll(".q-pts-in").forEach((el) => {
         state.questions[Number(el.dataset.i)].points = Number(el.value) || 1;
-      });
-      root.querySelectorAll(".q-model-in").forEach((el) => {
-        state.questions[Number(el.dataset.i)].modelAnswer = el.value;
       });
       root.querySelectorAll(".q-url-in").forEach((el) => {
         state.questions[Number(el.dataset.i)].imageUrl = el.value.trim();
@@ -468,16 +530,16 @@ async function renderEditor(user, setId) {
       let qs = state.questions;
       if (state.mode === "single") qs = state.questions.slice(0, 1);
 
-      const emptyQ = qs.some((q) => !String(q.text || "").trim());
+      const emptyQ = qs.some((q) => !OpenSets.text(q.text, "kk"));
       if (emptyQ) {
         alert(t("open_q_required"));
         return;
       }
 
-      let title = document.getElementById("set-title").value.trim();
-      if (!title) {
+      let title = state.title;
+      if (!OpenSets.text(title, "kk")) {
         if (state.mode === "single") {
-          const first = String(qs[0].text || "").trim();
+          const first = OpenSets.text(qs[0].text, "kk");
           title = first.length > 60 ? first.slice(0, 57) + "…" : first;
         } else {
           alert(t("open_title_required"));
@@ -500,12 +562,11 @@ async function renderEditor(user, setId) {
           }
           q.imageUrl = u;
         }
-        const descEl = document.getElementById("set-desc");
         const saved = await OpenSets.save(
           {
             id: state.id,
             title,
-            description: descEl ? descEl.value : state.description,
+            description: state.description,
             category,
             published: document.getElementById("set-published").checked,
             createdAt: state.createdAt,

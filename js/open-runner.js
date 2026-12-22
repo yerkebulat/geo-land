@@ -2,7 +2,7 @@
 function tField(obj) {
   if (!obj) return "";
   if (typeof obj === "string") return obj;
-  return obj[Lang.current] || obj.kk || obj.en || "";
+  return obj[Lang.current] || obj.kk || obj.ru || obj.en || "";
 }
 
 async function loadOpen(id) {

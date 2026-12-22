@@ -1,0 +1,66 @@
+{
+ "os_mwlzph28_tjfp81": {
+  "title": {
+   "ru": "Физ. география",
+   "en": "Physical geography"
+  },
+  "description": {
+   "ru": "",
+   "en": ""
+  },
+  "q": {
+   "oq_mwlzph28_agioa1": {
+    "ru": "В начале января Земля находится ближе всего к Солнцу (перигелий), а в начале июля - дальше всего (афелий).\nа) Почему в Северном полушарии зима наступает тогда, когда Земля ближе всего к Солнцу?\nә) Логично было бы ожидать, что лето в Южном полушарии жарче лета в Северном полушарии. Однако на деле климат Южного полушария мягче, а годовые колебания температуры меньше. Как это объяснить?\nб) В перигелии скорость движения Земли по орбите изменяется. Как это влияет на продолжительность времён года в полушариях?",
+    "en": "The Earth is closest to the Sun (perihelion) at the beginning of January and farthest from it (aphelion) at the beginning of July.\nа) Why is it winter in the Northern Hemisphere when the Earth is closest to the Sun?\nә) Logically, the summer of the Southern Hemisphere should be hotter than the summer of the Northern Hemisphere. In reality, however, the climate of the Southern Hemisphere is milder and the annual temperature range is smaller. How would you explain this?\nб) At perihelion, the speed of the Earth's movement along its orbit changes. How does this affect the length of the seasons in the two hemispheres?"
+   },
+   "oq_mwlzpzwt_8maakq": {
+    "ru": "а) Почему тропические циклоны (ураганы) не образуются в зоне до 5° широты и не пересекают экватор, хотя вода океана тёплая даже вблизи экватора?\nә) Почему циклон быстро ослабевает, выйдя на сушу? Объясните, указав его основной источник энергии.",
+    "en": "а) Although ocean water is warm even near the equator, why do tropical cyclones (hurricanes) not form in the zone within 5° of latitude and why do they not cross the equator?\nә) Why does a cyclone weaken quickly after moving onto land? Explain, indicating its main source of energy."
+   },
+   "oq_mwlzqcc1_eao1ak": {
+    "ru": "Антарктида хранит большую часть запасов пресной воды на Земле, но климатологи называют её самой большой пустыней мира. Объясните это противоречие. Как в месте с малым количеством осадков накопился лёд толщиной в несколько километров?",
+    "en": "Antarctica holds most of the Earth's fresh water reserves, yet climatologists call it the largest desert in the world. Explain this contradiction. How did ice several kilometres thick accumulate in a place with little precipitation?"
+   },
+   "oq_mwlzre3d_k7kg7v": {
+    "ru": "Эверест (8 848 м) - самая высокая вершина над уровнем моря. Однако самая удалённая от центра Земли точка - вершина вулкана Чимборасо в Эквадоре (6 263 м). А самая высокая гора, если измерять от подножия, - Мауна-Кеа на Гавайских островах.\nа) Объясните, почему вершина Чимборасо находится дальше от центра Земли, чем Эверест, связав это с формой Земли.\nә) Почему Мауна-Кеа считается самой высокой горой при измерении от подножия?\nб) На основе этих примеров сравните понятия абсолютной и относительной высоты. В каком случае какой показатель важнее?",
+    "en": "Everest (8,848 m) is the highest peak above sea level. However, the point farthest from the Earth's centre is the summit of the Chimborazo volcano in Ecuador (6,263 m). And the tallest mountain measured from its base is Mauna Kea in the Hawaiian Islands.\nа) Explain why the summit of Chimborazo is farther from the Earth's centre than Everest, relating it to the shape of the Earth.\nә) Why is Mauna Kea considered the tallest mountain when measured from its base?\nб) Using these examples, compare the concepts of absolute and relative height. In which situation is which measure more important?"
+   },
+   "oq_mwlzrx35_ef1bz7": {
+    "ru": "Земная кора на Скандинавском полуострове и в районе Гудзонова залива в Канаде продолжает подниматься, хотя после окончания ледникового периода прошли тысячи лет. Объясните причину этого явления. Какие последствия оно имеет для прибрежных населённых пунктов и портов?",
+    "en": "The Earth's crust on the Scandinavian Peninsula and around Hudson Bay in Canada is still rising, even though thousands of years have passed since the end of the ice age. Explain the cause of this phenomenon. What consequences does it have for coastal settlements and ports?"
+   },
+   "oq_mwlzsbcw_5bqlan": {
+    "ru": "а) Кратеры, образовавшиеся на поверхности Луны миллиарды лет назад, сохранились до сих пор, а на Земле древние кратеры встречаются очень редко. Назовите и объясните не менее двух причин.\nә) Территория Сарыарки (Казахского мелкосопочника) в геологическом прошлом была высокогорной областью. Почему сейчас она превратилась в низкие сопки и равнины?\nб) Почему геологически молодые горы (Гималаи, Альпы) высокие и имеют острые вершины, а древние горы (Урал, Аппалачи) низкие и сглаженные?",
+    "en": "а) Craters formed on the Moon's surface billions of years ago are still preserved, while ancient craters are very rare on Earth. Name and explain at least two reasons.\nә) The territory of Saryarka (the Kazakh Uplands) was a high mountain region in the geological past. Why has it now turned into low hills and plains?\nб) Why are geologically young mountains (the Himalayas, the Alps) high with sharp peaks, while old mountains (the Urals, the Appalachians) are low and rounded?"
+   },
+   "oq_mwlzsqcg_6qz1xr": {
+    "ru": "По мере сокращения площади морского льда в Арктике потепление в этом регионе идёт быстрее, чем в других регионах.\nа) Объясните это явление через понятие альбедо в виде причинно-следственной цепочки.\nә) Приведите и объясните ещё один пример положительной обратной связи в климатической системе.",
+    "en": "As the area of sea ice in the Arctic decreases, warming in this region proceeds faster than in other regions.\nа) Explain this phenomenon using the concept of albedo, in the form of a cause-and-effect chain.\nә) Give and explain another example of positive feedback in the climate system."
+   },
+   "oq_mwlzt3if_e0jpb5": {
+    "ru": "В некоторые годы в восточной части Тихого океана, у побережья Перу, поверхностная вода значительно нагревается по сравнению с обычным состоянием (явление Эль-Ниньо).\nа) Объясните механизм возникновения этого явления, показав роль пассатов.\nә) Почему в годы Эль-Ниньо рыболовство Перу приходит в упадок?\nб) Как Эль-Ниньо влияет на погоду на двух побережьях Тихого океана (западное побережье Южной Америки, а также Индонезия и Австралия)?",
+    "en": "In some years, in the eastern Pacific Ocean off the coast of Peru, the surface water becomes significantly warmer than normal (the El Niño phenomenon).\nа) Explain the mechanism by which this phenomenon occurs, showing the role of the trade winds.\nә) Why does Peru's fishing industry decline in El Niño years?\nб) How does El Niño affect the weather on the two sides of the Pacific Ocean (the west coast of South America, and Indonesia and Australia)?"
+   },
+   "oq_mwlztghh_2z19ug": {
+    "ru": "а) Даже если морской лёд в Северном Ледовитом океане полностью растает, уровень океана практически не изменится. А если растает лёд Гренландии и Антарктиды, уровень заметно поднимется. Почему?\nә) С какой ещё физической причиной, кроме таяния льда, связан подъём уровня океана?\nб) Назовите одну страну или регион, для которых подъём уровня представляет наибольшую угрозу, и объясните, почему они уязвимы.",
+    "en": "а) Even if the sea ice in the Arctic Ocean melted completely, the sea level would hardly change. But if the ice of Greenland and Antarctica melted, the level would rise significantly. Why?\nә) Apart from the melting of ice, what other physical cause is sea level rise linked to?\nб) Name one country or region for which sea level rise poses the greatest threat, and explain why it is vulnerable."
+   },
+   "oq_mwlztwjt_ozth0f": {
+    "ru": "Растительная масса на один гектар в тайге значительно больше, чем в степи. Несмотря на это, подзолистая почва тайги бедная, а чернозём степи - одна из самых плодородных почв мира.\nа) Какие условия мешают разложению органических остатков и накоплению гумуса в тайге?\nә) Какие условия благоприятствуют большому накоплению гумуса в степи?\nб) Почему почвы бедны и во влажных тропических лесах?",
+    "en": "The plant biomass per hectare in the taiga is much greater than in the steppe. Nevertheless, the podzolic soil of the taiga is poor, while the chernozem of the steppe is one of the most fertile soils in the world.\nа) Which conditions hinder the decomposition of organic remains and the accumulation of humus in the taiga?\nә) Which conditions favour the large accumulation of humus in the steppe?\nб) Why are soils also poor in tropical rainforests?"
+   },
+   "oq_mwlzukx1_mlkvhx": {
+    "ru": "На равнинах Северного Казахстана (54° с. ш.) многолетней мерзлоты нет, а южнее, в Иле Алатау, расположенном на 43° с. ш., многолетняя мерзлота встречается. Объясните это. Какую опасность создаёт таяние многолетней мерзлоты на горных склонах?",
+    "en": "There is no permafrost on the plains of northern Kazakhstan (54° N), while farther south, in the Ile Alatau at 43° N, permafrost is found. Explain this. What danger does the thawing of permafrost on mountain slopes create?"
+   },
+   "oq_mwlzusyv_kda2iv": {
+    "ru": "Некоторые климатические модели прогнозируют, что система тёплых течений в Атлантическом океане (Гольфстрим и Северо-Атлантическое течение) в будущем может ослабнуть. Предположите, какие изменения произойдут в природе и хозяйстве, если это течение ослабнет. Объясните не менее трёх последствий в виде причинно-следственной цепочки.",
+    "en": "Some climate models predict that the system of warm currents in the Atlantic Ocean (the Gulf Stream and the North Atlantic Current) may weaken in the future. Predict what changes would occur in nature and the economy if this current weakened. Explain at least three consequences in the form of a cause-and-effect chain."
+   },
+   "oq_mwlzv46f_81cliv": {
+    "ru": "а) Почему полярное сияние наблюдается в основном в высоких широтах? Объясните роль магнитного поля Земли.\nә) Почему магнитная стрелка компаса не указывает точно на географический север? Почему это отклонение различно в разных точках Земли и изменяется со временем?",
+    "en": "а) Why are polar auroras observed mainly at high latitudes? Explain the role of the Earth's magnetic field.\nә) Why does the magnetic needle of a compass not point exactly to geographic north? Why does this deviation differ at different points on Earth and change over time?"
+   }
+  }
+ }
+}
